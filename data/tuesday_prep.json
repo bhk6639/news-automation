@@ -1,97 +1,85 @@
 {
-  "generated_at": "2026-11-24T03:30:40.220444+09:00",
+  "generated_at": "2026-12-01T03:30:46.626471+09:00",
   "window": {
-    "today": "2026-11-24",
-    "window_start": "2026-11-18",
-    "window_end": "2026-11-24",
+    "today": "2026-12-01",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
     "days": 7,
     "found_dates": [
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24"
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
     ],
     "missing_dates": []
   },
   "empty": false,
   "stats_trend": [
     {
-      "date": "2026-11-18",
-      "collected_total": 388,
+      "date": "2026-11-25",
+      "collected_total": 418,
       "after_score_filter": 15,
       "extracted_success": 15,
       "extracted_failed": 0
     },
     {
-      "date": "2026-11-19",
-      "collected_total": 351,
-      "after_score_filter": 15,
-      "extracted_success": 15,
-      "extracted_failed": 0
-    },
-    {
-      "date": "2026-11-20",
-      "collected_total": 390,
-      "after_score_filter": 15,
-      "extracted_success": 13,
-      "extracted_failed": 2
-    },
-    {
-      "date": "2026-11-21",
-      "collected_total": 419,
-      "after_score_filter": 15,
-      "extracted_success": 13,
-      "extracted_failed": 2
-    },
-    {
-      "date": "2026-11-22",
-      "collected_total": 309,
-      "after_score_filter": 15,
-      "extracted_success": 13,
-      "extracted_failed": 2
-    },
-    {
-      "date": "2026-11-23",
-      "collected_total": 315,
-      "after_score_filter": 15,
-      "extracted_success": 15,
-      "extracted_failed": 0
-    },
-    {
-      "date": "2026-11-24",
-      "collected_total": 358,
+      "date": "2026-11-26",
+      "collected_total": 405,
       "after_score_filter": 15,
       "extracted_success": 14,
       "extracted_failed": 1
+    },
+    {
+      "date": "2026-11-27",
+      "collected_total": 428,
+      "after_score_filter": 15,
+      "extracted_success": 12,
+      "extracted_failed": 3
+    },
+    {
+      "date": "2026-11-28",
+      "collected_total": 404,
+      "after_score_filter": 15,
+      "extracted_success": 15,
+      "extracted_failed": 0
+    },
+    {
+      "date": "2026-11-29",
+      "collected_total": 328,
+      "after_score_filter": 15,
+      "extracted_success": 14,
+      "extracted_failed": 1
+    },
+    {
+      "date": "2026-11-30",
+      "collected_total": 311,
+      "after_score_filter": 15,
+      "extracted_success": 14,
+      "extracted_failed": 1
+    },
+    {
+      "date": "2026-12-01",
+      "collected_total": 439,
+      "after_score_filter": 15,
+      "extracted_success": 15,
+      "extracted_failed": 0
     }
   ],
   "stats_avg": {
-    "collected_total": 361.4,
+    "collected_total": 390.4,
     "after_score_filter": 15.0,
-    "extracted_success": 14.0,
-    "extracted_failed": 1.0
+    "extracted_success": 14.1,
+    "extracted_failed": 0.9
   },
   "dropped_candidates": [
     {
-      "title": "지텍, 신규 MX60 및 MX60W 출시… 전술 현장 작전 요원을 위한 임무 필수 컴퓨팅 성능 제공",
-      "source": "KIPOST",
-      "score": 3.6,
-      "date": "2026-11-19",
-      "title_hits": [],
-      "summary_hits": [
-        "인텔",
-        "신뢰성"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "Detachable Fiber Connectors Pose New Challenges For Photonics",
+      "title": "Blog Review: Nov. 25",
       "source": "SemiEngineering",
       "score": 3.6,
-      "date": "2026-11-20",
+      "date": "2026-11-26",
       "title_hits": [],
       "summary_hits": [
         "CPO",
@@ -100,509 +88,493 @@
       "negative_hits": []
     },
     {
-      "title": "[특징주] 세미파이브, HBM 대체할 3D-IC 기술 공개…주가 18%대 급등 - https://www.moneystorm.kr/",
-      "source": "https://www.moneystorm.kr/",
+      "title": "젠슨 황, 복귀 첫날 본사 찾아 직원에 사과…\"더 나은 CEO 되겠다\"",
+      "source": "THELEC_반도체",
       "score": 3.0,
-      "date": "2026-11-18",
-      "title_hits": [
-        "HBM"
-      ],
-      "summary_hits": [
-        "HBM"
-      ],
-      "negative_hits": [
-        "급등"
-      ]
-    },
-    {
-      "title": "불안한 AI 호황…낸드값은 왜 한달새 20% 급락했나 [biz-플러스] - 서울경제",
-      "source": "서울경제",
-      "score": 3.0,
-      "date": "2026-11-18",
-      "title_hits": [
-        "낸드"
-      ],
-      "summary_hits": [
-        "낸드"
-      ],
-      "negative_hits": [
-        "급락"
-      ]
-    },
-    {
-      "title": "Roundhill Memory ETF (DRAM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "score": 3.0,
-      "date": "2026-11-18",
-      "title_hits": [
-        "DRAM"
-      ],
-      "summary_hits": [
-        "DRAM"
-      ],
-      "negative_hits": [
-        "ETF"
-      ]
-    },
-    {
-      "title": "Physical AI Leader Agile Robots Raises $500 Million Series F at $8.5 Billion Valuation to Accelerate Global Growth",
-      "source": "KIPOST",
-      "score": 3.0,
-      "date": "2026-11-18",
+      "date": "2026-11-25",
       "title_hits": [],
       "summary_hits": [
-        "Nvidia"
+        "엔비디아"
       ],
       "negative_hits": []
     },
     {
-      "title": "삼성전자, '갤럭시 AI 클래스'에 '갤럭시 XR' 도입…교실 속 AI 경험 확대",
-      "source": "KIPOST",
-      "score": 3.0,
-      "date": "2026-11-18",
-      "title_hits": [
-        "삼성전자"
-      ],
-      "summary_hits": [
-        "삼성전자"
-      ],
-      "negative_hits": [
-        "갤럭시"
-      ]
-    },
-    {
-      "title": "스마트폰 넘어 PC·서버로...저전력 D램 수요 확산에 물량 확보 '비상' - 디지털투데이",
+      "title": "낸드 현물가 20% 급락, D램은 버틴다…2027년 메모리 시장 양극화 - 디지털투데이",
       "source": "디지털투데이",
       "score": 3.0,
-      "date": "2026-11-19",
+      "date": "2026-11-26",
       "title_hits": [
+        "낸드",
+        "메모리",
         "DRAM"
       ],
       "summary_hits": [
+        "낸드",
+        "메모리",
         "DRAM"
-      ],
-      "negative_hits": [
-        "스마트폰"
-      ]
-    },
-    {
-      "title": "SK하이닉스 주가 급락에 美 로펌 집단소송 조사 착수 - 한국신용신문",
-      "source": "한국신용신문",
-      "score": 3.0,
-      "date": "2026-11-19",
-      "title_hits": [
-        "하이닉스"
-      ],
-      "summary_hits": [
-        "하이닉스"
       ],
       "negative_hits": [
         "급락"
       ]
     },
     {
-      "title": "AI는 '완판' PC·스마트폰은 '찬바람'…낸드·구형 D램 가격 꺾였다 - 머니투데이 - 머니투데이",
-      "source": "머니투데이",
+      "title": "美 정보당국 \"中, 젠슨 황 불륜 상대에게 감시 지시한 증거 없어\"",
+      "source": "THELEC_반도체",
       "score": 3.0,
-      "date": "2026-11-20",
-      "title_hits": [
-        "낸드",
-        "DRAM"
-      ],
-      "summary_hits": [
-        "낸드",
-        "DRAM"
-      ],
-      "negative_hits": [
-        "스마트폰"
-      ]
-    },
-    {
-      "title": "[2026 ETF 어워즈] [베스트 퍼포먼스 하우스] 한화운용의 선택은 HBM…해외 ETF 수익률 295% 1위 - 딜사이트",
-      "source": "딜사이트",
-      "score": 3.0,
-      "date": "2026-11-20",
-      "title_hits": [
-        "HBM"
-      ],
-      "summary_hits": [
-        "HBM"
-      ],
-      "negative_hits": [
-        "ETF"
-      ]
-    },
-    {
-      "title": "VOO vs. DRAM: AI Chip Bet or Broad Market — Which ETF Wins? - TipRanks",
-      "source": "TipRanks",
-      "score": 3.0,
-      "date": "2026-11-20",
-      "title_hits": [
-        "DRAM",
-        "AI반도체"
-      ],
-      "summary_hits": [
-        "DRAM",
-        "AI반도체"
-      ],
-      "negative_hits": [
-        "ETF"
-      ]
-    },
-    {
-      "title": "AI는 '완판' PC·스마트폰은 '찬바람'…낸드·구형 D램 가격 꺾였다 - 머니투데이 - 머니투데이",
-      "source": "머니투데이",
-      "score": 3.0,
-      "date": "2026-11-21",
-      "title_hits": [
-        "낸드",
-        "DRAM"
-      ],
-      "summary_hits": [
-        "낸드",
-        "DRAM"
-      ],
-      "negative_hits": [
-        "스마트폰"
-      ]
-    },
-    {
-      "title": "[2026 ETF 어워즈][베스트 퍼포먼스 하우스] 한화운용의 선택은 HBM…해외 ETF 수익률 295% 1위 - Naver Blog",
-      "source": "Naver Blog",
-      "score": 3.0,
-      "date": "2026-11-21",
-      "title_hits": [
-        "HBM"
-      ],
-      "summary_hits": [
-        "HBM"
-      ],
-      "negative_hits": [
-        "ETF"
-      ]
-    },
-    {
-      "title": "[한눈에 보는 Weekly 기업 소식] LG디스플레이, 3조원 규모 파주 10.5세대 WOLED 투자 철회",
-      "source": "KIPOST",
-      "score": 3.0,
-      "date": "2026-11-21",
-      "title_hits": [
-        "투자"
-      ],
-      "summary_hits": [],
-      "negative_hits": []
-    },
-    {
-      "title": "[해외시황] 뉴욕증시, AI 투자 우려·반도체株 급락에 '하락'…나스닥 5.28%↓ - 프라임경제",
-      "source": "프라임경제",
-      "score": 3.0,
-      "date": "2026-11-22",
-      "title_hits": [
-        "투자",
-        "반도체"
-      ],
-      "summary_hits": [
-        "투자",
-        "반도체"
-      ],
-      "negative_hits": [
-        "급락",
-        "시황"
-      ]
-    },
-    {
-      "title": "KONST at Data Center Asia in Kuala Lumpur: Advancing Its Southeast Asia Token Factory Strategy with Flagship Projects in Cyberjaya and Jakarta",
-      "source": "KIPOST",
-      "score": 3.0,
-      "date": "2026-11-22",
+      "date": "2026-11-27",
       "title_hits": [],
       "summary_hits": [
-        "Nvidia"
+        "엔비디아"
       ],
       "negative_hits": []
     },
     {
-      "title": "삼성글로벌리서치, 김원준 부사장을 대표이사 사장으로 승진 발령...사장단 인사 단행",
-      "source": "KIPOST",
+      "title": "낸드 현물가 20% 급락…내년 1분기 계약가도 하락 - 자본시장뉴스",
+      "source": "자본시장뉴스",
       "score": 3.0,
-      "date": "2026-11-24",
+      "date": "2026-11-28",
       "title_hits": [
-        "삼성전자"
+        "낸드"
       ],
       "summary_hits": [
-        "삼성전자"
-      ],
-      "negative_hits": [
-        "DX부문"
-      ]
-    },
-    {
-      "title": "Durabook Introduces Windows-Based Rugged Ground Control Solutions Built Around Mission and Operator Needs",
-      "source": "KIPOST",
-      "score": 2.6,
-      "date": "2026-11-18",
-      "title_hits": [],
-      "summary_hits": [
-        "신뢰성"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "BASF Agricultural Solutions strengthens Seed Solutions portfolio with breakthrough Nemasphere™ technology",
-      "source": "KIPOST",
-      "score": 2.6,
-      "date": "2026-11-18",
-      "title_hits": [],
-      "summary_hits": [
-        "수율"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "Getac's New MX60 and MX60W Bring Mission-Critical Computing to Operators at the Tactical Edge",
-      "source": "KIPOST",
-      "score": 2.6,
-      "date": "2026-11-19",
-      "title_hits": [],
-      "summary_hits": [
-        "신뢰성"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "Shaping the Form, Function, and Future of Humanoid Robotics",
-      "source": "EETimes",
-      "score": 2.6,
-      "date": "2026-11-20",
-      "title_hits": [],
-      "summary_hits": [
-        "신뢰성"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "Intel's AI Story Meets a Memory-Chip Squeeze and a Shareholder Lawsuit - ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "score": 2.5,
-      "date": "2026-11-18",
-      "title_hits": [
-        "인텔"
-      ],
-      "summary_hits": [
-        "인텔"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "[안테나] 4년간 6배 성장할 반도체 기술은 이것",
-      "source": "KIPOST",
-      "score": 2.5,
-      "date": "2026-11-19",
-      "title_hits": [
-        "반도체"
-      ],
-      "summary_hits": [
-        "인텔"
-      ],
-      "negative_hits": []
-    },
-    {
-      "title": "코스피, AMD발 반도체 쇼크에 5% 급락…4800선 추락 - 뉴스토마토",
-      "source": "뉴스토마토",
-      "score": 2.5,
-      "date": "2026-11-21",
-      "title_hits": [
-        "AMD",
-        "반도체"
-      ],
-      "summary_hits": [
-        "AMD",
-        "반도체"
+        "낸드"
       ],
       "negative_hits": [
         "급락"
       ]
+    },
+    {
+      "title": "고공행진 낸드값 꺾이나…스마트폰 수요 둔화·中공급 확대 - 이데일리",
+      "source": "이데일리",
+      "score": 3.0,
+      "date": "2026-12-01",
+      "title_hits": [
+        "낸드"
+      ],
+      "summary_hits": [
+        "낸드"
+      ],
+      "negative_hits": [
+        "스마트폰"
+      ]
+    },
+    {
+      "title": "SK, K-AI 얼라이언스 회원사 100곳으로 확대 추진",
+      "source": "THELEC_반도체",
+      "score": 3.0,
+      "date": "2026-12-01",
+      "title_hits": [],
+      "summary_hits": [
+        "하이닉스"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "플라멩구, 브라질 세리에 A 우승… GAC, 축구로 브라질 입지 강화",
+      "source": "KIPOST",
+      "score": 2.6,
+      "date": "2026-11-28",
+      "title_hits": [],
+      "summary_hits": [
+        "RIE"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "KT, AI모델 ‘믿:음 K 3.0 Pro’ 정식 버전 공개...글로벌 AI 평가 국내 모델 중 동급(120B) 최고 수준",
+      "source": "KIPOST",
+      "score": 2.6,
+      "date": "2026-12-01",
+      "title_hits": [],
+      "summary_hits": [
+        "신뢰성"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "From IIT Hyderabad to VIT: How Marvell is building India's chip talent pipeline - India Today",
+      "source": "India Today",
+      "score": 2.5,
+      "date": "2026-11-25",
+      "title_hits": [
+        "마벨"
+      ],
+      "summary_hits": [
+        "마벨"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "Intel Razor Lake-AX CPU reportedly pictured, showing four on-package memory chips - Club386",
+      "source": "Club386",
+      "score": 2.5,
+      "date": "2026-11-27",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "Intel Razor Lake-AX package photos point to the return of on-package memory - Notebookcheck",
+      "source": "Notebookcheck",
+      "score": 2.5,
+      "date": "2026-11-27",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "퀄컴, 국내 이공계 석박사 논문 34편 선정",
+      "source": "THELEC_반도체",
+      "score": 2.5,
+      "date": "2026-11-27",
+      "title_hits": [
+        "퀄컴"
+      ],
+      "summary_hits": [
+        "퀄컴"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "고베다, 혁신가와 지식재산 전문가를 위한 AI IP 인텔리전스 에이전트 출시",
+      "source": "KIPOST",
+      "score": 2.5,
+      "date": "2026-11-27",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "퀄컴, 이공계 학술 논문 경연 대회 '퀄컴 이노베이션 펠로우십 코리아 2026' 성료",
+      "source": "KIPOST",
+      "score": 2.5,
+      "date": "2026-11-27",
+      "title_hits": [
+        "퀄컴"
+      ],
+      "summary_hits": [
+        "퀄컴"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "Intel Razor Lake-AX Targets Early 2028 Launch: MoP Chips With Up To 28 CPU, 32 GPU Cores & 96 GB Memory While MoB Expected To Scale Up To 52 Cores & 192 GB Memory - Wccftech",
+      "source": "Wccftech",
+      "score": 2.5,
+      "date": "2026-11-28",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "Intel \"Razor Lake-AX\" MoP Chip Pictured with Four LP5X Memory Pads, Memory Not Included - TechPowerUp",
+      "source": "TechPowerUp",
+      "score": 2.5,
+      "date": "2026-11-28",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "Intel leads chip stock rebound as AI enthusiasm returns - Crypto Briefing",
+      "source": "Crypto Briefing",
+      "score": 2.5,
+      "date": "2026-11-29",
+      "title_hits": [
+        "인텔"
+      ],
+      "summary_hits": [
+        "인텔"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "용인 반도체 산단 두고 ‘이중 태도’ 보인 정부···“조기 착공” 홍보하더니 재판선 “공사 착수 아냐” - 경향신문",
+      "source": "경향신문",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "[사설] 젠슨 황 돌아왔지만 취약성 드러난 ‘반도체 호황’ - 한겨레",
+      "source": "한겨레",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "조선대, '반도체 첨단 패키징 기술포럼' 개최 - 전자신문",
+      "source": "전자신문",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "전남광주통합시, 호남권 반도체 클러스터 정보 플랫폼 '칩온' 운영 - 스트레이트뉴스",
+      "source": "스트레이트뉴스",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "전북, 반도체 핵심 소재·부품·장비 공급망 중심에 선다 - 조선일보",
+      "source": "조선일보",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "中 기술패권 질주하는데, 韓 여전히 쪼개기 지원\"반도체 호황·최대 R&D 예산···마지막 기회\" - 헬로디디",
+      "source": "헬로디디",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
+    },
+    {
+      "title": "중부발전·SK이노, 용인 반도체 클러스터 열병합발전소 EPC 계약 - 기후에너지데이터뱅크",
+      "source": "기후에너지데이터뱅크",
+      "score": 2.0,
+      "date": "2026-11-25",
+      "title_hits": [
+        "반도체"
+      ],
+      "summary_hits": [
+        "반도체"
+      ],
+      "negative_hits": []
     }
   ],
   "keyword_usage": [
     {
       "keyword": "반도체",
-      "hits": 307
+      "hits": 314
+    },
+    {
+      "keyword": "삼성전자",
+      "hits": 80
     },
     {
       "keyword": "HBM",
       "hits": 62
     },
     {
-      "keyword": "삼성전자",
-      "hits": 58
-    },
-    {
       "keyword": "하이닉스",
-      "hits": 50
-    },
-    {
-      "keyword": "DRAM",
-      "hits": 38
-    },
-    {
-      "keyword": "투자",
-      "hits": 35
-    },
-    {
-      "keyword": "소부장",
-      "hits": 32
+      "hits": 41
     },
     {
       "keyword": "메모리",
-      "hits": 27
+      "hits": 40
     },
     {
-      "keyword": "AI반도체",
+      "keyword": "DRAM",
+      "hits": 30
+    },
+    {
+      "keyword": "TSMC",
+      "hits": 28
+    },
+    {
+      "keyword": "노드",
       "hits": 24
     },
     {
-      "keyword": "엔비디아",
-      "hits": 16
+      "keyword": "양산",
+      "hits": 20
     },
     {
       "keyword": "낸드",
+      "hits": 20
+    },
+    {
+      "keyword": "AI반도체",
+      "hits": 20
+    },
+    {
+      "keyword": "투자",
+      "hits": 18
+    },
+    {
+      "keyword": "한미반도체",
+      "hits": 14
+    },
+    {
+      "keyword": "증설",
       "hits": 12
     },
     {
-      "keyword": "팹",
+      "keyword": "수직D램",
       "hits": 12
     },
     {
-      "keyword": "semiconductor",
-      "hits": 11
+      "keyword": "인텔",
+      "hits": 12
+    },
+    {
+      "keyword": "증착",
+      "hits": 10
+    },
+    {
+      "keyword": "공정",
+      "hits": 10
     },
     {
       "keyword": "CXL",
       "hits": 10
     },
     {
-      "keyword": "EUV",
-      "hits": 9
-    },
-    {
-      "keyword": "인텔",
-      "hits": 9
-    },
-    {
-      "keyword": "공정",
+      "keyword": "마이크론",
       "hits": 8
     },
     {
-      "keyword": "수율",
+      "keyword": "파운드리",
+      "hits": 8
+    },
+    {
+      "keyword": "엔비디아",
+      "hits": 8
+    },
+    {
+      "keyword": "박막",
+      "hits": 8
+    },
+    {
+      "keyword": "팹",
+      "hits": 8
+    },
+    {
+      "keyword": "semiconductor",
       "hits": 7
     },
     {
-      "keyword": "검사장비",
+      "keyword": "소부장",
       "hits": 6
     },
     {
-      "keyword": "수주",
+      "keyword": "하이브리드본딩",
       "hits": 6
     },
     {
-      "keyword": "식각",
-      "hits": 6
-    },
-    {
-      "keyword": "CPO",
-      "hits": 6
-    },
-    {
-      "keyword": "마이크론",
-      "hits": 6
-    },
-    {
-      "keyword": "증설",
-      "hits": 6
-    },
-    {
-      "keyword": "AMD",
-      "hits": 6
+      "keyword": "수율",
+      "hits": 5
     },
     {
       "keyword": "신뢰성",
       "hits": 5
     },
     {
-      "keyword": "노드",
+      "keyword": "fab",
       "hits": 4
     },
     {
-      "keyword": "ASML",
+      "keyword": "UCIe",
       "hits": 4
     },
     {
-      "keyword": "양산",
+      "keyword": "EUV",
       "hits": 4
     },
     {
-      "keyword": "CMP",
+      "keyword": "퀄컴",
       "hits": 4
     },
     {
-      "keyword": "metrology",
+      "keyword": "단수",
       "hits": 4
     },
     {
-      "keyword": "Nvidia",
+      "keyword": "베이스다이",
       "hits": 4
     },
     {
-      "keyword": "수직D램",
+      "keyword": "수주",
       "hits": 4
     },
     {
-      "keyword": "펠리클",
-      "hits": 4
-    },
-    {
-      "keyword": "GaN",
-      "hits": 4
-    },
-    {
-      "keyword": "인수",
-      "hits": 4
+      "keyword": "chiplet",
+      "hits": 3
     },
     {
       "keyword": "NAND",
-      "hits": 4
+      "hits": 3
     },
     {
-      "keyword": "키옥시아",
+      "keyword": "ASML",
       "hits": 3
+    },
+    {
+      "keyword": "원익IPS",
+      "hits": 2
     },
     {
       "keyword": "DRAM세대",
       "hits": 2
     },
     {
-      "keyword": "노광",
+      "keyword": "시장점유율",
       "hits": 2
     },
     {
-      "keyword": "high-NA",
+      "keyword": "PVD",
       "hits": 2
     },
     {
-      "keyword": "베이스다이",
-      "hits": 2
-    },
-    {
-      "keyword": "강유전체",
-      "hits": 2
-    },
-    {
-      "keyword": "LPDDR",
-      "hits": 2
-    },
-    {
-      "keyword": "MRAM",
+      "keyword": "chiplets",
       "hits": 2
     },
     {
@@ -610,43 +582,23 @@
       "hits": 2
     },
     {
-      "keyword": "QLC",
+      "keyword": "AMD",
       "hits": 2
     },
     {
-      "keyword": "chiplet",
+      "keyword": "lithography",
       "hits": 2
     },
     {
-      "keyword": "AI서버",
+      "keyword": "미디어텍",
       "hits": 2
     },
     {
-      "keyword": "ALD",
+      "keyword": "검사장비",
       "hits": 2
     },
     {
-      "keyword": "단수",
-      "hits": 2
-    },
-    {
-      "keyword": "wafer",
-      "hits": 2
-    },
-    {
-      "keyword": "JSR",
-      "hits": 2
-    },
-    {
-      "keyword": "SiC",
-      "hits": 2
-    },
-    {
-      "keyword": "파운드리",
-      "hits": 2
-    },
-    {
-      "keyword": "수출규제",
+      "keyword": "키옥시아",
       "hits": 2
     },
     {
@@ -654,39 +606,87 @@
       "hits": 2
     },
     {
-      "keyword": "원익IPS",
+      "keyword": "브로드컴",
       "hits": 2
     },
     {
-      "keyword": "HPSP",
+      "keyword": "ASIC",
       "hits": 2
     },
     {
-      "keyword": "에스앤에스텍",
+      "keyword": "샌디스크",
       "hits": 2
     },
     {
-      "keyword": "증착",
+      "keyword": "노광",
       "hits": 2
     },
     {
-      "keyword": "한미반도체",
+      "keyword": "가동률",
       "hits": 2
     },
     {
-      "keyword": "시스템반도체",
+      "keyword": "GaN",
       "hits": 2
     },
     {
-      "keyword": "TSMC",
+      "keyword": "SiC",
+      "hits": 2
+    },
+    {
+      "keyword": "웨이퍼",
+      "hits": 2
+    },
+    {
+      "keyword": "Micron",
+      "hits": 2
+    },
+    {
+      "keyword": "QLC",
+      "hits": 2
+    },
+    {
+      "keyword": "몰리브덴",
+      "hits": 2
+    },
+    {
+      "keyword": "TLC",
+      "hits": 2
+    },
+    {
+      "keyword": "Nvidia",
+      "hits": 2
+    },
+    {
+      "keyword": "이오테크닉스",
+      "hits": 2
+    },
+    {
+      "keyword": "DDR5",
+      "hits": 2
+    },
+    {
+      "keyword": "metrology",
       "hits": 1
     },
     {
-      "keyword": "etching",
+      "keyword": "e-beam",
       "hits": 1
     },
     {
-      "keyword": "윈본드",
+      "keyword": "CMP",
+      "hits": 1
+    },
+    {
+      "keyword": "backside_power",
+      "hits": 1
+    },
+    {
+      "keyword": "CPO",
+      "hits": 1
+    },
+    {
+      "keyword": "RIE",
       "hits": 1
     }
   ],
@@ -696,9 +696,10 @@
     "2D반도체",
     "3D IC",
     "4F2",
+    "AI서버",
+    "ALD",
     "ALE",
     "AS-ALD",
-    "ASIC",
     "Arm",
     "BCAT",
     "BEOL",
@@ -710,7 +711,6 @@
     "CoWoS",
     "Cu-Cu",
     "D2W",
-    "DDR5",
     "DDR6",
     "DTCO",
     "EMC",
@@ -725,14 +725,17 @@
     "GDDR",
     "HDP-CVD",
     "HKMG",
+    "HPSP",
     "IGZO",
+    "JSR",
     "KLA",
     "LPCVD",
+    "LPDDR",
     "MIM",
     "MOCVD",
     "MOL",
     "MR-MUF",
-    "Micron",
+    "MRAM",
     "MoS2",
     "OCD",
     "ONO",
@@ -741,11 +744,9 @@
     "PEALD",
     "PECVD",
     "PIM",
-    "PVD",
     "PowerVia",
     "RCAT",
     "RDL",
-    "RIE",
     "ReRAM",
     "RibbonFET",
     "Ru",
@@ -755,28 +756,23 @@
     "STT-MRAM",
     "SiGe",
     "SoIC",
-    "TLC",
     "TSV",
     "TiN",
-    "UCIe",
     "UMC",
     "VCAT",
     "VCT",
     "W2W",
     "ZAZ",
-    "backside_power",
     "bowing",
     "capex",
-    "chiplets",
-    "e-beam",
+    "etching",
     "export control",
-    "fab",
     "forksheet",
     "foundry",
+    "high-NA",
     "high-k",
     "immersion",
     "interposer",
-    "lithography",
     "low-k",
     "microbump",
     "nanosheet",
@@ -786,8 +782,9 @@
     "seam",
     "subsidy",
     "void",
-    "가동률",
+    "wafer",
     "감산",
+    "강유전체",
     "갭필",
     "건식식각",
     "게이트스택",
@@ -812,18 +809,13 @@
     "매립게이트",
     "매스리플로우",
     "몰딩",
-    "몰리브덴",
-    "미디어텍",
     "바텀업",
-    "박막",
     "백그라인딩",
     "버퍼다이",
     "번인",
     "보조금",
-    "브로드컴",
     "삼성파운드리",
     "새들핀",
-    "샌디스크",
     "선택비",
     "선택적증착",
     "섬코",
@@ -832,27 +824,30 @@
     "셀커패시턴스",
     "솔리다임",
     "솔브레인",
+    "수출규제",
     "스트링스택",
     "스퍼터링",
     "슬러리",
     "습식식각",
     "시높시스",
-    "시장점유율",
+    "시스템반도체",
+    "식각",
     "신에츠",
     "실리콘포토닉스",
     "어닐",
     "어드밴테스트",
     "어플라이드",
     "언더필",
+    "에스앤에스텍",
     "에피택시",
     "워피지",
     "웨스턴디지털",
-    "웨이퍼",
     "웨이퍼보우",
     "웨이퍼본딩",
     "웨이퍼투입",
-    "이오테크닉스",
+    "윈본드",
     "이온주입",
+    "인수",
     "인텔 파운드리",
     "일함수",
     "전구체",
@@ -868,13 +863,13 @@
     "케이던스",
     "케이씨텍",
     "코어다이",
-    "퀄컴",
     "크라이오식각",
     "트리플스택",
     "특수가스",
     "파크시스템스",
     "패널레벨",
     "팬아웃",
+    "펠리클",
     "평탄화",
     "포토레지스트",
     "포토마스크",
@@ -882,70 +877,46 @@
     "플라즈마식각",
     "피에스케이",
     "하나마이크론",
-    "하이브리드본딩",
     "화합물반도체"
   ],
   "negative_usage": [
     {
-      "keyword": "ETF",
-      "hits": 5
-    },
-    {
       "keyword": "급락",
-      "hits": 4
+      "hits": 2
     },
     {
       "keyword": "스마트폰",
-      "hits": 3
-    },
-    {
-      "keyword": "급등",
-      "hits": 1
-    },
-    {
-      "keyword": "갤럭시",
-      "hits": 1
-    },
-    {
-      "keyword": "시황",
-      "hits": 1
-    },
-    {
-      "keyword": "DX부문",
       "hits": 1
     }
   ],
   "passed_with_negative": [],
   "extract_failed": {
-    "total": 7,
+    "total": 6,
     "by_reason": {
-      "fetch_fail": 7
+      "fetch_fail": 6
     },
     "by_source": {
-      "메트로신문": 1,
-      "아시아경제": 1,
-      "Investing.com 한국어": 1,
-      "Technetbook": 1,
-      "쿠키뉴스": 1,
-      "Around Prague": 1,
-      "Traders Union": 1
+      "토큰포스트": 2,
+      "비즈니스포스트": 2,
+      "MLQ.ai": 1,
+      "gHacks": 1
     }
   },
   "selected_source_distribution": {
-    "핀포인트뉴스": 8,
-    "SemiEngineering": 7,
-    "전자신문": 7,
-    "EETimes": 6,
-    "뉴스핌": 4,
+    "핀포인트뉴스": 11,
+    "EETimes": 5,
+    "SemiEngineering": 4,
+    "디지털데일리": 4,
+    "연합뉴스": 4,
     "디일렉": 3,
-    "지디넷코리아": 3,
-    "ad-hoc-news.de": 3,
-    "한국신용신문": 2,
-    "Chosunbiz": 2,
-    "이코노미트리뷴": 2,
-    "헤럴드경제": 2,
-    "글로벌이코노믹": 2,
-    "제민일보": 2,
-    "서울경제": 2
+    "머니투데이": 3,
+    "IndexBox": 3,
+    "네이버 프리미엄콘텐츠": 3,
+    "글로벌이코노믹": 3,
+    "제민일보": 3,
+    "BigGo Finance": 2,
+    "시사저널e": 2,
+    "전자신문": 2,
+    "한국신용신문": 2
   }
 }
