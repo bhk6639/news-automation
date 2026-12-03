@@ -1,0 +1,1448 @@
+{
+  "generated_at": "2026-12-04T03:06:38.295691+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-04",
+  "stats": {
+    "collected_total": 311,
+    "after_resolve": 311,
+    "after_time_filter": 232,
+    "after_dedup": 231,
+    "after_score_filter": 15,
+    "extracted_success": 12,
+    "extracted_failed": 3
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "HPE’s CXL Card Will Let DDR4 Memory Work in DDR5 ProLiant Servers - H2S Media",
+      "date": "2026-12-03",
+      "source": "H2S Media",
+      "url": "https://www.how2shout.com/news/hpes-cxl-card-will-let-ddr4-memory-work-in-ddr5-proliant-servers.html",
+      "summary": "HPE’s CXL Card Will Let DDR4 Memory Work in DDR5 ProLiant Servers H2S Media",
+      "body": "HPE plans to let companies carry their old DDR4 memory into new servers that are built for DDR5. Announced at HPE Discover Barcelona on December 2, the offering pairs a Compute Express Link (CXL) add-in card with a controlled process for testing and reusing existing memory, according to HPE’s press release. It won’t be available until July 2027.\nHPE’s pitch is straightforward. AI buildouts have pushed DDR5 prices up, and plenty of businesses still own racks of perfectly usable DDR4 that won’t fit in their next servers. Reusing it lowers the bill for an upgrade.\nWhat CXL is, and why it makes this possible\nDDR4 and DDR5 aren’t interchangeable. The modules are keyed differently, run at different voltages, and need a memory controller built for that generation. A server designed for DDR5 simply has no DDR4 slots.\nCXL works around this. It’s an open interconnect standard that runs over the same physical lanes as PCIe, and one of the things it allows is a memory expander: a card with its own",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DDR5"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "DDR5",
+          "CXL"
+        ],
+        "summary_hits": [
+          "DDR5",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "date": "2026-12-03",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+      "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering.",
+      "body": "By Kartik Sahajpal and Prashant Dixit\n\nThe paradigm shift from monolithic dies to disaggregated chiplets has enabled system architects to combine interoperable specialized functions on a single system-in-package (SiP). Since its inception in 2022, Universal Chiplet Interconnect Express (UCIe) has provided a standardized foundation for these chiplet connections, and UCIe 4.0 further broadens the chiplet horizon by introducing a rich set of building blocks for specialized components for high-performance computing and AI applications.\n\nA successful chiplet system needs a predictable way to initialize, manage, secure, and recover its components while moving application data efficiently. UCIe 4.0 brings advances across these areas, including secure management, a dedicated protocol for memory chiplets, power-optimal link profiles, chiplet-level resets, management events, fail indication, and link training stall behavior.\n\nThis article summarizes enhancements introduced by UCIe 4.0, and expla",
+      "score": 5.0,
+      "score_raw": 14.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 10.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "UCIe",
+            "chiplet"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "chiplet",
+          "UCIe"
+        ],
+        "summary_hits": [
+          "chiplet",
+          "UCIe",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "date": "2026-12-03",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
+      "body": "UCIe.mem introduces a standardized, memory-technology-agnostic protocol for communication between compute and memory chiplets. Verifying its implementation requires support for diverse DUT interfaces, protocol-compliant transaction generation, and system-level validation across different memory configurations. Questa One Avery UCIe VIP provides a flexible verification framework that accommodates different levels of UCIe.mem integration, from early-stage DUT validation to complete system-level verification. Its protocol checkers, transaction trackers, configurable sequences, and scoreboard enable comprehensive protocol validation and facilitate efficient debug.\n\nRead the white paper here.\n\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
+      "score": 5.0,
+      "score_raw": 14.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 10.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "UCIe",
+            "chiplet"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "chiplet",
+          "UCIe"
+        ],
+        "summary_hits": [
+          "chiplet",
+          "UCIe",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK스퀘어, AI·반도체 투자 강화…SK하이닉스와 인력 교류 - 뉴스토마토",
+      "date": "2026-12-03",
+      "source": "뉴스토마토",
+      "url": "https://www.newstomato.com/ReadNews.aspx?no=1322907",
+      "summary": "SK스퀘어, AI·반도체 투자 강화…SK하이닉스와 인력 교류 뉴스토마토",
+      "body": "[뉴스토마토 박창욱 기자] SK스퀘어가 글로벌 인공지능(AI)·반도체 투자 경쟁력 강화에 나섭니다. SK하이닉스와 핵심 인력을 교류하고 미국 투자법인을 서부로 이전하는 등 글로벌 투자 역량을 높인다는 전략입니다.\n서울 중구 을지로에 위치한 SK스퀘어 사옥 전경. (사진=SK스퀘어)\n3일 SK스퀘어는 글로벌 AI·반도체 투자 실행력 강화에 초점을 맞춘 조직개편과 임원인사를 단행했다고 밝혔습니다.\n우선 SK하이닉스와 핵심 인력 교류를 통해 글로벌 투자 시너지 확대에 나섭니다. 한은석 SK하이닉스 코퍼레이트 디벨롭먼트 담당을 SK스퀘어 전략투자부문장으로 선임했으며, 송재승 기존 전략투자부문장은 SK하이닉스 코퍼레이트 디벨롭먼트 담당으로 이동합니다. 김동현 SK스퀘어 IR담당도 SK하이닉스 글로벌 IR담당으로 자리를 옮깁니다.\n글로벌 투자 네트워크 강화에도 나섭니다. 미 동부에 위치한 투자법인 SK스퀘어 아메리카스를 서부 샌프란시스코로 이전하고 신임 대표로 최동욱 SK차이나 공동대표를 선임했습니다.\nSK그룹의 AI 플라이휠 전략에 맞춰 전략투자부문을 중심으로 신규 투자와 기업가치 창출 전략(VCP)을 체계적으로 추진할 수 있도록 조직 구조도 재편했습니다.\n기존 전략",
+      "score": 4.29,
+      "score_raw": 12.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK스퀘어, 투자부문장에 SK하닉 임원 선임…반도체 투자 강화 - 연합인포맥스",
+      "date": "2026-12-03",
+      "source": "연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447892",
+      "summary": "SK스퀘어, 투자부문장에 SK하닉 임원 선임…반도체 투자 강화 연합인포맥스",
+      "body": "투자법인 SK스퀘어 아메리카스, 미 동부에서 서부로 이전\n(서울=연합인포맥스) 한종화 기자 = SK스퀘어[402340]가 SK하이닉스[000660]의 임원을 투자 부문장으로 데려오면서 반도체 투자 부문을 강화하는 조직개편을 단행했다.\nSK스퀘어는 한은석 SK하이닉스 코퍼레이트 디벨롭먼트 담당이 새롭게 SK스퀘어 전략투자부문장을 맡는다고 3일 밝혔다.\n기존의 송재승 SK스퀘어 전략투자부문장은 SK하이닉스 코퍼레이트 디벨롭먼트 담당으로 자리를 옮기며, 김동현 SK스퀘어 IR담당은 SK하이닉스 글로벌 IR담당으로 이동했다.\n이와 함께 미국 동부에 있던 투자법인 SK스퀘어 아메리카스를 서부 샌프란시스코로 옮겨 글로벌 투자 네트워크를 강화한다.\n이를 위해 최동욱 SK 차이나 공동대표를 SK스퀘어 아메리카스 대표로 선임했다.\n추가로 기존 전략담당 조직을 경영기획과 미래전략으로 나눠 기업위기관리(ERM) 기능을 강화했다.\nSK그룹의 AI 플라이휠(Flywheel) 전략에 맞춰 전략 투자 부문을 신규 투자와 기업가치창출(VCP)을 실행하는 구조로 만드는 작업의 일환이다.\nSK스퀘어는 리더십을 폭넓게 재편해 조직 활력을 제고한다는 방침이다. 이에 앞선 임원인사를 포함해 김효",
+      "score": 4.29,
+      "score_raw": 12.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares - Startup Fortune",
+      "date": "2026-12-03",
+      "source": "Startup Fortune",
+      "url": "https://startupfortune.com/micron-falls-to-719-as-chip-selloff-and-a-dram-lawsuit-weigh-on-the-shares/",
+      "summary": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares Startup Fortune",
+      "body": "Since June, Micron has lost close to half its value, while the lawsuit that gets the blame explains only a slice of it. December 17 is the next hard date if you own the stock or a chip ETF.\n$719.51 is the number to start with: it is where Micron Technology shares closed on Wednesday, December 2, down 1.65% from $731.58, according to MarketBeat's price data. Premarket trading had them off more than 3%. Benzinga pinned the slide on weakness across semiconductor stocks, fresh scrutiny of Nvidia and nagging worries about how long AI infrastructure spending can keep growing.\nThat leaves the memory maker well below where it stood when the price-fixing suit landed. One data source puts the June 25 peak at about $1,255. The Motley Fool says the stock is now 47% below its high, while Wisevoter's calculation comes out nearer 35%, so the drawdown depends on which peak and which close you use. Either way, it's a big give-back for a company that was the market's favorite AI memory trade a few month",
+      "score": 3.57,
+      "score_raw": 10.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Micron"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "Micron",
+          "DRAM"
+        ],
+        "summary_hits": [
+          "Micron",
+          "DRAM"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports - Analytics India Magazine",
+      "date": "2026-12-03",
+      "source": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/ai-news/micron-looks-to-hire-hbm-engineers-from-samsung-and-sk-hynix-in-south-korea-reports",
+      "summary": "Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports Analytics India Magazine",
+      "body": "Key takeaways\n- Micron is recruiting senior HBM engineers in Seoul to enhance its capabilities and compete with Samsung and SK Hynix.\n- The company is hiring for specialised positions in HBM design, marking a shift in its South Korean operations.\n- The recruitment focuses on experienced engineers from major rivals, indicating a competitive talent acquisition strategy.\n- Micron's South Korean subsidiary will manage employment, but engineers will report to the US headquarters for HBM design.\nUS-based memory chipmaker Micron Technology has begun recruiting senior high-bandwidth memory (HBM) R&D engineers in Seoul, South Korea. This move could help it attract talent from rivals Samsung Electronics and SK Hynix.\nThe company is hiring for three specialised positions through its South Korean subsidiary, Micron Semiconductor Korea, according to a report by South Korea's Electronic Times. The appointments will support Micron's HBM design operations under its US headquarters.\nThe three positions",
+      "score": 3.57,
+      "score_raw": 10.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Micron",
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "Micron",
+          "하이닉스",
+          "삼성전자",
+          "HBM"
+        ],
+        "summary_hits": [
+          "Micron",
+          "하이닉스",
+          "삼성전자",
+          "HBM"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Micron Recruits HBM Engineers in Seoul - Wisevoter",
+      "date": "2026-12-03",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/03/micron-recruits-hbm-engineers-seoul",
+      "summary": "Micron Recruits HBM Engineers in Seoul Wisevoter",
+      "body": "Micron Recruits HBM Engineers in Seoul\nThe US chipmaker is hiring three high-bandwidth memory roles through its South Korean subsidiary to bolster its competitive position.\nUpdated on Dec. 3, 2026 in Semiconductors by Wisevoter Tech Desk\nMicron Technology is recruiting three specialized HBM engineering positions through its South Korean subsidiary, Micron Semiconductor Korea, which currently employs around 20 to 40 people. The new engineers would report directly to the HBM design architecture organization at Micron's US headquarters.\nWhy it matters\nMicron holds an 18% share of the global HBM market by revenue, trailing SK Hynix at 50% and Samsung at 33% in Q2 2026. Offering Seoul-based roles could help the company overcome relocation barriers that have constrained recruiting for specialized memory engineers.\nThe three roles are principal HBM design architect, senior HBM SIPI engineer, and ESD and latch-up staff engineer. Micron's Korean subsidiary handles employment contracts, human re",
+      "score": 3.57,
+      "score_raw": 10.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Micron"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "Micron",
+          "HBM"
+        ],
+        "summary_hits": [
+          "Micron",
+          "HBM"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
+      "date": "2026-12-04",
+      "source": "THELEC_반도체",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66315",
+      "summary": "SK하이닉스가 미래기술연구원의 연구 범위를 첨단 패키징까지 확대하고 새 연구원장(CTO)에 김종환 D램개발 부문장을 승진 보임했다. 미국에는 빅테크 고객 전담 조직을 신설해 맞춤형 메모리를 기획 단계부터 고객과 함께 개발한다.SK하이닉스는 차세대 기술 연구 조직과 글로벌 거점, 고객 전담 조직을 신설하는 2027년 조직개편과 임원인사를 단행했다고 3일 밝혔다.김 연구원장은 차선용 사장의 후임이다. 차 사장은 지난 10월 30일 발표된 2027년 사장단 인사에서 개발총괄에 보임된 뒤 미래기술연구원장을 겸임해 왔다.신임 D램개발 부문장",
+      "body": "SK하이닉스가 미래기술연구원의 연구 범위를 첨단 패키징까지 확대하고 새 연구원장(CTO)에 김종환 D램개발 부문장을 승진 보임했다. 미국에는 빅테크 고객 전담 조직을 신설해 맞춤형 메모리를 기획 단계부터 고객과 함께 개발한다.\nSK하이닉스는 차세대 기술 연구 조직과 글로벌 거점, 고객 전담 조직을 신설하는 2027년 조직개편과 임원인사를 단행했다고 3일 밝혔다.\n김 연구원장은 차선용 사장의 후임이다. 차 사장은 지난 10월 30일 발표된 2027년 사장단 인사에서 개발총괄에 보임된 뒤 미래기술연구원장을 겸임해 왔다.\n신임 D램개발 부문장은 D램 설계 전문가인 김형수 담당이 맡는다. 최준기 담당과 박명수 담당은 각각 패키지앤테스트(P&T) 부문장과 글로벌 세일즈 부문장으로 승진 보임됐다.\n미래기술연구원은 조직이 커진다. 산하에 '선행 R&D' 조직을 신설한다. 선행 R&D 조직은 혁신 소자와 신물질 등 차세대 원천기술 연구를 전담한다. 기존 P&T 부문 산하 첨단 패키징(Advanced PKG) 연구 조직도 미래기술연구원 산하로 이관하기로 했다.\n윤풍영 사장이 이끄는 코퍼레이트 센터 총괄 산하에는 최고재무책임자(CFO) 직책을 새로 마련했다. 김우현 부문장이 ",
+      "score": 3.57,
+      "score_raw": 10.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "메모리"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "DRAM",
+          "메모리"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "The Peripheral Challenge Of Physical AI",
+      "date": "2026-12-03",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering.",
+      "body": "Most physical AI discussions begin with models and accelerators. Yet a robot, vehicle, drone, or industrial machine can only reason about the physical world through the signals its peripherals capture, and it can only act through the control and output paths connected to those peripherals.\n\nThat places peripheral architecture directly in the sensing-to-action loop. Cameras, microphones, inertial sensors, encoders, displays, motor controllers, and safety devices produce and consume data with different rates, formats, and timing requirements. The challenge is not simply to connect more devices. It is to preserve the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.\n\nThe design must preserve sensor context, fit within power, area, pin, and thermal limits, and remain predictable while high-bandwidth streams, control traffic, audio, display updates, interrupts, and actuation feedback operate together.\n\nFig. 1",
+      "score": 2.68,
+      "score_raw": 7.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 5.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "peripheral"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "peripheral"
+        ],
+        "summary_hits": [
+          "peripheral",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Accelerating High-Reliability PoL Converter Design",
+      "date": "2026-12-03",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
+      "summary": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-Reliability PoL Converter Design appeared first on Semiconductor Engineering.",
+      "body": "The RIC70847 Design Tool is an Excel-based design aid for engineers developing point-of-load (PoL) converters with the RIC70847. The tool performs key design calculations, generates component recommendations, and provides performance estimates based on user-defined operating requirements.\n\nThe RIC70847 is a radiation-hardened synchronous buck controller with integrated gate drivers designed for PoL power conversion in space and other high-reliability applications. It supports input voltages up to 17.1 V and is well-suited for powering FPGA, ASIC, and DSP core rails where efficiency, regulation accuracy, and reliability are critical.\n\nRather than manually calculating component values and iterating through multiple design spreadsheets, users can quickly evaluate a converter design and review its expected performance before moving into schematic capture and hardware development. Ready to get started? Download the RIC70847 Design Tool and application note to begin evaluating your own conve",
+      "score": 2.68,
+      "score_raw": 7.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 5.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "신뢰성"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "신뢰성"
+        ],
+        "summary_hits": [
+          "신뢰성",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "국산 AI 반도체, 국제표준 기반 검증부터 글로벌 진출까지…전남광주에 ‘AI 반도체 검증센터’ 개소 - 인공지능신문",
+      "date": "2026-12-03",
+      "source": "인공지능신문",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43028",
+      "summary": "국산 AI 반도체, 국제표준 기반 검증부터 글로벌 진출까지…전남광주에 ‘AI 반도체 검증센터’ 개소 인공지능신문",
+      "body": "과기정통부 120억원 규모 사업 추진…호환성·안정성·성능·사용성·확장성 등 5대 분야 검증, PCI-SIG 국제인증 획득 및 MLPerf 기반 성능평가 지원\n국산 인공지능(AI) 반도체의 성능과 신뢰성을 객관적으로 입증하고 상용화와 해외시장 진출을 지원하는 전문 검증 인프라가 구축됐다. 인공지능산업융합사업단(AICA·단장 곽재도)은 3일 전남광주통합특별시 북구 첨단3지구 AI집적단지에서 ‘AI 반도체 검증센터’ 개소식을 개최하고 본격적인 운영에 들어갔다.\n검증센터는 과학기술정보통신부가 2025년부터 2027년까지 총 120억원을 지원하는 ‘AI 반도체 사업화 적시지원’ 사업의 일환으로 구축됐다. 정보통신산업진흥원(NIPA)이 전담하고 AICA가 수행한다.\n347.1㎡ 규모의 검증센터는 기업의 반도체 설계 구조와 연산 아키텍처 등 기술자산을 보호하기 위한 보안 전용 검증공간과 비공개 시험환경을 갖췄다. 국제표준을 기반으로 호환성·안정성·성능·사용성·확장성 등 5대 분야를 종합적으로 평가한다. AI 반도체와 서버 간 통신 및 호환성에 관한 PCI-SIG 국제인증 획득을 지원하고 글로벌 AI 성능평가 기준인 엠엘퍼프(MLPerf)를 활용한 성능검증도 수행한다.\n고",
+      "score": 2.5,
+      "score_raw": 7.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "AI반도체",
+          "반도체"
+        ],
+        "summary_hits": [
+          "AI반도체",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "젠슨 황 \"AI 에이전트, 실제 투입 전 가상공간서 검증해야\"",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66310",
+      "source": "THELEC_반도체",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 3.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "엔비디아"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "엔비디아"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "엔비디아, 스페이스X와 우주 데이터센터 만든다",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66244",
+      "source": "THELEC_반도체",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "엔비디아"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "엔비디아"
+        ],
+        "summary_hits": [
+          "엔비디아"
+        ],
+        "negative_hits": [
+          "갤럭시"
+        ]
+      }
+    },
+    {
+      "title": "삼성전자, CES 2027 개막 이틀 전 단독 행사 '더 퍼스트 룩 2027' 개최",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=343860",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자"
+        ],
+        "summary_hits": [
+          "삼성전자"
+        ],
+        "negative_hits": [
+          "가전"
+        ]
+      }
+    },
+    {
+      "title": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-reportedly-axes-car-chip-031409793.html",
+      "source": "Yahoo Finance",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "인텔"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "인텔"
+        ],
+        "summary_hits": [
+          "인텔"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Walmart Lenovo IdeaPad Slim 3 Deal Ends Thursday: Renamed 2023 AMD Chip, Memory Layout Unstated - Tech Times",
+      "url": "https://www.techtimes.com/articles/332080/20261203/walmart-lenovo-ideapad-slim-3-deal-ends-thursday-renamed-2023-amd-chip-memory-layout-unstated.htm",
+      "source": "Tech Times",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD"
+        ],
+        "summary_hits": [
+          "AMD"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "퀄컴, 아태 스타트업 15곳 엣지 AI 개발 지원",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66301",
+      "source": "THELEC_반도체",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "퀄컴"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "퀄컴"
+        ],
+        "summary_hits": [
+          "퀄컴"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "AMD, HPE와 랙 스케일 AI 협력 확대",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66297",
+      "source": "THELEC_반도체",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD"
+        ],
+        "summary_hits": [
+          "AMD"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "퀄컴, ‘퀄컴 AI 이노베이터 프로그램 2026–APAC 데모 데이’에서 엣지 AI 혁신 선보여",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=343862",
+      "source": "KIPOST",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "퀄컴"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "퀄컴"
+        ],
+        "summary_hits": [
+          "퀄컴"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "JP모간운용 \"韓 반도체 초고수익 정상화…달러-원, 장기적으로 1,000원\" - 연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447901",
+      "source": "연합인포맥스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "10대 로펌 대표 구속, 반도체기술 유출 사건 연루됐다 - 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25484521",
+      "source": "중앙일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "나주시, 반도체 연관기업 유치에 총력전 돌입 - 진일보 | 전남일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089649",
+      "source": "진일보 | 전남일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "원자로에 반도체 생산시설···원자력연, 요르단에 첫 기술 수출 - 헬로디디",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114112",
+      "source": "헬로디디",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 업종 조정장 멀지 않았다? [한경 프리미엄9 TODAY] - 한국경제",
+      "url": "https://www.hankyung.com/article/2026120381751",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "정진욱, 광주 남구 미래차 첨단반도체 실증센터 구축 예산 10억 확보 - KBC광주방송",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612030056",
+      "source": "KBC광주방송",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "2026 대한민국을 뒤흔든 반도체...호황 언제까지 - 지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261202163134",
+      "source": "지디넷코리아",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 호황에 재정·산업정책 총동원…한국경제, AI중심 성장세 이어간다 - 재외동포신문",
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62074",
+      "source": "재외동포신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[사설]‘반도체 기술탈취’ 대형 로펌 대표 구속… 더 무겁게 처벌해야 - 동아일보",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261203/135140760/2",
+      "source": "동아일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 끌고 K-소비재 밀고… 수출 1조 달러 시대 62년 만에 1만 배 - K-공감",
+      "url": "https://gonggam.korea.kr/newsContentView.es?mid=a12501000000&section_id=NCCD_POLICY_TOTAL&content=&code_cd=&nPage=2&b_list=9&news_id=e4a4dfd8-e352-46a6-ae02-9e5ae4fa1a8b",
+      "source": "K-공감",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 측근들도 집중 공격.. 반도체 불법유출 알고도 앨리스황과 관계 '인정'[젠슨 황 청문회] - 한국경제",
+      "url": "https://www.hankyung.com/article/202612048567i",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "서정대, 호서대·아산시와 한국·베트남 잇는 반도체 엔지니어 키운다 - 한국대학신문",
+      "url": "https://news.unn.net/news/articleView.html?idxno=601991",
+      "source": "한국대학신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "Micron (MU) vs. Broadcom (AVGO) — Which AI Chip Stock Is the Better Buy Ahead of December Earnings? - TipRanks",
+      "url": "https://www.tipranks.com/news/micron-mu-vs-broadcom-avgo-which-ai-chip-stock-is-the-better-buy-ahead-of-december-earnings",
+      "source": "TipRanks",
+      "score": 10.0,
+      "reason": "fetch_fail"
+    },
+    {
+      "title": "반도체 호황에… 소부장 구직 지원자 2배로 껑충 - 동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261203/135140004/2",
+      "source": "동아일보",
+      "score": 8.5,
+      "reason": "fetch_fail"
+    },
+    {
+      "title": "AI 때문에…메모리·시스템 반도체 설계 장벽 허물어진다 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/03/RTVWJHYYDRCWJKVR6R22UJOK4I/",
+      "source": "조선일보",
+      "score": 7.0,
+      "reason": "no_body"
+    }
+  ]
+}
