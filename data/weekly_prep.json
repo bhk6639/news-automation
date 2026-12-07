@@ -1,33 +1,343 @@
 {
-  "generated_at": "2026-12-01T03:30:46.729000+09:00",
+  "generated_at": "2026-12-08T03:30:36.442783+09:00",
   "window": {
-    "today": "2026-12-01",
-    "window_start": "2026-11-24",
-    "window_end": "2026-11-30",
-    "prev_briefing_date": "2026-11-23"
+    "today": "2026-12-08",
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-07",
+    "prev_briefing_date": "2026-11-30"
   },
   "empty": false,
   "pages": [
     {
-      "page_id": "42215d7e-f6ef-811e-b91d-dcd07bb6dfc4",
-      "page_url": "https://app.notion.com/p/11-24-Fujitsu-s-2nm-Monaka-Chip-Sees-Order-Surge-Rushes-to-Secure-More-TSMC-Capacity-42215d7ef6ef811eb91ddcd07bb6dfc4",
-      "headline": "11/24 Fujitsu's 2nm Monaka Chip Sees Order Surge, Rushes to Secure More TSMC Capacity",
-      "date": "2026-11-24",
-      "link": "https://finance.biggo.com/news/ca0bbc6d-55ae-42dc-81b0-d6bcace402f5",
-      "summary": "후지쯔의 2nm 서버 CPU '모나카'가 출시 직후 예상을 크게 뛰어넘는 주문 급증을 기록하며 TSMC 선단공정 캐파 확보 협상에 나섰다. 미국·중국 외 공급망 수요가 일본, 미국, 유럽 고객에서 증가하며 방위·금융·공공 분야로 확산 중이다.",
+      "page_id": "42915d7e-f6ef-811f-8ab7-d24e2e08ffd8",
+      "page_url": "https://app.notion.com/p/12-1-AI-3D-D-42915d7ef6ef811f8ab7d24e2e08ffd8",
+      "headline": "12/1 [오늘 이 종목] 피지컬 AI 본격화 '티로보틱스' · 3D D램 핵심장비 '비아트론' - 머니투데이",
+      "date": "2026-12-01",
+      "link": "https://www.mt.co.kr/stock/2026/11/30/2026113011127016793",
+      "summary": "비아트론이 차세대 3D D램의 수직 적층 시대에 대비해 핵심 증착장비 국산화에 나서며 주목받고 있다. 티로보틱스는 CES 2027 참가를 기점으로 산업용 휴머노이드 사업 본격화를 추진한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42915d7e-f6ef-8139-b33a-c393d2a40e8c",
+      "page_url": "https://app.notion.com/p/12-1-Coarse-Grained-Data-Access-In-3D-Stacked-HBM-On-GPU-With-Fine-Pitch-TSVs-imec-SK-hynix-Sem-42915d7ef6ef8139b33ac393d2a40e8c",
+      "headline": "12/1 Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix) - SemiEngineering",
+      "date": "2026-12-01",
+      "link": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+      "summary": "imec·SK하이닉스 연구진이 3D HBM-on-GPU 스택의 미세 피치 TSV와 하이브리드 본딩 집적 한계를 DTCO로 분석했다. 기판 두께, TSV 종횡비, KOZ 민감도를 공동 최적화해 초고밀도 수직 인터커넥트의 현실적 설계 범위를 도출했다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42915d7e-f6ef-8149-b3d1-fdac536b864c",
+      "page_url": "https://app.notion.com/p/12-1-TSMC-s-New-AI-Design-Kit-Tackles-The-Company-s-1-4nm-Process-Insanely-Longer-Development-Cycle-42915d7ef6ef8149b3d1fdac536b864c",
+      "headline": "12/1 TSMC's New AI Design Kit Tackles The Company's 1.4nm Process' Insanely Longer Development Cycle; Delivers Results With A 33% Timeline Reduction - Wccftech",
+      "date": "2026-12-01",
+      "link": "https://wccftech.com/tsmc-ai-design-kit-1-4nm-process-33-percent-timeline-reduction/",
+      "summary": "TSMC는 1.4nm 공정의 복잡한 설계 규칙으로 인한 긴 개발 주기 문제를 AI 에이전트를 활용한 AI Design Kit(ADK)로 해결한다. ADK는 수십 년의 제조 노하우를 AI가 접근 가능한 지식 자산으로 변환해 개발 기간을 18개월에서 12개월로 33% 단축시킨다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "42915d7e-f6ef-8162-b768-e7c9f279682a",
+      "page_url": "https://app.notion.com/p/12-1-SK-D-42915d7ef6ef8162b768e7c9f279682a",
+      "headline": "12/1 SK하이닉스 미국 D램 투자로 마이크론과 경쟁 전망, \"메모리 업황 불안해 수익성에 부담\" - 비즈니스포스트",
+      "date": "2026-12-01",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453344",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42915d7e-f6ef-8170-8d06-ced862a2242f",
+      "page_url": "https://app.notion.com/p/12-1-SKMP-SK-EUV-2-42915d7ef6ef81708d06ced862a2242f",
+      "headline": "12/1 SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전 - 디일렉",
+      "date": "2026-12-01",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66131",
+      "summary": "SKMP가 SK하이닉스의 EUV 노광 공정용 신너 신규 공급사로 선정되며 이엔에프테크놀로지와 2파전 구도가 형성됐다. 신너는 포토레지스트 도포 전후 공정에 쓰이는 용제로, SK하이닉스는 조달처 이원화로 소재 수급 안정성을 높이게 됐다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42915d7e-f6ef-81a3-95fc-fcd53e352a9b",
+      "page_url": "https://app.notion.com/p/12-1-400-AI-42915d7ef6ef81a395fcfcd53e352a9b",
+      "headline": "12/1 400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준 - 지디넷코리아",
+      "date": "2026-12-01",
+      "link": "https://zdnet.co.kr/view/?no=20261201144809",
+      "summary": "삼성전자는 430단대 V10 낸드를 온디바이스 AI 전용 메모리 'z낸드-O'에 우선 적용하는 전략을 추진 중이다. z낸드-O는 TSV로 칩을 수직 연결해 데이터 전송 속도와 전력 효율을 동시에 높인 차세대 메모리다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42815d7e-f6ef-81da-b049-d3354cdb1952",
+      "page_url": "https://app.notion.com/p/12-1-2035-IndexBox-42815d7ef6ef81dab049d3354cdb1952",
+      "headline": "12/1 오탄화철 시장 2035 전망: 반도체 박막 증착 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "date": "2026-12-01",
+      "link": "https://www.indexbox.io/ko/blog/iron-pentacarbonyl-market-forecast-to-2035-demand-accelerates-on-next-generation-memory-and-cvd-precursor-needs/",
+      "summary": "글로벌 오탄화철 시장이 차세대 메모리와 CVD 금속유기 전구체 수요 확대에 힘입어 2035년까지 성장할 것으로 전망됐다. 주요 수요처는 자기 저장소자·RRAM용 반도체 CVD 공정과 특수 광학 코팅이며 고순도 요건이 시장 진입장벽으로 작용한다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-8117-b731-d20736b10d9f",
+      "page_url": "https://app.notion.com/p/12-2-HPE-DDR4-CXL-Mezha-net-42a15d7ef6ef8117b731d20736b10d9f",
+      "headline": "12/2 HPE, DDR4 메모리를 최신 서버에서 재사용할 수 있도록 CXL 확장 카드를 제공할 계획 - Mezha.net",
+      "date": "2026-12-02",
+      "link": "https://mezha.net/ko/news/mezha-25491d8b8d0c399e86a87ee2_hpe-plans-ddr4-reuse-in-newer/",
+      "summary": "HPE가 CXL 확장 카드를 통해 DDR4 메모리를 최신 DDR5 서버에서 재활용할 수 있는 솔루션을 2027년 7월부터 ProLiant 서버에 제공할 계획을 발표했다. 기존 DDR4 재고를 폐기하지 않고 엔터프라이즈 서버에서 계속 활용해 고객의 IT 비용을 절감하는 메모리 확장 전략이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-811d-b40a-c23eb0dcfb12",
+      "page_url": "https://app.notion.com/p/12-2-AI-42a15d7ef6ef811db40ac23eb0dcfb12",
+      "headline": "12/2 아마존·구글도 AI 반도체 외부 판매 속도…엔비디아 독주에 도전장 - 동아일보",
+      "date": "2026-12-02",
+      "link": "https://www.donga.com/news/Economy/article/all/20261202/135130445/1",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "글로벌",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-8165-8140-e1cf561befa6",
+      "page_url": "https://app.notion.com/p/12-2-Tohoku-and-Aisin-s-STT-MRAM-AI-Chip-Boots-in-65-7-ms-Without-DRAM-or-an-SSD-Hardware-Busters-42a15d7ef6ef81658140e1cf561befa6",
+      "headline": "12/2 Tohoku and Aisin's STT-MRAM AI Chip Boots in 65.7 ms Without DRAM or an SSD - Hardware Busters",
+      "date": "2026-12-02",
+      "link": "https://hwbusters.com/news/tohoku-and-aisins-stt-mram-ai-chip-boots-in-65-7-ms-without-dram-or-an-ssd/",
+      "summary": "도호쿠대학과 아이신이 32MB 온다이 STT-MRAM을 탑재한 16nm AI SoC를 개발해 DRAM·SSD 없이 65.7ms 부팅을 달성했다. 비휘발성 메모리를 연산 소자와 통합해 AI 추론 시 데이터 전송 지연을 없애는 새로운 메모리-프로세서 통합 아키텍처를 제시했다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-816b-bf94-f60f34c6e487",
+      "page_url": "https://app.notion.com/p/12-2-8-6-OLED-OLEDoS-42a15d7ef6ef816bbf94f60f34c6e487",
+      "headline": "12/2 선익시스템, 8.6세대 OLED·OLEDoS 증착 기술로 수주 성과 확대 - 플레이포럼",
+      "date": "2026-12-02",
+      "link": "https://www.playforum.net/news/articleView.html?idxno=635992",
+      "summary": "선익시스템이 8.6세대 OLED 및 OLEDoS 증착장비 분야에서 올해 총 5건의 양산 프로젝트를 수주하며 예년 대비 약 3~4배 수주 성과를 거뒀다. 고해상도 스마트글래스용 OLEDoS 시장 성장에 맞춰 초소형 디스플레이 양산 증착 기술 경쟁력을 강화하고 있다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-8182-b332-f7fad5eea6a4",
+      "page_url": "https://app.notion.com/p/12-2-SK-30V-1000-42a15d7ef6ef8182b332f7fad5eea6a4",
+      "headline": "12/2 삼성전자·SK하이닉스, 30V 핀펫 첫 시연…1000단 낸드 벽 깼다 - 한국신용신문",
+      "date": "2026-12-02",
+      "link": "https://www.creditnews.kr/news/articleView.html?idxno=33243",
+      "summary": "삼성전자·SK하이닉스 등 5개사가 imec과 1000단 이상 3D 낸드용 고전압 핀펫을 공동 개발해 세계 최초 동작 시연에 성공했다. 30V 이상을 견디는 소형 핀펫 소자로 단수 증가 시 발생하는 전압·면적 한계를 돌파하며 IEDM 2026에서 공식 발표 예정이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42a15d7e-f6ef-81b9-9a38-e5351a94e075",
+      "page_url": "https://app.notion.com/p/12-2-D-OBC-42a15d7ef6ef81b99a38e5351a94e075",
+      "headline": "12/2 하이닉스, 美 오하이오 D램 공장설 '부인'...투자 가능성은 열어둬 - OBC 뉴스",
+      "date": "2026-12-02",
+      "link": "https://www.theonetv.kr/news/articleView.html?idxno=256566",
+      "summary": "SK하이닉스가 미국 오하이오주 D램 공장 연내 착공 보도를 공식 부인하면서도 메모리 경쟁력 강화를 위한 다양한 투자 방안은 계속 검토 중이라는 입장을 밝혔다. 미국 반도체 투자세액공제 시한과 인텔 오하이오 캠퍼스 활용 협의설이 맞물리며 미국 현지 D램 생산 가능성에 대한 시장의 주목이 이어지고 있다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-8101-8ecb-d9bc747f8296",
+      "page_url": "https://app.notion.com/p/12-3-HPE-s-CXL-Card-Will-Let-DDR4-Memory-Work-in-DDR5-ProLiant-Servers-H2S-Media-42b15d7ef6ef81018ecbd9bc747f8296",
+      "headline": "12/3 HPE's CXL Card Will Let DDR4 Memory Work in DDR5 ProLiant Servers - H2S Media",
+      "date": "2026-12-03",
+      "link": "https://www.how2shout.com/news/hpes-cxl-card-will-let-ddr4-memory-work-in-ddr5-proliant-servers.html",
+      "summary": "HPE는 2027년 7월 출시 예정인 CXL 애드인 카드를 통해 기존 DDR4 메모리를 DDR5 전용 서버에서 재사용할 수 있도록 지원한다. CXL은 PCIe 레인 위에서 동작하는 메모리 확장 인터커넥트 표준으로, DDR4와 DDR5 간 하드웨어 비호환성을 우회할 수 있다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-811e-aa33-e507f606e888",
+      "page_url": "https://app.notion.com/p/12-3-AI-42b15d7ef6ef811eaa33e507f606e888",
+      "headline": "12/3 AI 때문에…메모리·시스템 반도체 설계 장벽 허물어진다 - 조선일보",
+      "date": "2026-12-03",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/03/RTVWJHYYDRCWJKVR6R22UJOK4I/",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-817d-978c-fa89f75cf1f5",
+      "page_url": "https://app.notion.com/p/12-3-SK-AI-SK-42b15d7ef6ef817d978cfa89f75cf1f5",
+      "headline": "12/3 SK스퀘어, AI·반도체 투자 강화…SK하이닉스와 인력 교류 - 뉴스토마토",
+      "date": "2026-12-03",
+      "link": "https://www.newstomato.com/ReadNews.aspx?no=1322907",
+      "summary": "SK스퀘어는 SK하이닉스 임원을 전략투자부문장으로 영입하는 인력 교류를 통해 AI·반도체 투자 역량을 강화한다. 미국 투자법인을 동부에서 샌프란시스코 서부로 이전해 AI 스타트업 투자 네트워크를 확장한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-8199-bf55-e86983866ff9",
+      "page_url": "https://app.notion.com/p/12-3-Micron-MU-vs-Broadcom-AVGO-Which-AI-Chip-Stock-Is-the-Better-Buy-Ahead-of-December-Earni-42b15d7ef6ef8199bf55e86983866ff9",
+      "headline": "12/3 Micron (MU) vs. Broadcom (AVGO) — Which AI Chip Stock Is the Better Buy Ahead of December Earnings? - TipRanks",
+      "date": "2026-12-03",
+      "link": "https://www.tipranks.com/news/micron-mu-vs-broadcom-avgo-which-ai-chip-stock-is-the-better-buy-ahead-of-december-earnings",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-81e5-b9be-d3b8a93960d9",
+      "page_url": "https://app.notion.com/p/12-3-2-42b15d7ef6ef81e5b9bed3b8a93960d9",
+      "headline": "12/3 반도체 호황에… 소부장 구직 지원자 2배로 껑충 - 동아일보",
+      "date": "2026-12-03",
+      "link": "https://www.donga.com/news/Economy/article/all/20261203/135140004/2",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-81ec-ac5a-f893a348f6b9",
+      "page_url": "https://app.notion.com/p/12-3-Building-A-Stronger-Foundation-For-Chiplet-Innovation-With-UCIe-4-0-42b15d7ef6ef81ecac5af893a348f6b9",
+      "headline": "12/3 Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "date": "2026-12-03",
+      "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+      "summary": "UCIe 4.0은 칩렛 기반 시스템의 초기화·관리·보안·복구와 메모리 칩렛 전용 프로토콜을 포함하는 표준 확장판이다. 고성능 컴퓨팅과 AI 응용에 특화된 전력 최적화 링크 프로파일과 칩렛 수준 리셋·관리 이벤트 기능이 추가됐다.",
+      "summary_empty": false,
+      "categories": [
+        "설계"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-81f7-947e-d853e3326fec",
+      "page_url": "https://app.notion.com/p/12-3-Micron-Looks-to-Hire-HBM-Engineers-From-Samsung-and-SK-Hynix-in-South-Korea-Reports-Analytic-42b15d7ef6ef81f7947ed853e3326fec",
+      "headline": "12/3 Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports - Analytics India Magazine",
+      "date": "2026-12-03",
+      "link": "https://analyticsindiamag.com/ai-news/micron-looks-to-hire-hbm-engineers-from-samsung-and-sk-hynix-in-south-korea-reports",
+      "summary": "마이크론이 서울에서 HBM 설계 아키텍트·SIPI·ESD 전문가 등 3개 직군을 한국 자회사를 통해 채용 중이며, 미국 본사 HBM 설계조직에 보고하는 구조다. 현재 글로벌 HBM 시장 점유율 18%인 마이크론이 삼성·SK하이닉스 출신 엔지니어를 직접 공략해 경쟁력 강화에 나섰다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42c15d7e-f6ef-810f-ad28-ec64663a6281",
+      "page_url": "https://app.notion.com/p/12-4-3-1-SK-2-42c15d7ef6ef810fad28ec64663a6281",
+      "headline": "12/4 삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위 | - 연합인포맥스",
+      "date": "2026-12-04",
+      "link": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448101",
+      "summary": "삼성전자의 3분기 낸드 매출은 전분기 대비 21.4% 증가한 280억달러로 점유율 27.9% 1위를 기록했으며, SK하이닉스는 24.1% 증가한 177억달러로 2위였다. 키옥시아는 40% 증가율로 3위(150억달러)에 올랐으며 ASP 상승과 비트 출하량 성장이 주요 요인이었다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42c15d7e-f6ef-8198-ab84-e093227c4311",
+      "page_url": "https://app.notion.com/p/12-4-3-D-1926-SK-66-5-FAM-Times-42c15d7ef6ef8198ab84e093227c4311",
+      "headline": "12/4 3분기 D램 매출 1926억달러, 삼성·SK 점유율 66.5% - 팸타임스 FAM Times",
+      "date": "2026-12-04",
+      "link": "https://www.famtimes.co.kr/news/articleView.html?idxno=706186",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42c15d7e-f6ef-81a5-a883-e146939b6176",
+      "page_url": "https://app.notion.com/p/12-4-Rush-to-Snap-Up-100-EUV-Lithography-Machines-Musk-s-Wafer-Fab-Unveils-New-Key-Progress-36-42c15d7ef6ef81a5a883e146939b6176",
+      "headline": "12/4 Rush to Snap Up 100 EUV Lithography Machines? Musk's Wafer Fab Unveils New Key Progress - 36氪",
+      "date": "2026-12-04",
+      "link": "https://eu.36kr.com/en/p/4097498119947267",
+      "summary": "테슬라의 텍사스 웨이퍼 팹은 2027년 상반기 장비 커미셔닝과 2027년 6월 첫 테스트 칩 생산, 2028년 말 양산을 목표로 진행 중이다. 완공 후 2032년 이후 월 100만장 웨이퍼 생산을 목표로 하며, EUV 장비 100대 확보 계획도 포함된다.",
       "summary_empty": false,
       "categories": [
         "파운드리",
-        "설계"
+        "장비소재"
       ]
     },
     {
-      "page_id": "42215d7e-f6ef-8158-b550-ec407f4bb426",
-      "page_url": "https://app.notion.com/p/11-24-TSMC-files-application-for-proposed-2nm-chip-fab-in-Brazos-County-Texas-42215d7ef6ef8158b550ec407f4bb426",
-      "headline": "11/24 TSMC files application for proposed 2nm chip fab in Brazos County, Texas",
-      "date": "2026-11-24",
-      "link": "https://www.datacenterdynamics.com/en/news/tsmc-files-application-for-proposed-2nm-chip-fab-in-brazos-county-texas/",
-      "summary": "TSMC가 텍사스주 브레이조스 카운티 약 3,232에이커 부지에 2nm 반도체 팹 건설 신청서를 텍사스 주 감사관실에 제출했다. 현재 토지 매입은 완료되지 않았으며 애리조나와 텍사스를 비교 평가 중으로 최종 입지 결정은 미정이다.",
+      "page_id": "42c15d7e-f6ef-81b8-bef9-ff860252f33d",
+      "page_url": "https://app.notion.com/p/12-4-CXL-MD310-www-ebn-co-kr-42c15d7ef6ef81b8bef9ff860252f33d",
+      "headline": "12/4 삼성 차세대 CXL 'MD310' 전파등록…상용화 잰걸음 - www.ebn.co.kr",
+      "date": "2026-12-04",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733679",
+      "summary": "삼성전자는 CXL 3.2·PCIe 6.0을 지원하는 메모리 모듈 MD310의 전파 적합등록을 완료하고 내년 초 고객사 샘플 공급을 목표로 상용화 절차를 진행 중이다. MD310은 모듈당 256GB 용량과 초당 72GB 대역폭을 제공하며, CPU 메모리 채널 추가 없이 용량과 대역폭을 확장하는 CMM-D 제품이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42c15d7e-f6ef-81c1-a0bb-cc9e69189ed6",
+      "page_url": "https://app.notion.com/p/12-4-SK-9-EMIB-T-42c15d7ef6ef81c1a0bbcc9e69189ed6",
+      "headline": "12/4 이석희 SK 전 사장, 인텔 첫 등판 \"9배 레티클 초거대 패키징 최초\"…EMIB-T 내년 양산 본격화 - 디지털데일리",
+      "date": "2026-12-04",
+      "link": "https://m.ddaily.co.kr/page/view/2026120412420889949",
+      "summary": "인텔 파운드리는 업계 최초로 9배 레티클 크기 AI 패키지 양산을 시작했으며, 이미 고객사 테이프아웃을 완료했다. 이석희 수석부사장은 AI 반도체 대형화에 맞춰 실리콘과 패키지를 동시 최적화하는 이기종 집적 역량이 핵심 경쟁력이라고 강조했다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "42b15d7e-f6ef-8115-9703-d1a64d58de19",
+      "page_url": "https://app.notion.com/p/12-4-SK-CTO-42b15d7ef6ef81159703d1a64d58de19",
+      "headline": "12/4 SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
+      "date": "2026-12-04",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66315",
+      "summary": "SK하이닉스는 김종환 D램개발 부문장을 미래기술연구원장(CTO)으로 선임하고 선행 R&D와 첨단 패키징 조직을 연구원 산하로 통합했다. 미국에는 빅테크 고객 전담 조직을 신설해 맞춤형 메모리를 고객과 기획 단계부터 공동 개발하는 체계를 마련했다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "42d15d7e-f6ef-8108-a141-e0d00e915eab",
+      "page_url": "https://app.notion.com/p/12-5-TSMC-1-4-42d15d7ef6ef8108a141e0d00e915eab",
+      "headline": "12/5 트럼프 \"반도체 지배하는 자가 미래 지배\"…TSMC 애리조나 1.4나노 공장 '첫 삽' - 매일경제",
+      "date": "2026-12-05",
+      "link": "https://www.mk.co.kr/news/it/12226799",
+      "summary": "트럼프 대통령이 애리조나 피닉스에서 TSMC 1.4나노 반도체 공장 기공식에 참석해 반도체 기술 주도권 확보 의지를 천명했다. 세계 최초 1.4나노 반도체가 생산될 이 공장은 수백만 개 일자리 창출과 첨단 과학 발전을 이끌 것으로 기대된다.",
       "summary_empty": false,
       "categories": [
         "파운드리",
@@ -35,38 +345,12 @@
       ]
     },
     {
-      "page_id": "42215d7e-f6ef-8171-9d19-c19395ae77a9",
-      "page_url": "https://app.notion.com/p/11-24-HBM-42215d7ef6ef81719d19c19395ae77a9",
-      "headline": "11/24 마이크론, 싱가포르·대만서 HBM 라인 공격적 증설… \"내년 장비까지 선주문\"",
-      "date": "2026-11-24",
-      "link": "https://biz.chosun.com/it-science/ict/2026/11/24/TQ6YSP26YFGP7DOWVBLEIFJGKY/",
-      "summary": "마이크론이 싱가포르 HBM 패키징 공장에 한미반도체 TC본더를 처음 반입하고, 2027년 초 초기 생산을 목표로 70억 달러 규모 투자를 진행 중이다. 엔비디아·구글 등 AI 고객 수요에 대응해 HBM4 양산을 위한 장비 선주문도 적극 집행 중이다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
-        "장비소재"
-      ]
-    },
-    {
-      "page_id": "42215d7e-f6ef-817a-b427-d69671c6a199",
-      "page_url": "https://app.notion.com/p/11-24-1-1d-D-125-HPA-42215d7ef6ef817ab427d69671c6a199",
-      "headline": "11/24 예스티, 글로벌 메모리 1위 기업에 1d D램용 125매 HPA 납품",
-      "date": "2026-11-24",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=65828",
-      "summary": "예스티가 글로벌 1위 메모리 기업에 10나노급 7세대(1d) D램용 고압어닐링장비(HPA) 125매 처리 챔버를 처음 출하·반입했다. 해당 장비는 고객사 검증을 거쳐 내년 하반기 양산 라인에 적용될 예정이며, 검증 후 수십 대 추가 공급이 가능하다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
-        "장비소재"
-      ]
-    },
-    {
-      "page_id": "42215d7e-f6ef-81ec-9aa0-fd0f8311507f",
-      "page_url": "https://app.notion.com/p/11-24-SK-42215d7ef6ef81ec9aa0fd0f8311507f",
-      "headline": "11/24 중국發 낸드 공급과잉 경고···삼성전자·SK하이닉스 신규 증설 '신중'",
-      "date": "2026-11-24",
-      "link": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425267",
-      "summary": "중국 CSP들의 eSSD 주문 감소로 내년 글로벌 낸드플래시 시장이 공급과잉으로 전환할 것이라는 전망이 나오고 있다. 삼성전자·SK하이닉스는 신규 증설 대신 기존 라인의 고적층 선단공정 전환에 집중하며 보수적 캐파 기조를 유지할 것으로 보인다.",
+      "page_id": "42d15d7e-f6ef-811b-aaf6-fac24a4d2786",
+      "page_url": "https://app.notion.com/p/12-5-SK-60-42d15d7ef6ef811baaf6fac24a4d2786",
+      "headline": "12/5 SK하이닉스, 美 60조원 낸드공장 계획 철회…반도체 투자전략 변수로 - 뉴시안",
+      "date": "2026-12-05",
+      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102676",
+      "summary": "SK하이닉스 손자회사 솔리다임이 뉴욕주 마시에 450억달러를 투자해 낸드공장 2곳을 짓는 계획을 철회했다. 미국의 대중국 반도체 장비 수출 허가 지연이 주요 원인으로, 중국 다롄공장 장비 허가를 미국 투자 조건으로 제시했으나 무산됐다.",
       "summary_empty": false,
       "categories": [
         "메모리",
@@ -74,236 +358,51 @@
       ]
     },
     {
-      "page_id": "42315d7e-f6ef-8122-ba54-c8b24c75a6a1",
-      "page_url": "https://app.notion.com/p/11-25-SK-100-3D-D-4-5-1000-42315d7ef6ef8122ba54c8b24c75a6a1",
-      "headline": "11/25 [현장] SK하이닉스 \"100층 3D D램 양산 4~5년 내 예상…1000층까지 쌓을 것\" - 뉴시스",
-      "date": "2026-11-25",
-      "link": "https://www.newsis.com/view/NISX20261125_0003882716",
-      "summary": "서울대 AI 반도체 포럼에서 SK하이닉스와 삼성전자가 각각 3D D램과 CXL 기반 차세대 메모리 솔루션을 발표했다. SK하이닉스는 멀티 티어 적층과 웨이퍼 본딩 기술로 최종 1000층 이상 3D D램을 개발한다는 장기 로드맵을 공개했다.",
+      "page_id": "42d15d7e-f6ef-816c-ac56-f631fb4821fa",
+      "page_url": "https://app.notion.com/p/12-5-TSMC-132-42d15d7ef6ef816cac56f631fb4821fa",
+      "headline": "12/5 TSMC, 미국에 132조 추가 투자…첨단 반도체 생산 확대 - 스페셜경제",
+      "date": "2026-12-05",
+      "link": "https://www.speconomy.com/news/articleView.html?idxno=420745",
+      "summary": "TSMC가 애리조나 피닉스 제5공장 착공식에서 1000억달러 추가 투자를 발표해 미국 내 총 투자액이 3650억달러로 늘었다. 애리조나 복합단지에는 4·3·2나노 및 1.4나노(A14) 공정이 도입되며 2027년 3분기 2공장 양산이 예정돼 있다.",
       "summary_empty": false,
       "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42315d7e-f6ef-8139-aa1f-f70fe0cf5501",
-      "page_url": "https://app.notion.com/p/11-25-SK-3D-D-100-4-5-42315d7ef6ef8139aa1ff70fe0cf5501",
-      "headline": "11/25 SK하이닉스 \"3D D램 첫 제품은 100층부터, 4~5년 내 양산 목표\" - 디일렉",
-      "date": "2026-11-25",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=65900",
-      "summary": "SK하이닉스는 3D D램 첫 제품을 100층 구조로 개발하고 있으며 4~5년 내 양산을 목표로 삼고 있다. 현재 장비로 첫 제품은 구현 가능하나 200~300층 이상은 전용 장비 개발이 필요하고, 장기적으로 1000층 이상을 목표로 한다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42315d7e-f6ef-817e-b11c-e7969621bb23",
-      "page_url": "https://app.notion.com/p/11-25-HBM-SK-42315d7ef6ef817eb11ce7969621bb23",
-      "headline": "11/25 화웨이, 하이브리드 본딩 '맞춤형 HBM' 개발…삼성·SK와 속도전 - 지디넷코리아",
-      "date": "2026-11-25",
-      "link": "https://zdnet.co.kr/view/?no=20261125203155",
-      "summary": "화웨이가 5단 웨이퍼 온 웨이퍼 하이브리드 본딩 기반 커스텀 HBM을 개발해 ISSCC 2027에서 발표할 예정이다. 미국의 EUV 수출 규제 속에서 중국이 첨단 패키징 기술로 HBM 자립을 가속화하는 움직임이다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
+        "파운드리",
         "글로벌"
       ]
     },
     {
-      "page_id": "42315d7e-f6ef-8188-af40-e6b42d8e2a28",
-      "page_url": "https://app.notion.com/p/11-25-Chip-Industry-Technical-Paper-Roundup-Nov-25-42315d7ef6ef8188af40e6b42d8e2a28",
-      "headline": "11/25 Chip Industry Technical Paper Roundup: Nov. 25",
-      "date": "2026-11-25",
-      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
-      "summary": "이번 주 기술 논문에는 하이브리드 본딩 3D NAND 연산 메모리, HBF 지연 감소, 후면 전력 배선(BSPDN) 등 7편이 소개됐다. CMP 가상 계측과 e-beam 스티칭 손실 등 공정·계측 분야 연구도 포함돼 첨단 반도체 공정 연구 동향을 담았다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
-        "장비소재"
-      ]
-    },
-    {
-      "page_id": "42315d7e-f6ef-81bf-9efe-e4a7f26a4388",
-      "page_url": "https://app.notion.com/p/11-25-CXL-3-2-42315d7ef6ef81bf9efee4a7f26a4388",
-      "headline": "11/25 삼성전자, CXL 3.2 샘플 내년 초 공급…양산은 하반기 전망 - 토큰포스트",
-      "date": "2026-11-25",
-      "link": "https://www.tokenpost.kr/news/ai/444194",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42315d7e-f6ef-81e9-9f42-ec3ebd6b0224",
-      "page_url": "https://app.notion.com/p/11-25-AI-40-CXL-42315d7ef6ef81e99f42ec3ebd6b0224",
-      "headline": "11/25 AI 응답 40% 단축…삼성전자, 내년 차세대 CXL 메모리 양산 - 한국신용신문",
-      "date": "2026-11-25",
-      "link": "https://www.creditnews.kr/news/articleView.html?idxno=32895",
-      "summary": "삼성전자는 CXL 3.2 기반 메모리 모듈 MD310을 내년 초 고객사에 샘플 납품하고 하반기 양산을 계획하고 있다. MD310은 DDR5 기반으로 256GB 용량과 초당 72GB 대역폭을 갖추며 AI 데이터센터 메모리 병목 해소를 목표로 한다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-8113-9305-f43de54e59d3",
-      "page_url": "https://app.notion.com/p/11-26-HBM-42415d7ef6ef81139305f43de54e59d3",
-      "headline": "11/26 중국 화웨이 자체 HBM 설계로 삼성전자에 도전장, \"상용화와 양산 가능성은 미지수\" - 비즈니스포스트",
-      "date": "2026-11-26",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453021",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "메모리",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-814a-9a1d-c918939a3e17",
-      "page_url": "https://app.notion.com/p/11-26-AI-Chip-Shortage-TSMC-2nm-Hits-8-of-Revenue-in-Q3-shattered-io-42415d7ef6ef814a9a1dc918939a3e17",
-      "headline": "11/26 AI Chip Shortage: TSMC 2nm Hits 8% of Revenue in Q3 - shattered.io",
-      "date": "2026-11-26",
-      "link": "https://shattered.io/ai-chip-shortage-tsmc-2nm-8-percent-wafer-revenue-nov-26/",
-      "summary": "TSMC의 2nm 공정(N2)이 2026년 3분기 웨이퍼 매출의 약 8%를 차지하며, 2분기(3%)보다 급증했다. Nvidia는 여전히 3nm·5nm를 사용하는 반면, AMD의 Venice CPU가 2nm로 양산에 진입한 첫 고성능 컴퓨팅 제품으로 꼽힌다.",
-      "summary_empty": false,
-      "categories": [
-        "파운드리"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-8162-9ec4-c58d5bc43570",
-      "page_url": "https://app.notion.com/p/11-26-SK-2031-3D-D-1-100-42415d7ef6ef81629ec4c58d5bc43570",
-      "headline": "11/26 SK하이닉스 2031년 3D D램 양산 시동 1세대 100단 쌓는다 - 한국신용신문",
-      "date": "2026-11-26",
-      "link": "https://www.creditnews.kr/news/articleView.html?idxno=32961",
-      "summary": "SK하이닉스가 평면 D램의 미세화 한계 극복을 위해 2031년 100단 이상을 수직 적층한 3D D램 양산에 돌입한다. 첫 세대는 10나노급 D램과 유사한 집적도를 목표로 약 100단부터 시작하며, 장기적으로 1000단을 지향한다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-8174-b7b6-c8b832e77db0",
-      "page_url": "https://app.notion.com/p/11-26-Huawei-Develops-Custom-HBM-with-5-Layer-Hybrid-Bonding-Challenging-Samsung-and-SK-Hynix-Big-42415d7ef6ef8174b7b6c8b832e77db0",
-      "headline": "11/26 Huawei Develops Custom HBM with 5-Layer Hybrid Bonding, Challenging Samsung and SK Hynix - BigGo Finance",
-      "date": "2026-11-26",
-      "link": "https://finance.biggo.com/news/07bb6541-14d5-43ef-9815-16b94eb25811",
-      "summary": "화웨이가 5층 웨이퍼온웨이퍼(WoW) 하이브리드 본딩 기반의 자체 HBM 설계를 2027년 2월 ISSCC에서 공개할 예정이다. 미국 수출규제로 첨단 공정 접근이 차단된 상황에서 첨단 패키징으로 삼성전자·SK하이닉스에 도전하는 행보다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-8178-b8e8-c6e709240dbc",
-      "page_url": "https://app.notion.com/p/11-26-SK-HBM-2028-42415d7ef6ef8178b8e8c6e709240dbc",
-      "headline": "11/26 중국 메모리반도체 삼성전자와 SK하이닉스의 HBM 추격 멀었다, \"일러도 2028년 양산\" - 비즈니스포스트",
-      "date": "2026-11-26",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452973",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "메모리",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-8199-988d-fdd30d0e35eb",
-      "page_url": "https://app.notion.com/p/11-26-CXMT-4F-3D-D-42415d7ef6ef8199988dfdd30d0e35eb",
-      "headline": "11/26 반도체공학회 \"中 CXMT 4F스퀘어 상용화 어려울 것.. 바로 3D D램으로 갈수도\" - 매일경제",
-      "date": "2026-11-26",
-      "link": "https://www.mk.co.kr/news/business/12219520",
-      "summary": "국내 반도체 연구자들이 중국 CXMT의 4F² D램이 삼성·SK하이닉스의 6F² 제품 대비 셀 밀도 우위를 달성하기 어려울 것으로 진단했다. CXMT가 올해 샘플 공급을 목표로 하나, VCT 수율 85% 이상 달성이 쉽지 않아 양산까지 1년 반 이상 소요될 전망이다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-81cc-86c7-ecd35d5d2812",
-      "page_url": "https://app.notion.com/p/11-26-SK-2031-100-3D-D-42415d7ef6ef81cc86c7ecd35d5d2812",
-      "headline": "11/26 SK하이닉스, 2031년 100층 3D D램 양산…물리 한계 넘는다 - 리드경제",
-      "date": "2026-11-26",
-      "link": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11522",
-      "summary": "SK하이닉스가 평면 미세공정의 물리 한계를 극복하고자 2031년까지 100층 3D D램 상용화를 공식 선언했다. 셀 크기 축소로 인한 전하 용량 감소와 누설 전류 증가 문제를 수직 적층으로 해결하는 차세대 패러다임 전환이다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42415d7e-f6ef-81fd-a88b-d23b5800c21a",
-      "page_url": "https://app.notion.com/p/11-26-TSMC-opens-its-1-4nm-A14-node-to-chip-designs-promising-14-more-speed-MLQ-ai-42415d7ef6ef81fda88bd23b5800c21a",
-      "headline": "11/26 TSMC opens its 1.4nm A14 node to chip designs, promising 14% more speed - MLQ.ai",
-      "date": "2026-11-26",
-      "link": "https://mlq.ai/news/tsmc-opens-its-14nm-a14-node-to-chip-designs-promising-14-more-speed/",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "파운드리"
-      ]
-    },
-    {
-      "page_id": "42515d7e-f6ef-814c-a08d-c2d9bb8202d5",
-      "page_url": "https://app.notion.com/p/11-27-SK-400-42515d7ef6ef814ca08dc2d9bb8202d5",
-      "headline": "11/27 삼성전자·SK하이닉스, 中 낸드 특허 활용…400단 시대 기술 경쟁 새 국면 - 중앙이코노미뉴스",
-      "date": "2026-11-27",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=567184",
-      "summary": "삼성전자와 SK하이닉스가 중국 YMTC와 3D 낸드 엑스태킹 기술 크로스 라이선싱을 체결한 것으로 알려졌다. 낸드 적층 단수가 400단을 넘어서는 전환기를 맞아 웨이퍼 접합 공정과 지식재산권이 새로운 경쟁 변수로 부상하고 있다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42515d7e-f6ef-8153-ae7a-f3991a97ad06",
-      "page_url": "https://app.notion.com/p/11-27-Beyond-Lithography-The-Battle-for-Semiconductor-Manufacturing-Yield-42515d7ef6ef8153ae7af3991a97ad06",
-      "headline": "11/27 Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
-      "date": "2026-11-27",
-      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
-      "summary": "미국의 MATCH Act 논의는 ASML 노광 장비를 넘어 제조 수율을 결정하는 기술 전반의 전략적 취약성을 드러낸다. 선진 트랜지스터 제조와 상업적으로 수익성 있는 칩 양산 사이의 간극이 반도체 수출통제 정책의 핵심 쟁점으로 부상하고 있다.",
+      "page_id": "42d15d7e-f6ef-81a3-bbe3-f06bc27ff937",
+      "page_url": "https://app.notion.com/p/12-5-42d15d7ef6ef81a3bbe3f06bc27ff937",
+      "headline": "12/5 젠슨 황, 멜라녹스 인수 때 中과 '비공개 합의' 인정",
+      "date": "2026-12-05",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66369",
+      "summary": "젠슨 황 엔비디아 CEO가 멜라녹스 인수 과정에서 핵심 기술을 미국으로 이전하지 않기로 중국 공산당과 비공개 합의를 맺었다고 미 상원 청문회에서 인정했다. AI 반도체 중국 우회 수출 의혹과 맞물려 미국 의회의 조사 범위가 확대되고 있다.",
       "summary_empty": false,
       "categories": [
         "글로벌",
-        "장비소재"
+        "설계"
       ]
     },
     {
-      "page_id": "42515d7e-f6ef-8155-9812-e8f03115887e",
-      "page_url": "https://app.notion.com/p/11-27-CXL-42515d7ef6ef81559812e8f03115887e",
-      "headline": "11/27 삼성전자, 차세대 CXL 메모리 양산 또 연기…고객사 샘플 공급도 내년으로 - 핀포인트뉴스",
-      "date": "2026-11-27",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508742",
-      "summary": "삼성전자의 CXL 3.2 기반 MD310 메모리 양산 일정이 당초 올해 하반기에서 내년 하반기로 재차 연기됐다. 모듈당 256GB 용량과 72GB/s 대역폭을 지원하며, AMD와의 협력으로 2028년 이후 최대 4TB 제품 출시를 추진한다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42515d7e-f6ef-8181-b973-f418446fbd24",
-      "page_url": "https://app.notion.com/p/11-27-321-NAND-42515d7ef6ef8181b973f418446fbd24",
-      "headline": "11/27 엘티씨 | 세정장비 생산능력 확보, 321단 NAND 소재의 수익성 개선 본격화 - 네이버 프리미엄콘텐츠",
-      "date": "2026-11-27",
-      "link": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261127145718523oo",
-      "summary": "엘티씨는 고선택비인산 판가 인상과 321단 NAND용 소재 비중 확대로 3분기 영업이익률 18.6%를 달성했다. 2027년 SK하이닉스 용인 Y1 신규 팹의 장비 도입과 321단 NAND 전환 확대로 장비·소재 동반 성장이 전망된다.",
+      "page_id": "42c15d7e-f6ef-8139-9fe1-e2efc29aa384",
+      "page_url": "https://app.notion.com/p/12-5-SK-60-42c15d7ef6ef81399fe1e2efc29aa384",
+      "headline": "12/5 [반도체포커스] SK하이닉스, 60조원 규모 美 낸드공장 건설 철회…日 투자에 다시 쏠리는 시선 - 이코노미트리뷴",
+      "date": "2026-12-05",
+      "link": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904611",
+      "summary": "SK하이닉스 자회사 솔리다임이 미국 뉴욕주 450억달러 낸드 공장 건설 계획을 철회했으며, 대중국 수출규제와 낸드 시장 성장 둔화가 복합적으로 작용했다. 미국 투자 무산으로 SK하이닉스의 일본 반도체 공장 건설 계획에 관심이 쏠리고 있다.",
       "summary_empty": false,
       "categories": [
         "메모리",
-        "장비소재"
+        "글로벌"
       ]
     },
     {
-      "page_id": "42515d7e-f6ef-81de-9622-c9db5c999948",
-      "page_url": "https://app.notion.com/p/11-27-HBM-AI-MTN-42515d7ef6ef81de9622c9db5c999948",
-      "headline": "11/27 HBM 승부처 된 '베이스다이'…삼성, 메모리·파운드리 시너지 시험대 [AI칩 인사이드] - MTN 머니투데이방송",
-      "date": "2026-11-27",
-      "link": "https://news.mtn.co.kr/article/2026112714165691890",
-      "summary": "HBM4부터 베이스다이에 고도화된 로직 공정이 적용되면서 메모리·파운드리·패키징 기술의 중요성이 동시에 커지고 있다. 삼성전자는 연말 조직개편에서 메모리사업부 내 로직개발팀을 신설해 베이스다이 경쟁력 강화에 나섰다.",
+      "page_id": "42e15d7e-f6ef-8126-8207-de8ec6937ce7",
+      "page_url": "https://app.notion.com/p/12-6-3-HBM-2027-EMIB-T-24-42e15d7ef6ef81268207de8ec6937ce7",
+      "headline": "12/6 인텔 \"메모리 3사 HBM 검증 완료\"…2027년 'EMIB-T' 본격 양산 - 아이뉴스24",
+      "date": "2026-12-06",
+      "link": "http://www.inews24.com/view/2034238",
+      "summary": "인텔이 삼성전자·SK하이닉스·마이크론 HBM 검증을 완료하고, 2027년 EMIB-T 기반 초대형 패키지 양산을 선언했다. EMIB-T는 9배 레티클 크기 패키지에 HBM을 실리콘 브리지로 연결하는 방식으로, TSMC CoWoS에 맞서는 인텔 패키징 전략이다.",
       "summary_empty": false,
       "categories": [
         "메모리",
@@ -311,154 +410,108 @@
       ]
     },
     {
-      "page_id": "42615d7e-f6ef-8168-9cc4-c2c7695bb98e",
-      "page_url": "https://app.notion.com/p/11-28-HBM-SK-42615d7ef6ef81689cc4c2c7695bb98e",
-      "headline": "11/28 [칩톡]HBM도 직접 사는 빅테크…삼성·SK 메모리 업체에 기회일까 - 아시아경제",
-      "date": "2026-11-28",
-      "link": "https://www.asiae.co.kr/article/2026112711273967405",
-      "summary": "구글이 자체 TPU에 탑재할 HBM을 브로드컴을 통하지 않고 직접 조달하는 방안을 추진하며 AI 반도체 조달 구조가 변화하고 있다. 삼성전자·SK하이닉스는 고객 다변화의 기회를 얻지만 동시에 빅테크의 가격 협상력 확대라는 변수에도 직면할 전망이다.",
-      "summary_empty": false,
+      "page_id": "42e15d7e-f6ef-8159-ae88-e0a6255695ce",
+      "page_url": "https://app.notion.com/p/12-6-SK-AI-Traders-Union-42e15d7ef6ef8159ae88e0a6255695ce",
+      "headline": "12/6 삼성전자·SK하이닉스, AI 서버용 낸드 집중 속 모바일 시장 철수·증설 조정 - Traders Union",
+      "date": "2026-12-06",
+      "link": "https://tradersunion.com/ko/news/companies/show/4574787-samsung-skhynix-ai-nand-mobile/",
+      "summary": "",
+      "summary_empty": true,
       "categories": [
         "메모리"
       ]
     },
     {
-      "page_id": "42615d7e-f6ef-8180-89f7-fa6acb99ba57",
-      "page_url": "https://app.notion.com/p/11-28-46-HBM-TSMC-AI-42615d7ef6ef818089f7fa6acb99ba57",
-      "headline": "11/28 삼성전자 46조 온양 HBM 공장 착공에 TSMC 일감 늘어나는 이유…AI 칩 분업 구조 - 글로벌이코노믹",
-      "date": "2026-11-28",
-      "link": "https://www.g-enews.com/article/Global-Biz/2026/11/202611281828217905fbbec65dfb_1",
-      "summary": "삼성전자가 충남 아산 온양에 46조 원 규모 HBM 전용 패키징 공장을 착공했으며, 양산 목표를 2029년에서 2028년 6월로 앞당겼다. 삼성의 HBM 단품 적층은 1단계 역할이며, GPU와의 2.5D 패키징은 TSMC CoWoS가 담당하는 분업 구조가 형성된다.",
+      "page_id": "42e15d7e-f6ef-8172-846c-d88aa4e2d967",
+      "page_url": "https://app.notion.com/p/12-6-TSMC-Shortens-A10-1nm-Development-to-22-Months-Wisevoter-42e15d7ef6ef8172846cd88aa4e2d967",
+      "headline": "12/6 TSMC Shortens A10 1nm Development to 22 Months - Wisevoter",
+      "date": "2026-12-06",
+      "link": "https://wisevoter.com/world/2026/12/05/tsmc-cuts-a10-1nm-development-time",
+      "summary": "TSMC는 A10(1nm급) 공정 개발 기간을 28개월에서 22개월로 단축, 최초 계획 대비 6개월 조기 양산이 가능해졌다. A10의 트랜지스터 밀도는 500~600M/mm²로 목표되며, 현 EUV 도구의 단일노광 해상도 한계에 근접한 초미세 공정이다.",
       "summary_empty": false,
       "categories": [
-        "메모리",
-        "파운드리"
+        "파운드리",
+        "글로벌"
       ]
     },
     {
-      "page_id": "42615d7e-f6ef-8194-beae-e3a5ba1de58c",
-      "page_url": "https://app.notion.com/p/11-28-AI-42615d7ef6ef8194beaee3a5ba1de58c",
-      "headline": "11/28 브로드컴, AI 반도체 판도 흔든다…엔비디아 독주에 거센 도전장 - 제민일보",
-      "date": "2026-11-28",
-      "link": "http://www.jemin.com/news/articleView.html?idxno=848712",
-      "summary": "브로드컴이 고객 맞춤형 주문형 반도체(ASIC) 전략을 통해 엔비디아 중심 데이터센터 시장에 도전하며 2028년 AI 사업 매출 2300억 달러를 전망하고 있다. 구글 TPU 등 빅테크의 AI 연산 비용·전력 최적화 수요 증가로 범용 GPU보다 맞춤형 반도체 경쟁이 가속화될 것으로 보인다.",
+      "page_id": "42e15d7e-f6ef-817d-ac65-e1ebfe5b9003",
+      "page_url": "https://app.notion.com/p/12-6-SK-400-42e15d7ef6ef817dac65e1ebfe5b9003",
+      "headline": "12/6 中 낸드 기술 수출 통제 검토…삼성·SK하이닉스 400단 적층 '제동' - 한국신용신문",
+      "date": "2026-12-06",
+      "link": "https://www.creditnews.kr/news/articleView.html?idxno=33385",
+      "summary": "중국 상무부가 YMTC의 3D 낸드 웨이퍼 본딩 기술(Xtacking) 수출 제한을 검토 중이다. 삼성전자·SK하이닉스가 최근 체결한 YMTC 크로스 라이선스 계약이 무효화될 경우, 400단 적층 개발에 차질이 우려된다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42e15d7e-f6ef-8189-a86a-ff835f9a6d62",
+      "page_url": "https://app.notion.com/p/12-6-Samsung-Pursues-4F-and-3D-DRAM-in-Parallel-Wisevoter-42e15d7ef6ef8189a86aff835f9a6d62",
+      "headline": "12/6 Samsung Pursues 4F² and 3D DRAM in Parallel - Wisevoter",
+      "date": "2026-12-06",
+      "link": "https://wisevoter.com/world/2026/12/06/samsung-4f-3d-dram-memory-chip-race",
+      "summary": "삼성전자가 4F²·3D DRAM을 병행 개발 중인 가운데 SK하이닉스는 6F² 유지, 마이크론은 4F² 경로를 포기했다. 중국 CXMT의 4F² 셀 면적은 약 888nm²로 삼성·SK의 6F²(726nm²)보다 넓어, 양사의 성능 우위가 아직 유효하다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42e15d7e-f6ef-81b8-99f8-f2fbe9efbc58",
+      "page_url": "https://app.notion.com/p/12-6-SK-59-42e15d7ef6ef81b899f8f2fbe9efbc58",
+      "headline": "12/6 SK하이닉스, 美 59조원 낸드공장 투자 접나…뉴욕주 \"철회\"·회사 \"확정된 계획 없어\" - 쿠키뉴스",
+      "date": "2026-12-06",
+      "link": "https://www.kukinews.com/article/view/kuk202612050001",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42e15d7e-f6ef-81c5-b76c-d33f8aa5ddca",
+      "page_url": "https://app.notion.com/p/12-6-TSMC-expects-to-manufacture-1nm-chips-earlier-than-first-thought-PhoneArena-42e15d7ef6ef81c5b76cd33f8aa5ddca",
+      "headline": "12/6 TSMC expects to manufacture 1nm chips earlier than first thought - PhoneArena",
+      "date": "2026-12-06",
+      "link": "https://www.phonearena.com/news/tsmc-expects-1nm-chips-to-arrive-early_id185380",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "파운드리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "42d15d7e-f6ef-81cb-b6c5-e5e7c91ecbda",
+      "page_url": "https://app.notion.com/p/12-6-AI-42d15d7ef6ef81cbb6c5e5e7c91ecbda",
+      "headline": "12/6 브로드컴 실적, AI 반도체 분수령 - 더페어",
+      "date": "2026-12-06",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96664",
+      "summary": "브로드컴이 9일 2026 회계연도 4분기 실적을 발표하며, 3분기 AI 반도체 매출은 전년 대비 221% 증가한 167억달러를 기록했다. 4분기는 236% 성장한 217억달러로 전망되며 AI 인프라 투자 지속 가능성이 시장의 핵심 변수로 떠올랐다.",
       "summary_empty": false,
       "categories": [
         "설계"
       ]
     },
     {
-      "page_id": "42615d7e-f6ef-81c4-9044-c46ec6346e15",
-      "page_url": "https://app.notion.com/p/11-28-SK-CXL-AI-42615d7ef6ef81c49044c46ec6346e15",
-      "headline": "11/28 파네시아, SK 행사서 CXL 기반 AI 인프라 논의 - 토큰포스트",
-      "date": "2026-11-28",
-      "link": "https://www.tokenpost.kr/amp/news/ai/445761",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "설계"
-      ]
-    },
-    {
-      "page_id": "42615d7e-f6ef-81f0-8c3a-db3472084903",
-      "page_url": "https://app.notion.com/p/11-28-D-42615d7ef6ef81f08c3adb3472084903",
-      "headline": "11/28 마이크론·트렌드포스, D램 업황 전망 엇갈려…메모리 호황 지속 여부 촉각 - 제민일보",
-      "date": "2026-11-28",
-      "link": "http://www.jemin.com/news/articleView.html?idxno=848727",
-      "summary": "마이크론 CEO는 AI 데이터센터 수요 확대로 2027~2028년까지 메모리 반도체 공급 부족이 심화될 것이라 전망하며 2027년 공급 물량의 75%를 선계약 확보했다. 반면 트렌드포스는 내년 하반기 메모리 가격 상승세가 둔화될 수 있다고 보아 낙관론과 신중론이 엇갈리고 있다.",
-      "summary_empty": false,
-      "categories": [
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-8117-b5eb-d591cc0de437",
-      "page_url": "https://app.notion.com/p/11-29-MATCH-ASML-DUV-42715d7ef6ef8117b5ebd591cc0de437",
-      "headline": "11/29 美 'MATCH 법안' 통과 시 中 ASML DUV 노광장비 가동률·수율 타격 전망 - 글로벌이코노믹",
-      "date": "2026-11-29",
-      "link": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112822182972480c8c1c064d_1",
-      "summary": "MATCH 법안이 통과되면 중국 현지 ASML DUV 노광장비의 사후 관리가 차단되어 7~16nm 공정 양산 능력이 크게 저하될 수 있다. ASML 엔지니어의 정기 유지보수와 핵심 부품 교체가 중단될 경우 광학계 정렬과 레이저 출력 정밀도 유지가 불가능해진다는 분석이다.",
-      "summary_empty": false,
-      "categories": [
-        "장비소재",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-8126-a364-df18ed4885e4",
-      "page_url": "https://app.notion.com/p/11-29-SK-42715d7ef6ef8126a364df18ed4885e4",
-      "headline": "11/29 美, 한국 반도체 증설까지 문제 삼아…삼성·SK 내년 투자 부담 커진다 - 스트레이트뉴스",
-      "date": "2026-11-29",
-      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=316477",
-      "summary": "USTR이 무역법 301조 보고서에서 한국 반도체 지원 정책과 호남 반도체 클러스터 계획을 공급 과잉 요인으로 지목하며 최대 25% 관세 가능성을 열어뒀다. 내년 1분기 낸드 가격 최대 5% 하락과 D램 상승세 둔화 전망도 겹쳐 삼성전자와 SK하이닉스의 투자 부담이 커지고 있다.",
-      "summary_empty": false,
-      "categories": [
-        "글로벌",
-        "메모리"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-814c-a27b-e6ceac90b64a",
-      "page_url": "https://app.notion.com/p/11-29-Samsung-Capitalizes-On-TSMC-s-Chip-Capacity-Crunch-Becomes-Contender-for-Amazon-Graviton-6--42715d7ef6ef814ca27be6ceac90b64a",
-      "headline": "11/29 Samsung Capitalizes On TSMC's Chip Capacity Crunch; Becomes Contender for Amazon Graviton 6 & Google Axion 3 Server CPUs Using Its 2nm Node - Wccftech",
-      "date": "2026-11-29",
-      "link": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/",
-      "summary": "TSMC의 칩 용량 부족을 계기로 삼성전자가 2nm 공정으로 Amazon Graviton 6와 Google Axion 3 서버 CPU 수주전에 뛰어들고 있다. 실제 주문량은 2028년부터 시작될 것으로 보이며 삼성은 고성능 컴퓨팅 최적화 노드 개발에 속도를 내고 있다.",
-      "summary_empty": false,
-      "categories": [
-        "파운드리"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-81a4-9679-e648bca694ed",
-      "page_url": "https://app.notion.com/p/11-29-TSMC-Roadmap-Shows-Most-Chipmakers-Skipping-A16-and-Jumping-From-2nm-Straight-to-A14-gHacks-42715d7ef6ef81a49679e648bca694ed",
-      "headline": "11/29 TSMC Roadmap Shows Most Chipmakers Skipping A16 and Jumping From 2nm Straight to A14 - gHacks",
-      "date": "2026-11-29",
-      "link": "https://www.ghacks.net/2026/11/29/tsmc-roadmap-shows-most-chipmakers-skipping-a16-and-jumping-from-2nm-straight-to-a14/",
-      "summary": "",
-      "summary_empty": true,
-      "categories": [
-        "파운드리"
-      ]
-    },
-    {
-      "page_id": "42615d7e-f6ef-816a-bf7f-d8ae6be09534",
-      "page_url": "https://app.notion.com/p/11-29-Huawei-to-Unveil-HBM-Design-Rivaling-Samsung-SK-Hynix-Wisevoter-42615d7ef6ef816abf7fd8ae6be09534",
-      "headline": "11/29 Huawei to Unveil HBM Design Rivaling Samsung, SK Hynix - Wisevoter",
-      "date": "2026-11-29",
-      "link": "https://wisevoter.com/world/2026/11/28/huawei-hbm-data-pin-density-design",
-      "summary": "화웨이 연구진이 삼성·SK하이닉스 양산 HBM 대비 데이터 핀 밀도를 2배 높인 HBM 설계를 개발해 2027년 2월 ISSCC에서 공개할 예정이다. 미국 수출통제로 중국 고객에게 HBM 판매가 차단된 상황에서 화웨이의 자체 HBM 개발이 AI 하드웨어 시장에 미칠 영향이 주목된다.",
+      "page_id": "42e15d7e-f6ef-81b6-b726-e890bfc5b41d",
+      "page_url": "https://app.notion.com/p/12-7-Over-Half-of-ASML-s-Low-NA-EUV-Orders-Now-Come-From-DRAM-per-SemiAnalysis-That-Ties-ASML-to-42e15d7ef6ef81b6b726e890bfc5b41d",
+      "headline": "12/7 Over Half of ASML's Low-NA EUV Orders \"Now Come From DRAM,\" per SemiAnalysis. That Ties ASML to Memory - TIKR.com",
+      "date": "2026-12-07",
+      "link": "https://www.tikr.com/ko/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory",
+      "summary": "ASML 저NA EUV 주문의 절반 이상이 DRAM에서 발생, 한국 메모리 업체가 리소그래피 장비를 기록적 속도로 구매 중이다. 애널리스트들은 ASML 매출이 2028년까지 712억 유로(2배 이상)에 달할 것으로 예상하나, 메모리 사이클 의존도가 리스크다.",
       "summary_empty": false,
       "categories": [
         "메모리",
-        "글로벌"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-8136-a221-e6828f3530cb",
-      "page_url": "https://app.notion.com/p/11-30-2-3-GaN-300-SiC-42715d7ef6ef8136a221e6828f3530cb",
-      "headline": "11/30 웨이퍼 한 장에 칩 약 2.3배…인피니언, GaN 이어 300㎜ SiC 소자 제작 성공 - 산학뉴스",
-      "date": "2026-11-30",
-      "link": "https://www.sanhaknews.kr/news/articleView.html?idxno=22062",
-      "summary": "인피니언이 오스트리아 빌라흐 공장에서 300㎜ SiC 웨이퍼 기반 전력반도체 소자를 세계 최초로 제작하는 데 성공했다. 기존 웨이퍼 대비 한 장당 칩 생산 수량이 약 2.3배로 늘어나 AI 데이터센터와 전기차 수요 대응에 생산 효율 향상이 기대된다.",
-      "summary_empty": false,
-      "categories": [
-        "장비소재"
-      ]
-    },
-    {
-      "page_id": "42715d7e-f6ef-8139-bad5-e6cf85e9c3b6",
-      "page_url": "https://app.notion.com/p/11-30-2035-EUV-IndexBox-42715d7ef6ef8139bad5e6cf85e9c3b6",
-      "headline": "11/30 웨트 레지스트 스트리퍼 솔벤트 시장 2035년 전망: 멀티 패터닝과 EUV가 수요 견인 - 뉴스 및 통계 - IndexBox",
-      "date": "2026-11-30",
-      "link": "https://www.indexbox.io/ko/blog/resist-stripper-solvents-wet-market-forecast-to-2035-demand-accelerates-on-multi-patterning-and-euv-adoption/",
-      "summary": "글로벌 웨트 레지스트 스트리퍼 솔벤트 시장이 EUV 도입 확대와 멀티 패터닝 공정 복잡성 증가로 구조적 성장 국면에 진입했다. 웨이퍼 투입량 증가와 첨단 노드 전환에 연동되어 2026~2035년 연평균 4~6% 물량 성장이 전망된다.",
-      "summary_empty": false,
-      "categories": [
         "장비소재"
       ]
     }
   ],
-  "total": 36,
-  "summary_empty_count": 6
+  "total": 40,
+  "summary_empty_count": 9
 }
