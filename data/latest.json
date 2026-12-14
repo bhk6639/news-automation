@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T03:08:10.527536+09:00",
+  "generated_at": "2026-12-15T03:06:43.880207+09:00",
   "field": "반도체",
-  "field_date": "2026-12-14",
+  "field_date": "2026-12-15",
   "stats": {
-    "collected_total": 384,
-    "after_resolve": 381,
-    "after_time_filter": 254,
-    "after_dedup": 247,
+    "collected_total": 340,
+    "after_resolve": 335,
+    "after_time_filter": 230,
+    "after_dedup": 227,
     "after_score_filter": 15,
     "extracted_success": 14,
     "extracted_failed": 1
@@ -313,20 +313,214 @@
   },
   "items": [
     {
-      "title": "삼성 16단 적층 vs SK하닉 구조 전환...차세대 D램 주도권 격돌 - 아주경제",
-      "date": "2026-12-13",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261213142937240",
-      "summary": "삼성 16단 적층 vs SK하닉 구조 전환...차세대 D램 주도권 격돌 아주경제",
-      "body": "삼성전자와 SK하이닉스가 차세대 D램 주도권을 놓고 정면으로 맞붙는다. 삼성전자는 저장 공간을 16단으로 쌓아 올린 D램을, SK하이닉스는 핵심 부품인 커패시터를 없앤 D램을 각각 공개한다. 회로 미세화가 한계에 부딪힌 메모리 시장에서 '높이 쌓느냐', '구조를 바꾸느냐'를 가르는 차세대 기술 경쟁이 본격화했다는 평가다.\n13일 업계에 따르면 양사는 12일(현지시간) 미국 샌프란시스코에서 개막하는 세계 3대 반도체 학회 'IEDM 2026' 메모리 세션에서 차세대 D램 연구 성과를 나란히 발표한다. 올해 학회에서는 차세대 메모리와 공정 미세화 기술이 대거 공유된다. 전체 기술 논문 가운데 한국 기관 참여 논문은 58편(21%)에 달한다.\n삼성전자는 데이터 저장 최소 단위인 '셀'을 16단으로 쌓은 수직 적층 D램(VS-DRAM)을 선보인다. 개념 설계를 넘어 실제 16단으로 구현한 실물 검증 결과를 공유한다. 평면에 빽빽이 채우던 저장 공간을 위로 쌓아 집적도를 단숨에 끌어올리는 정공법이다. 낸드플래시에서 수백 단 적층 경쟁을 이끌어온 노하우를 D램에 이식하겠다는 구상이다.\n반면 SK하이닉스는 저장 그릇(커패시터)이 없는 4F² 수직 게이트 D램으로 맞불을 ",
-      "score": 8.21,
-      "score_raw": 23.0,
+      "title": "가온칩스, 퓨리오사AI 3세대 AI 반도체 개발",
+      "date": "2026-12-14",
+      "source": "THELEC_반도체",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66762",
+      "summary": "가온칩스가 퓨리오사AI의 3세대 데이터센터용 인공지능(AI) 반도체 개발 프로젝트에 참여한다.가온칩스는 앞서 공시한 296억원 규모 주문형 반도체 설계·개발 계약의 상대방이 퓨리오사AI라고 14일 밝혔다. 계약 기간은 2028년 6월 30일까지다.이번 프로젝트는 퓨리오사AI의 3세대 AI 가속기 개발 과제다. 가온칩스는 반도체 설계와 통합 지원 업무를 맡는다.퓨리오사AI는 3세대 제품에서 자체 텐서 컨트랙션 프로세서(TCP) 아키텍처를 멀티다이 기반 칩렛 구조로 고도화할 계획이다. 2나노 공정 기반 컴퓨트 다이, HBM4, HBM4",
+      "body": "가온칩스가 퓨리오사AI의 3세대 데이터센터용 인공지능(AI) 반도체 개발 프로젝트에 참여한다.\n가온칩스는 앞서 공시한 296억원 규모 주문형 반도체 설계·개발 계약의 상대방이 퓨리오사AI라고 14일 밝혔다. 계약 기간은 2028년 6월 30일까지다.\n이번 프로젝트는 퓨리오사AI의 3세대 AI 가속기 개발 과제다. 가온칩스는 반도체 설계와 통합 지원 업무를 맡는다.\n퓨리오사AI는 3세대 제품에서 자체 텐서 컨트랙션 프로세서(TCP) 아키텍처를 멀티다이 기반 칩렛 구조로 고도화할 계획이다. 2나노 공정 기반 컴퓨트 다이, HBM4, HBM4E 메모리를 적용해 초거대 AI 모델과 에이전틱 AI 서비스의 대규모 추론 수요에 대응하는 것이 목표다.\n퓨리오사AI는 데이터센터용 AI 가속기와 소프트웨어 플랫폼을 개발하는 국내 AI 반도체 기업이다. 올해 1월부터 2세대 AI 가속기 레니게이드(RNGD)를 양산, 공급하고 있다.\n가온칩스는 이번 프로젝트를 통해 데이터센터용 AI 반도체 설계 경험을 확대하고, 퓨리오사AI와의 기술 협력을 이어갈 계획이다.\n우정호 가온칩스 부사장은 \"축적한 AI 반도체 설계 역량과 개발 경험을 바탕으로 퓨리오사AI의 차세대 제품 개발을 지원할",
+      "score": 7.54,
+      "score_raw": 21.1,
+      "score_detail": {
+        "buckets": {
+          "entity": 5.0,
+          "product": 5,
+          "tech": 7.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "퓨리오사"
+          ],
+          "product": [
+            "AI반도체",
+            "HBM"
+          ],
+          "tech": [
+            "노드",
+            "칩렛"
+          ],
+          "event": [],
+          "domain": [
+            "공정",
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "퓨리오사",
+          "AI반도체",
+          "반도체"
+        ],
+        "summary_hits": [
+          "퓨리오사",
+          "HBM",
+          "노드",
+          "칩렛",
+          "반도체",
+          "공정"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 리벨리온에 2억 달러 투자 검토…국산 AI 반도체 육성 속도 - 엠에스투데이",
+      "date": "2026-12-14",
+      "source": "엠에스투데이",
+      "url": "https://www.mstoday.co.kr/news/articleViewAmp.html?idxno=200784",
+      "summary": "삼성전자, 리벨리온에 2억 달러 투자 검토…국산 AI 반도체 육성 속도 엠에스투데이",
+      "body": "[MS투데이] 삼성전자가 국내 인공지능(AI) 반도체 설계기업 리벨리온에 대규모 지분 투자를 추진한다. AI 추론용 반도체 시장의 성장 가능성에 주목하는 동시에 파운드리(반도체 위탁생산)와 고대역폭메모리(HBM), 첨단 패키징 등 자사 핵심 사업과의 시너지를 확보하려는 전략으로 풀이된다. 리벨리온 역시 삼성전자의 투자를 발판으로 글로벌 AI 데이터센터 시장 진출에 속도를 낼 것으로 전망된다.\n■ 삼성전자, 2억 달러 투자 추진…기업가치 5조원 전망\n14일 투자은행(IB) 및 벤처투자 업계에 따르면 삼성전자는 리벨리온에 약 2억 달러(2655억원) 규모의 지분 투자를 검토하고 있다. 국내외 벤처캐피털(VC)도 별도로 1억 달러(1327억원) 규모의 투자를 계획하고 있어 전체 투자 유치 규모는 3억 달러(3982억원)에 이를 것으로 예상된다.\n투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원에 달할 전망이다. 지난 3월 6400억원 규모의 상장 전 지분투자(프리IPO) 당시 평가받았던 3조4000억원보다 약 47% 상승한 수준이다.\n삼성전자는 미국 실리콘밸리에 위치한 삼성전략혁신센터(SSIC) 산하 삼성카탈리스트펀드(SCF)를 통해 투자를 집행할 것으로 알려",
+      "score": 6.07,
+      "score_raw": 17.0,
       "score_detail": {
         "buckets": {
           "entity": 5,
           "product": 5,
-          "tech": 10,
-          "event": 0.0,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "AI반도체",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "AI반도체",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, HBM4로 점유율 격차 좁혀… 파운드리 실적 개선에도 기여 - S저널",
+      "date": "2026-12-14",
+      "source": "S저널",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46296",
+      "summary": "삼성전자, HBM4로 점유율 격차 좁혀… 파운드리 실적 개선에도 기여 S저널",
+      "body": "삼성전자가 6세대 고대역폭메모리(HBM)인 HBM4 판매를 확대하며 글로벌 HBM 시장에서 SK하이닉스와의 점유율 격차를 한 자릿수로 좁혔다. 삼성전자의 HBM 점유율은 전체 D램 시장점유율에도 근접했다.\nHBM 베이스 다이 매출 증가는 삼성전자의 파운드리(반도체 위탁생산) 실적 개선에도 기여했다. 삼성전자가 HBM4에 자체 파운드리 공정을 적용하고 있는 가운데 내년에는 메모리 3사의 HBM4 공급 경쟁이 한층 치열해질 전망이다.\n시장조사업체 카운터포인트리서치에 따르면 올해 3분기 글로벌 HBM 시장의 매출액 기준 점유율은 SK하이닉스 44%, 삼성전자 35%, 미국 마이크론 21%로 집계됐다. 지난해 3분기 대비 삼성전자의 점유율은 12%포인트 상승했고 SK하이닉스의 점유율은 12%포인트 하락했다.\n삼성전자 HBM 시장점유율은 올해 1분기 21%에서 2분기 31%, 3분기 35%로 상승했다. 같은 기간 SK하이닉스와의 격차는 37%포인트에서 9%포인트로 줄었다. 삼성전자의 3분기 전체 D램 시장점유율은 38%로 HBM 시장점유율과의 격차는 1분기 17%포인트에서 3분기 3%포인트로 축소됐다.\n삼성전자는 지난 2월 HBM4 양산 출하를 시작했다. 지난 10월",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": [
+            "파운드리"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율",
+          "파운드리"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율",
+          "파운드리"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[ET특징주] 삼성전자, 美 AI 반도체 설계 기업 리벨리온에 투자 검토…관련주 급등 - 전자신문",
+      "date": "2026-12-14",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261214000263",
+      "summary": "[ET특징주] 삼성전자, 美 AI 반도체 설계 기업 리벨리온에 투자 검토…관련주 급등 전자신문",
+      "body": "삼성전자가 국내 인공지능(AI) 반도체 설계기업 리벨리온에 대규모 지분 투자를 검토하고 있다는 소식에 기존 투자사들의 주가가 급등하고 있다.\n14일 오후 1시 12분 기준 SV인베스트먼트(289080) 주가는 전 거래일 대비 23.59% 상승한 3065원에, 미래에셋벤처투자(100790)는 10.48% 상승한 2만 350원에 거래 중이다.\nSV인베스트먼트는 리벨리온에 투자한 벤처캐피털(VC)이며 미래에셋벤처투자는 지난 3월 리벨리온 주식 약 600억원어치를 취득한다고 밝힌 바 있어 관련주로 검색된다. 삼성전자의 리벨리온 지분 투자 가능성이 제기되면서 투자자들의 관심이 커진 것으로 보인다.\n업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 3000억원 안팎을 투자하는 방안을 논의하고 있다. 리벨리온의 기업가치는 약 5조원으로 평가될 것으로 추정된다. 다만 구체적인 투자 방식과 규모 등 세부 조건은 아직 확정되지 않았다.\n지난 2020년 설립된 리벨리온은 AI 추론에 특화된 신경망처리장치(NPU)를 개발하는 반도체 설계 전문기업(팹리스)이다.\n최근 AI 에이전트 시장이 빠르게 확대되면서 전력 효율성과 데이터 처리 속도를 중시하는 AI 추론용 반도체 수요",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "AI반도체",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "AI반도체",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": [
+          "급등"
+        ]
+      }
+    },
+    {
+      "title": "삼성전자 HBM 점유율 35%…SK하이닉스와 9%포인트 차 - 자본시장뉴스",
+      "date": "2026-12-14",
+      "source": "자본시장뉴스",
+      "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10056",
+      "summary": "삼성전자 HBM 점유율 35%…SK하이닉스와 9%포인트 차 자본시장뉴스",
+      "body": "삼성전자가 고대역폭메모리(HBM) 시장에서 SK하이닉스를 빠르게 따라붙고 있다. 올해 초 20%대 초반에 머물던 삼성전자 몫은 두 분기 연속 뛰었고 선두와의 거리는 한 자릿수로 줄었다. 6세대 제품인 HBM4로 시장의 무게가 옮겨 가는 시점과 맞물린 변화다.\nSK하이닉스는 내년 공급 물량과 가격 협의를 끝내며 수성에 들어갔고 마이크론도 몫을 되찾았다.\n자본시장은 HBM4 출하가 늘어나는 내년에 삼성전자가 전체 D램에 이어 HBM에서도 선두에 오를지 주목하고 있다.\n14일 카운터포인트리서치에 따르면 올해 3분기 글로벌 고대역폭메모리(HBM) 시장의 매출 기준 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%였다. 지난해 3분기 33%포인트였던 SK하이닉스와 삼성전자의 차이는 9%포인트로 줄었다.\n◇두 분기 연속 삼성전자 상승\n올해 1분기만 해도 삼성전자는 21%로 마이크론과 공동 2위였다. 흐름이 바뀐 것은 31%를 찍은 2분기였고 3분기 35%로 한 번 더 올랐다. 지난해 3분기 23%와 비교하면 12%포인트 높다.\nSK하이닉스는 지난해 3분기 56%에서 올해 1분기 58%로 올랐다가 2분기 52%, 3분기 44%로 내려왔다. 삼성전자가 오른 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
           "domain": 0.0
         },
         "bucket_hits": {
@@ -335,619 +529,182 @@
             "하이닉스"
           ],
           "product": [
-            "DRAM"
+            "HBM"
           ],
-          "tech": [
-            "단수"
+          "tech": [],
+          "event": [
+            "시장점유율"
           ],
-          "event": [],
           "domain": []
         },
         "title_hits": [
-          "삼성전자",
           "하이닉스",
-          "DRAM",
-          "단수"
+          "삼성전자",
+          "HBM",
+          "시장점유율"
         ],
         "summary_hits": [
-          "삼성전자",
           "하이닉스",
-          "DRAM",
-          "단수"
+          "삼성전자",
+          "HBM",
+          "시장점유율"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "Samsung foundry eyes 2nm comeback as TSMC pulls ahead and SMIC closes in - 헤럴드경제",
-      "date": "2026-12-13",
-      "source": "헤럴드경제",
-      "url": "https://mbiz.heraldcorp.com/article/10967255",
-      "summary": "Samsung foundry eyes 2nm comeback as TSMC pulls ahead and SMIC closes in 헤럴드경제",
-      "body": "TSMC holds 74% market share; Samsung slips to 5.4% in Q3\nChina's SMIC narrows gap with Samsung to just 0.3 percentage points\nSamsung targets CSP and HPC orders to expand advanced-node pipeline\nTaylor Plant 1 in Texas prioritizes 2nm yield improvement next year\nChip Chip Fab Fab is a series that explores the semiconductor industry powering the AI era — from the chips themselves to the factories that make them. The name echoes the rhythmic chug of a locomotive, capturing the relentless pace of progress in semiconductors. Each installment breaks down complex technology in plain terms while digging into the stories and trends behind the headlines, tracing the present and future of the chips driving the AI revolution.\nSamsung Electronics' foundry division, caught between a widening gap with the industry leader and an accelerating challenge from third place, is banking on advanced-node technology to stage a recovery next year.\nThe competitive landscape Samsung faces is unforgiving. TSMC, the",
-      "score": 7.14,
-      "score_raw": 20.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 0.0,
-          "tech": 10,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "SMIC",
-            "TSMC",
-            "삼성전자"
-          ],
-          "product": [],
-          "tech": [
-            "노드"
-          ],
-          "event": [],
-          "domain": [
-            "foundry"
-          ]
-        },
-        "title_hits": [
-          "TSMC",
-          "삼성전자",
-          "SMIC",
-          "노드",
-          "foundry"
-        ],
-        "summary_hits": [
-          "TSMC",
-          "삼성전자",
-          "SMIC",
-          "노드",
-          "foundry"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 - 연합뉴스",
-      "date": "2026-12-13",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261213032100003",
-      "summary": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 연합뉴스",
-      "body": "- 삼성전자, 리벨리온 지분 투자 검토\n- 미 법인 통해 3천억원 안팎 논의\n- 리벨리온 기업가치 5조원 안팎 추정\n전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.\n(서울=연합뉴스) 송정은 기자 = 삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다.\n13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중이다. 규모는 3천억원 안팎이 거론되고 있다.\n리벨리온의 기업가치는 5조원 안팎으로 평가될 것으로 추정된다.\n투자 방식과 규모 등 세부 조건은 정해지지 않았다.\n2020년 설립된 리벨리온은 AI 추론용 신경망처리장치(NPU)를 설계하는 팹리스 기업이다. 최근 AI 에이전트 확산과 함께 전력 효율과 처리 속도를 중시한 추론용 반도체 수요가 늘어나며 주목받았다.\n양사는 리벨리온의 데이터센터용 AI 반도체를 삼성전자 파운드리 공정을 통해 생산하는 등 긴밀한 협력 관계를 유지해 왔다.\n sje@yna.co.kr\n제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026년12월13일 14시19분 송고",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 투자 검토 - 뉴스토마토",
-      "date": "2026-12-13",
-      "source": "뉴스토마토",
-      "url": "https://www.newstomato.com/ReadNews.aspx?no=1323993",
-      "summary": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 투자 검토 뉴스토마토",
-      "body": "[뉴스토마토 이명신 기자] 삼성전자(005930)가 국내 인공지능(AI) 반도체 설계기업(팹리스) 리벨리온에 약 3000억원 규모의 지분 투자를 검토하는 것으로 알려졌습니다. 반도체 위탁생산(파운드리)과 고대역폭메모리(HBM), 첨단 패키징 등 기존 기술 협력을 자본 협력으로 확대하려는 움직임입니다.\n서울 삼성전자 서초사옥의 깃발이 펄럭이고 있다. (사진=뉴시스)\n13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 3000억원 안팎을 투자하는 방안을 논의하고 있습니다. 리벨리온의 제3자 배정 유상증자에 참여해 신주를 인수하는 방식이 거론됩니다. 투자 규모와 방식 등 세부 조건은 아직 확정되지 않았습니다.\n이번 투자에서 리벨리온의 기업가치는 약 5조원으로 평가될 것으로 알려졌습니다. 삼성전자가 확보할 지분율은 5~6% 수준으로 추산됩니다. 투자 협상이 마무리되면 내년 1분기 중 거래가 완료될 가능성도 제기됩니다.\n지난 2020년 설립된 리벨리온은 AI 추론에 특화된 신경망처리장치(NPU)를 개발하는 국내 팹리스 기업입니다. 삼성전자와는 반도체 생산 분야에서 협력 관계를 유지해 왔습니다. 데이터센터용 AI 반도체 ‘아톰’은 삼성전자 파운드리 5나노",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체",
-            "팹"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토 - 전자신문",
-      "date": "2026-12-13",
-      "source": "전자신문",
-      "url": "https://www.etnews.com/20261213000096",
-      "summary": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토 전자신문",
-      "body": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다.\n13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중이다. 규모는 3000억원 안팎이 거론되고 있다.\n리벨리온의 기업가치는 5조원 안팎으로 평가될 것으로 추정된다. 투자 방식과 규모 등 세부 조건은 정해지지 않았다.\n2020년 설립된 리벨리온은 AI 추론용 신경망처리장치(NPU)를 설계하는 팹리스 기업이다. 최근 AI 에이전트 확산과 함께 전력 효율과 처리 속도를 중시한 추론용 반도체 수요가 늘어나며 주목받았다.\n전소연 기자 soyeon@etnews.com\n- ET Events",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 토종 AI 반도체 리벨리온에 3000억원 지분 투자 검토 - 중앙일보",
-      "date": "2026-12-13",
-      "source": "중앙일보",
-      "url": "https://www.joongang.co.kr/article/25487098",
-      "summary": "삼성전자, 토종 AI 반도체 리벨리온에 3000억원 지분 투자 검토 중앙일보",
-      "body": "삼성전자가 국내 인공지능(AI) 반도체 설계 스타트업 리벨리온에 3000억원 안팎의 지분 투자를 추진하는 것으로 알려졌다.\n13일 업계에 따르면 삼성전자는 리벨리온에 약 2억 달러를 투자하는 방안을 논의 중이다. 리벨리온이 제3자 배정 유상증자를 하면 삼성전자가 미국 법인을 통해 신주를 인수하는 방식이 거론된다. 구체적인 투자 조건은 아직 확정되지 않았다.\n2020년 설립된 리벨리온은 데이터센터용 AI 추론 반도체인 신경망처리장치(NPU)를 개발하는 팹리스(반도체 설계 전문기업)다. AI 에이전트 등 AI 서비스가 확산하면서 학습용에 이어 추론용 반도체 수요도 빠르게 늘고 있다. 전력 효율과 비용 경쟁력을 앞세운 리벨리온이 주목받는 배경이다. 지난해 시리즈C 투자 유치 당시에는 삼성증권·삼성벤처투자가 투자자로 참여했다.\n이번 투자가 성사되면 삼성전자도 미국 법인을 통해 리벨리온 지분을 확보하게 된다. 리벨리온의 기업가치는 5조원 안팎으로 평가된다. 이를 기준으로 삼성전자가 확보할 지분율은 5~6%로 추산된다.\n양사는 기술 협력도 이어왔다. 리벨리온의 1세대 데이터센터용 AI 반도체 ‘아톰’은 삼성전자 파운드리(반도체 위탁생산) 5나노 공정에서 양산됐다. 차세",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토 - 연합뉴스TV",
-      "date": "2026-12-13",
-      "source": "연합뉴스TV",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261213155529Ar8",
-      "summary": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토 연합뉴스TV",
-      "body": "이재명 대통령이 사인한 리벨리온 반도체[리벨리온 제공. 재판매 및 DB 금지]\n삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌습니다.\n업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 3천억원 안팎 규모를 투자하는 방안을 논의하고 있습니다.\n2020년 설립된 리벨리온은 AI 추론용 신경망 처리장치인 'NPU'를 설계하는 팹리스 기업입니다.\n양사는 리벨리온의 데이터센터용 AI 반도체를 삼성전자 파운드리 공정을 통해 생산하는 등 협력 관계를 유지해 왔습니다.\n삼성전자 관계자는 투자 검토와 관련한 세부 사항을 밝히기 어렵다고 전했습니다.\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n구하림(halimkoo@yna.co.kr)\n당신이 담은 순간이 뉴스입니다!\nⓒ연합뉴스TV, 무단 전재-재배포, AI 학습 및 활용 금지\n- 좋아요 0\n- 응원해요 0\n- 후속 원해요 0\nADVERTISEMENT",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI 반도체 스타트업 리벨리온에 2655억원 투자 추진…역대 최대 규모 - 전남일보|진일보",
-      "date": "2026-12-13",
-      "source": "전남일보|진일보",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092856",
-      "summary": "삼성전자, AI 반도체 스타트업 리벨리온에 2655억원 투자 추진…역대 최대 규모 전남일보|진일보",
-      "body": "삼성전자가 국내 인공지능(AI) 반도체 설계 전문기업 리벨리온에 약 2억 달러(2655억 원) 규모의 투자를 추진하고 있다. 이번 투자는 미국 실리콘밸리의 삼성전략혁신센터(SSIC) 산하 삼성카탈리스트펀드(SCF)를 통해 집행될 예정이며, 삼성전자가 국내 비상장 벤처기업에 투자하는 금액 중 역대 최대 규모로 알려졌다.\n업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온의 제3자 배정 유상증자에 참여하는 방안을 논의 중이다. 투자 후 리벨리온의 기업가치는 5조 원 수준으로 평가되며, 삼성전자가 확보할 지분율은 5~6%로 추산된다. 투자 방식과 세부 조건은 아직 조율 중인 단계다.\n리벨리온은 2020년 설립된 팹리스 기업으로, 데이터센터에서 AI 서비스를 구동하는 데 필요한 추론용 신경망처리장치(NPU)를 개발한다. 1세대 데이터센터용 AI 반도체 '아톰(ATOM)'은 삼성전자 파운드리 5나노미터 공정에서 양산됐으며, 차세대 주력 제품 '리벨100'(REBEL100)에는 삼성전자 파운드리 4나노 공정과 5세대 HBM 'HBM3E' 12단 제품, 첨단 칩렛 패키징 기술이 적용됐다. 이 제품은 삼성전자가 파운드리와 메모리, 첨단 패키징을 일괄 제공하는 '턴키'",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 - 연합뉴스",
-      "date": "2026-12-13",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/MYH20261213013400038",
-      "summary": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토 연합뉴스",
-      "body": "삼성전자가 국내 인공지능 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌습니다.\n업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 3천억원 안팎을 투자하는 방안을 논의하고 있습니다.\n지난 2020년에 설립된 리벨리온은 AI 추론용 신경망 처리장치를 설계하는 팹리스 기업입니다.\n양사는 리벨리온의 데이터센터용 AI 반도체를 삼성전자 파운드리 공정을 통해 생산하는 등 협력 관계를 유지해 왔습니다.\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n구하림(halimkoo@yna.co.kr)\n제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026년12월13일 18시42분 송고",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토 - 아시아경제",
-      "date": "2026-12-13",
-      "source": "아시아경제",
-      "url": "https://www.asiae.co.kr/article/2026121318502116945",
-      "summary": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토 아시아경제",
-      "body": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토\n미국 법인 통한 투자 방안 논의\n기존 파운드리 협력 이어 지분 투자 추진\n삼성전자 삼성전자 close 증권정보 005930 KOSPI 현재가 179,500 전일대비 7,400 등락률 -3.96% 거래량 15,840,719 전일가 186,900 2026.12.11 15:30 기준 관련기사 이재용 회장 장녀 이원주씨, 구글 입사…실리콘밸리 본사 근무 \"대박난 이삭토스트와 아무 상관 없는데\"…개미들 '우르르' 이름값에 '출렁' 코스피, 5%대 떨어진 5000선 마감…외국인 2.7조 순매도 가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 3000억원 안팎의 지분 투자를 검토하고 있는 것으로 알려졌다.\n13일 IT업계 등에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온에 투자하는 방안을 논의 중이다. 투자 규모는 3000억원 안팎으로 거론된다. 리벨리온의 기업가치는 5조원가량으로 평가되는 것으로 전해졌다. 다만 투자 방식과 규모 등 구체적인 조건은 아직 확정되지 않았다.\n2020년 설립된 리벨리온은 AI 연산에 특화된 신경망처리장치(NPU)를 설계하는 팹리스 기업이다. 반도체 설계와 개발을 ",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체",
-            "팹"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI반도체 '리벨리온' 지분 투자 검토…규모 3천억원 안팎 - 동행일보",
-      "date": "2026-12-13",
-      "source": "동행일보",
-      "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2717",
-      "summary": "삼성전자, AI반도체 '리벨리온' 지분 투자 검토…규모 3천억원 안팎 동행일보",
-      "body": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토한다.\n13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 국내 팹리스 기업 리벨리온에 투자하는 방안을 논의 중이다. 투자 규모는 3천억원 안팎이 거론된다.\n리벨리온의 기업가치는 5조원 안팎으로 평가될 것으로 추정된다. 투자 방식과 규모 등 세부 조건은 아직 정해지지 않았다.\n2020년 설립된 리벨리온은 AI 추론용 신경망처리장치(NPU)를 설계하는 팹리스 기업이다. 최근 AI 에이전트 확산과 함께 전력 효율과 처리 속도를 중시한 추론용 반도체 수요가 늘며 주목받았다.\n양사는 리벨리온의 데이터센터용 AI 반도체를 삼성전자 파운드리 공정으로 생산하는 등 긴밀한 협력 관계를 유지해 왔다.",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 지분 투자 검토 - MTN 머니투데이방송",
-      "date": "2026-12-13",
-      "source": "MTN 머니투데이방송",
-      "url": "https://news.mtn.co.kr/article/2026121317175887465",
-      "summary": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 지분 투자 검토 MTN 머니투데이방송",
-      "body": "삼성전자가 인공지능(AI) 반도체 설계 전문기업(팹리스) 리벨리온에 약 3000억원을 투자하는 방안을 검토하고 있는 것으로 알려졌다.\n13일 업계에 따르면 삼성전자는 최근 미국 법인을 통해 리벨리온 지분을 확보하는 방안을 검토하고 있다. 리벨리온의 제3자 배정 유상증자에 참여해 자금을 투입하고 지분을 받는 방식이 거론된다.\n리벨리온의 기업가치는 5조원 안팎으로 추산된다. 투자가 성사되면 삼성전자가 확보하는 지분은 5~6% 수준이 될 것으로 보인다.\n2020년 설립된 리벨리온은 AI 추론에 특화된 신경망처리장치(NPU)를 개발하는 기업으로, 2023년 데이터센터용 1세대 AI 반도체 '아톰(ATOM)'을 삼성전자 파운드리 5나노 공정에서 양산하는 등 삼성전자와 협력해왔다.\n업계에서는 이번 지분 투자를 계기로 양사의 AI 반도체 협력 범위가 한층 넓어질 것이라는 관측이 나온다.\n박세아 머니투데이방송 MTN 기자\nCopyright ⓒ MTN All Rights Reserved. 무단전재 및 수집, 복사, 재배포, AI 학습 이용 등 금지",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체",
-            "팹"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체",
-          "팹"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 토종 AI 반도체 리벨리온에 3000억 투자 추진 - 뉴스1",
-      "date": "2026-12-13",
-      "source": "뉴스1",
-      "url": "https://www.news1.kr/industry/general-industry/6385124",
-      "summary": "삼성전자, 토종 AI 반도체 리벨리온에 3000억 투자 추진 뉴스1",
-      "body": "美 법인 통해 유상증자 참여…지분 5~6% 확보 전망\n파운드리·HBM·패키징 이어 지분 투자로 협력 확대",
-      "score": 6.07,
-      "score_raw": 17.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "AI반도체"
-          ],
-          "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "AI반도체",
-          "투자",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "Samsung is considering investing 300 billion won in an AI chip design business. - Vietnam.vn",
+      "title": "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록…SK하이닉스와 격차 '9%p'로 축소 - 뉴시스",
       "date": "2026-12-14",
-      "source": "Vietnam.vn",
-      "url": "https://www.vietnam.vn/en/samsung-xem-xet-dau-tu-300-ty-won-vao-doanh-nghiep-thiet-ke-chip-ai",
-      "summary": "Samsung is considering investing 300 billion won in an AI chip design business. Vietnam.vn",
-      "body": "Samsung Electronics is considering investing approximately 300 billion won (equivalent to about $225.9 million) in Rebellions, a South Korean company specializing in designing semiconductor chips for artificial intelligence ( AI ), amid growing demand for AI chips for data centers.\nAccording to a TTXVN correspondent in South Korea on December 13, Samsung Electronics plans to make the investment through a subsidiary in the United States. If the deal goes through, Rebellions' valuation could reach approximately 5 trillion won.\nHowever, the specific scale and structure of the investment are still under discussion and have not been finalized. The investment could give Samsung Electronics a stake of approximately 5-6% in Rebellions. Samsung is considering making the investment through the Samsung Catalyst Fund, with the possibility of completing the transaction in the first quarter of 2027.\nFounded in 2020, Rebellions is a semiconductor company that does not own a manufacturing plant, speci",
-      "score": 3.57,
-      "score_raw": 10.0,
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261214_0003907588",
+      "summary": "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록…SK하이닉스와 격차 '9%p'로 축소 뉴시스",
+      "body": "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록…SK하이닉스와 격차 '9%p'로 축소\n3Q HBM 점유율 SK하이닉스 44%·삼성전자 35%·마이크론 21%\n\"HBM4 시장 규모 커질수록 삼성 HBM 점유율 계속 높아질 것\"\nHBM 기술 표준이 HBM3E에서 HBM4로 넘어가면서 삼성전자의 HBM 주도권이 더욱 확대될 것이라는 전망이 나온다.\n14일 시장조사기관 카운터포인트리서치에 따르면 올해 3분기 매출액 기준 글로벌 HBM 시장 1위 SK하이닉스와 2위 삼성전자의 점유율 격차가 한 자릿수로 줄었다.\nSK하이닉스는 점유율 44%로 1위를 지켰지만, 전년 동기 대비 점유율이 12%포인트(p) 하락했다.\n반면 2위 삼성전자는 같은 기간 점유율이 23%에서 35%로 올라 SK하이닉스와의 점유율 격차를 33%p에서 9%p로 대폭 줄였다.\n3위 마이크론은 21%로 전년 동기와 차이가 없었다.\n카운터포인트리서치는 글로벌 HBM 시장의 기술 표준이 HBM3E에서 HBM4로 한 단계 진화하며 SK하이닉스의 독점이 약화되고 있다고 분석했다.\nSK하이닉스는 지난 2023년 생성형 인공지능(AI) 붐과 함께 엔비디아의 그래픽처리장치(GPU) 수요가 폭발했을 때, 유일하게 ",
+      "score": 5.36,
+      "score_raw": 15.0,
       "score_detail": {
         "buckets": {
           "entity": 5,
           "product": 5,
           "tech": 0.0,
-          "event": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 글로벌 HBM 점유율 35%로 확대…SK하이닉스와 격차 9%p로 좁혀 - 뉴스인",
+      "date": "2026-12-14",
+      "source": "뉴스인",
+      "url": "https://www.newsin.co.kr/news/articleView.html?idxno=135612",
+      "summary": "삼성전자, 글로벌 HBM 점유율 35%로 확대…SK하이닉스와 격차 9%p로 좁혀 뉴스인",
+      "body": "- 3분기 매출 기준 삼성전자 점유율 1년 새 23%에서 35%로 상승\n- HBM4 전환 본격화…메모리·파운드리·패키징 경쟁력 주목\n[뉴스인] 석동혁 기자 =삼성전자가 차세대 고대역폭메모리(HBM) 시장에서 SK하이닉스와의 점유율 격차를 한 자릿수로 좁히며 추격 속도를 높이고 있다. HBM 기술 표준이 HBM3E에서 HBM4로 전환되는 가운데, 삼성전자가 차세대 시장에서 입지를 더욱 확대할 수 있다는 전망도 나온다.\n14일 시장조사기관 카운터포인트리서치에 따르면 올해 3분기 매출액 기준 글로벌 HBM 시장에서 SK하이닉스는 점유율 44%로 1위를 유지했다. 다만 전년 동기와 비교하면 점유율이 12%포인트(p) 하락했다.\n반면 삼성전자는 같은 기간 점유율을 23%에서 35%로 끌어올렸다. 이에 따라 SK하이닉스와 삼성전자의 점유율 격차는 전년 동기 33%p에서 올해 3분기 9%p로 크게 줄었다. 3위 마이크론은 21%를 기록해 전년 동기와 같은 수준을 유지했다.\n카운터포인트리서치는 HBM 시장의 기술 중심이 HBM3E에서 HBM4로 이동하면서 SK하이닉스의 독주 체제가 약화하고 있다고 분석했다.\nSK하이닉스는 2023년 생성형 인공지능(AI) 시장이 급성장하고",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 3분기 HBM 점유율 35%…SK하이닉스와 격차 한 자릿수로 - 서울STV뉴스",
+      "date": "2026-12-14",
+      "source": "서울STV뉴스",
+      "url": "https://www.stvnews.kr/news/articleView.html?idxno=16917",
+      "summary": "삼성전자, 3분기 HBM 점유율 35%…SK하이닉스와 격차 한 자릿수로 서울STV뉴스",
+      "body": "삼성전자가 고대역폭메모리(HBM) 시장에서 점유율을 끌어올리며 1위 SK하이닉스와의 격차를 한 자릿수로 좁혔다.\n삼성전자의 올 3분기 HBM 매출액 기준 시장 점유율이 35%까지 상승하면서 1년 전만 해도 33%p에 달했던 양사의 격차는 9%p로 줄었다.\n13일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 글로벌 HBM 시장에서 SK하이닉스는 매출 기준 점유율 44%로 1위를 유지했다. 삼성전자는 35%로 2위, 미국 마이크론은 21%로 3위를 기록했다.\nSK하이닉스의 점유율은 지난해 3분기 56%에서 4분기 57%, 올해 1분기 58%까지 상승했지만 2분기 52%, 3분기 44%로 2개 분기 연속 하락했다. 올해 1분기와 비교하면 14%p, 전년 동기 대비로는 12%p 낮아졌다.\n반면 삼성전자의 HBM 시장점유율은 올 1분기 21%에서 2분기 31%, 3분기 35%로 빠르게 상승하고 있다.\n카운터포인트리서치는 HBM 시장 규모 확대와 주력 제품의 세대교체가 시장 점유율 변화에 영향을 미친 것으로 분석했다. 올해 3분기에는 SK하이닉스·삼성전자·마이크론 등 글로벌 메모리 반도체 3사 모두 HBM4 매출을 올렸다.\nHBM4는 HBM3E에 이은 6세대 H",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 리벨리온에 약 2억달러 투자 검토…HBM 격차 한 자릿수 추격 - 위키리크스한국",
+      "date": "2026-12-14",
+      "source": "위키리크스한국",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196281",
+      "summary": "삼성전자, 리벨리온에 약 2억달러 투자 검토…HBM 격차 한 자릿수 추격 위키리크스한국",
+      "body": "3분기 글로벌 HBM 시장 점유율도 35%로 12% 증가\n삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 약 2억달러 규모의 지분 투자를 추진하는 동시에, 글로벌 고대역폭메모리(HBM) 시장에서도 점유율 격차를 한 자릿수로 좁히며 AI 반도체 전선의 공세를 한층 끌어올리고 있다.\n14일 업계에 따르면 삼성전자는 미국 실리콘밸리에 위치한 삼성전략혁신센터(SSIC) 산하 벤처투자 조직인 '삼성카탈리스트펀드'(SCF)를 통해 리벨리온에 약 2억달러(약 2655억원)를 투자하는 방안을 막바지 조율 중이다. 세부 조건 협의를 거쳐 이르면 내년 1분기 중 투자 절차를 마무리할 전망이다.\n삼성전자와 별도로 국내외 벤처캐피털(VC)들도 약 1억 달러 규모의 투자를 계획하고 있어, 리벨리온의 이번 총 투자 유치 규모는 약 3억 달러(약 3982억 원)에 달할 것으로 관측된다. 투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원 안팎으로 평가돼, 지난 3월 프리IPO 당시 기업가치(3조4000억원) 대비 약 47% 뛰어오르게 된다.\n특히 이번 투자가 확정될 경우 삼성전자가 100% 출자한 SCF의 첫 국내 기업 투자 사례이자, 경영권 인수를 제외한 삼성전자의 국내 비상장 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
           "domain": 0.0
         },
         "bucket_hits": {
@@ -955,19 +712,228 @@
             "삼성전자"
           ],
           "product": [
-            "AI반도체"
+            "HBM"
           ],
           "tech": [],
-          "event": [],
+          "event": [
+            "투자"
+          ],
           "domain": []
         },
         "title_hits": [
           "삼성전자",
-          "AI반도체"
+          "HBM",
+          "투자"
         ],
         "summary_hits": [
           "삼성전자",
-          "AI반도체"
+          "HBM",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, SK하이닉스 HBM 시장 점유율 맹추격 - 데일리한국",
+      "date": "2026-12-14",
+      "source": "데일리한국",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435358",
+      "summary": "삼성전자, SK하이닉스 HBM 시장 점유율 맹추격 데일리한국",
+      "body": "삼성전자 35%로 2위…1년 새 12%p 상승",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성, 리벨리온 지분 투자로 AI칩 공급망 확장…SK와 HBM 경쟁 가열 - 뉴스핌",
+      "date": "2026-12-14",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261214000435",
+      "summary": "삼성, 리벨리온 지분 투자로 AI칩 공급망 확장…SK와 HBM 경쟁 가열 뉴스핌",
+      "body": "AI 핵심 요약\nbeta\n- 삼성전자는 14일 리벨리온에 3000억원 안팎 지분 투자를 추진했다\n- 리벨리온 R100에는 삼성 HBM3E와 4나노 공정이 적용됐다\n- 차세대 R200 HBM 공급권을 두고 삼성과 SK하이닉스 경쟁이 예상된다\n!AI가 자동 생성한 요약으로 정확하지 않을 수 있어요.\n현 주력 칩 'R100'에 삼성 HBM 탑재, 삼성 파운드리 생산\n차세대 'R200' HBM, 그룹사 접점 넓힌 SK하이닉스와 경쟁\n[서울=뉴스핌] 이승우 기자 = 삼성전자가 국내 인공지능(AI) 추론칩 기업 리벨리온에 3000억원 안팎 규모의 지분 투자를 추진한다. 리벨리온이 현재 만드는 주력 칩은 삼성전자의 고대역폭메모리가(HBM)가 탑재되고 삼성 파운드리에서 생산 중이라 향후 양사 협력이 더욱 강화될 것이라는 관측이 나온다.\n관건은 리벨리온의 차세대 칩 'R200'의 HBM 공급권을 누가 쥐는지다. 삼성이 지분으로 협력 관계를 다지는 사이 리벨리온 간접 주주인 SK하이닉스의 진입 가능성도 거론되면서, R200 HBM 공급사 선정이 국산 신경망처리장치(NPU) 메모리 공급망 경쟁의 첫 시험대가 될 전망이다.\n14일 업계에 따르면 삼성전자는 미국 투자 조직인 삼성카",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "HBM",
+          "투자"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "HBM",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "date": "2026-12-14",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering.",
+      "body": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.”\n\nAbstract excerpt\n\n“Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield and at rates exceeding 12,000 chiplets per minute, reaching 99.92% at 75 s.”\n\nFind the technical paper here. December 2026.\n\nSoydan, A.K., Isaac, N.A., Kambala, G.A. et al. Microscopic light-emitting diode integration by fluidic self-assembly. Nature (2026). https://doi.org/10.1038/s41586-026-11402-w\n\nThe post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering.",
+      "score": 3.61,
+      "score_raw": 10.1,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 7.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "chiplets",
+            "수율"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "chiplets"
+        ],
+        "summary_hits": [
+          "수율",
+          "chiplets",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "New Approaches Open The Door To Mass-Market Chiplets",
+      "date": "2026-12-14",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+      "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable. The post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering.",
+      "body": "Key Takeaways:\n\nReusable, commercially available chiplets could lower development costs, accelerate time to market, and enable greater design flexibility through multi-vendor sourcing.\n\nAdvances in die-to-die connectivity, packaging standardization, multiphysics simulation, and real-time monitoring are reducing the complexity of integrating independently developed chiplets.\n\nWidespread adoption will depend on resolving challenges surrounding interoperability, known-good-die verification, security, lifecycle management, and accountability for multi-vendor system failures.\n\nUsing off-the-shelf chiplets to customize chip designs is becoming increasingly viable, setting the stage for multi-vendor sourcing, lower design and verification costs, and faster time to market.\n\nFor the past couple decades chipmakers have wrestled with how to decompose chips into hard IP blocks that can be competitively sourced, connected using standardized interfaces, and sold either directly to systems integrator",
+      "score": 2.68,
+      "score_raw": 7.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 5.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "chiplets"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "chiplets"
+        ],
+        "summary_hits": [
+          "chiplets",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "date": "2026-12-14",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more The post Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU) appeared first on Semiconductor Engineering.",
+      "body": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.”\n\nAbstract excerpt\n\n“Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose arithmetic incurs high latency: carry propagation serializes addition across all bits, and multiplication consists of many additions. Our key observation is that no single number representation performs best across all PUD-offloadable loops, so supporting multiple representations greatly reduces arithmetic latency. Selecting a representation for each loop poses three challenges: (1) loops differ in operations and iteration counts, which are often known only at runtime, (2) representations trade off supported operations, parallelism, and latency, and (3) conv",
+      "score": 2.14,
+      "score_raw": 6.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "DRAM"
+        ],
+        "summary_hits": [
+          "DRAM",
+          "semiconductor"
         ],
         "negative_hits": []
       }
@@ -975,81 +941,40 @@
   ],
   "dropped_below_threshold": [
     {
-      "title": "낸드 현물가 한 주 새 20% 급락…메모리 피크아웃 우려 커지나 | - 연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4449316",
-      "source": "연합인포맥스",
-      "score": 3.0,
+      "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
+      "url": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
+      "source": "EETimes",
+      "score": 2.5,
       "score_detail": {
         "buckets": {
-          "entity": 0.0,
-          "product": 5,
+          "entity": 2.5,
+          "product": 0.0,
           "tech": 0.0,
           "event": 0.0,
           "domain": 0.0
         },
         "bucket_hits": {
-          "entity": [],
-          "product": [
-            "낸드",
-            "메모리"
+          "entity": [
+            "Arm"
           ],
+          "product": [],
           "tech": [],
           "event": [],
           "domain": []
         },
         "title_hits": [
-          "메모리",
-          "낸드"
+          "Arm"
         ],
         "summary_hits": [
-          "메모리",
-          "낸드"
+          "Arm"
         ],
-        "negative_hits": [
-          "급락"
-        ]
+        "negative_hits": []
       }
     },
     {
-      "title": "수요 감소 속에 NAND 플래시 메모리 가격이 일주일 만에 20% 급락했다. - GameGPU",
-      "url": "https://ko.gamegpu.com/news/zhelezo/tseny-na-flesh-pamyat-nand-rukhnuli-na-20-za-nedelyu-na-fone-snizheniya-sprosa",
-      "source": "GameGPU",
-      "score": 3.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 5,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [
-            "NAND",
-            "메모리"
-          ],
-          "tech": [],
-          "event": [],
-          "domain": []
-        },
-        "title_hits": [
-          "메모리",
-          "NAND"
-        ],
-        "summary_hits": [
-          "메모리",
-          "NAND"
-        ],
-        "negative_hits": [
-          "급락"
-        ]
-      }
-    },
-    {
-      "title": "트럼프 행정부, 이번엔 \"바이든 행정부, 한국 반도체 기업들의 중국 생산 확충 방치\" - YTN",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612140157322883",
-      "source": "YTN",
+      "title": "정부, ‘반도체 클러스터 지정계획’ 공고…경기도, 지자체 유치전 참전 - 기호일보",
+      "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044135",
+      "source": "기호일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1078,9 +1003,9 @@
       }
     },
     {
-      "title": "대만 반도체 거점 신주과학단지, 올해 매출 61% 증가 전망 - 글로벌이코노믹",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026121320195847459a1f309431_1",
-      "source": "글로벌이코노믹",
+      "title": "[월요논단] 반도체 굴기, '지역의 삶'도 함께 키워야 - 고향사랑기부제 위기브",
+      "url": "https://www.wegive.co.kr/wezine/detail/2449",
+      "source": "고향사랑기부제 위기브",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1109,9 +1034,9 @@
       }
     },
     {
-      "title": "반도체 반등에 나스닥 1%↑…기술주 반발매수[뉴욕마감] - 머니투데이",
-      "url": "https://www.mt.co.kr/world/2026/12/12/2026121208040422433",
-      "source": "머니투데이",
+      "title": "반도체 수출 1년새 3.6배로… 사상 처음 전체의 절반 넘어 - 동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261214/135199369/2",
+      "source": "동아일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1140,9 +1065,9 @@
       }
     },
     {
-      "title": "반도체 생산·AI 데이터센터 운영·첨단 냉각장비 제조까지…전남광주시, ‘대한민국 AI 산업 핵심 거점’ 도약 - 호남타임즈",
-      "url": "https://www.honamtimes.com/news/articleView.html?idxno=301898",
-      "source": "호남타임즈",
+      "title": "전남광주특별시, '반도체 정주여건 신속행정협의체' 가동 - KBC광주방송",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612140053",
+      "source": "KBC광주방송",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1171,9 +1096,9 @@
       }
     },
     {
-      "title": "'보석'인 줄만 알았는데…반도체 판 바꿀 '꿈의 소재' 되나 - 한국경제",
-      "url": "https://www.hankyung.com/article/202612125466i",
-      "source": "한국경제",
+      "title": "뱅크오브아메리카, 2027년 반도체 최선호주 5개 선정 - Investing.com 한국어",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2209276",
+      "source": "Investing.com 한국어",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1202,9 +1127,9 @@
       }
     },
     {
-      "title": "전남광주 ‘AI 핵심 거점’ 도약...반도체·연산·냉각 - 전남인뉴스",
-      "url": "https://www.jninnews.com/news/articleView.html?idxno=49398",
-      "source": "전남인뉴스",
+      "title": "춘천 바이오, 원주 반도체… 강원 산업 이끌 인재 키우는 네 캠퍼스 - 조선일보",
+      "url": "https://www.chosun.com/special/special_section/2026/12/15/ONDCZR5W3JDIHPCASUILFYVENQ/",
+      "source": "조선일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1233,9 +1158,9 @@
       }
     },
     {
-      "title": "[사설]반도체 호황에 국민부담률도 착시, 세입 기반 확충 노력해야 - 경향신문",
-      "url": "https://www.khan.co.kr/article/202612131810001",
-      "source": "경향신문",
+      "title": "반도체클러스터, 전남광주도 ‘직접 지정’ 아닌 공모로…‘비수도권 우선’ 적용될까? - KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738271",
+      "source": "KBS 뉴스",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1264,8 +1189,104 @@
       }
     },
     {
-      "title": "반도체클러스터 지정 경쟁 카운트타운 - 충청타임즈",
-      "url": "https://www.cctimes.kr/news/articleView.html?idxno=942076",
+      "title": "11월 ICT 수출 778억9000만 달러 역대 최대…반도체, 전체 수출 절반 돌파 - 헬로티",
+      "url": "https://www.hellot.net/news/article.html?no=117143",
+      "source": "헬로티",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "“반도체부터 AI 서버까지 핵심기술 유출 엄단”... 中 최고인민검찰원, 지식재산 침해 주요 사건 5건 공개 - 특허뉴스",
+      "url": "http://www.e-patentnews.com/16132",
+      "source": "특허뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "AI서버",
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "AI서버",
+          "반도체"
+        ],
+        "summary_hits": [
+          "AI서버",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주통합특별시, 반도체 뒷받침할 미래에너지 산업 육성…50여 전략 과제 발굴 - 매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030913",
+      "source": "매일일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "청주·음성·괴산 반도체클러스터 도전 - 충청타임즈",
+      "url": "https://www.cctimes.kr/news/articleView.html?idxno=942287",
       "source": "충청타임즈",
       "score": 2.0,
       "score_detail": {
@@ -1295,163 +1316,8 @@
       }
     },
     {
-      "title": "전남광주, 반도체·데이터센터·냉각장비 집적…'AI 산업' 도약 - 뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261213000136",
-      "source": "뉴스핌",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "[특집] 고주파 반도체 국산화의 주역…웨이비스, 지상을 넘어 우주로 향한다 - 경기신문",
-      "url": "https://www.kgnews.co.kr/news/article.html?no=923443",
-      "source": "경기신문",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "전남광주통합특별시, 800조 호남권 반도체 클러스터 전격전 - 나주투데이",
-      "url": "http://www.najutoday.co.kr/news/articleView.html?idxno=38067",
-      "source": "나주투데이",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "\"인공태양·반도체 일자리 창출\"…나주시, 175개 과제 추진 - 나주투데이",
-      "url": "http://www.najutoday.co.kr/news/articleView.html?idxno=38066",
-      "source": "나주투데이",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "전남광주통합특별시, 반도체·AI데이터센터·첨단냉각산업 집적…AI 핵심 거점 도약 - 시사의창",
-      "url": "https://sisaissue.com/View.aspx?No=4356281",
-      "source": "시사의창",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "AI·에너지·반도체 특성화… 실무교육으로 ‘현장형 인재’ 키운다 - 서울신문",
-      "url": "https://www.seoul.co.kr/news/plan/2026/12/14/20261214022002",
+      "title": "반도체클러스터 지정 착수, 지자체 경쟁 본격화…기반시설비 최대 100% 지원 - 서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/2026/12/14/20261214500290",
       "source": "서울신문",
       "score": 2.0,
       "score_detail": {
@@ -1481,9 +1347,9 @@
       }
     },
     {
-      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성 - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261213029000054",
-      "source": "연합뉴스",
+      "title": "전남광주시, '반도체 정주여건 신속행정협의체' 가동 - 전자신문",
+      "url": "https://www.etnews.com/20261214000396",
+      "source": "전자신문",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1512,9 +1378,9 @@
       }
     },
     {
-      "title": "반도체·AI데이터센터·냉각장비까지…전남광주, AI 산업 거점 도약 - 어반톡",
-      "url": "https://urban-talk.com/View.aspx?No=4355964",
-      "source": "어반톡",
+      "title": "호남 반도체 정주여건 신속협의체 '가동' - KBC광주방송",
+      "url": "https://news.ikbc.co.kr/article/view/kbc202612140076",
+      "source": "KBC광주방송",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1543,9 +1409,9 @@
       }
     },
     {
-      "title": "이재명 대통령, 미국-페루 순방…인천 바이오·경기 반도체도 기회 모색 - 인천일보",
-      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339239",
-      "source": "인천일보",
+      "title": "전남광주통합특별시, 반도체 정주 기반 조성 속도…인허가 선제 대응 - 매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030890",
+      "source": "매일일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1574,9 +1440,102 @@
       }
     },
     {
-      "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\" - 한국경제",
-      "url": "https://www.hankyung.com/article/202612136507i",
+      "title": "반도체 클러스터 잰걸음...군 공항 이전 엇박자 우려 - KBC광주방송",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612140075",
+      "source": "KBC광주방송",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "산업부, 반도체클러스터 지정 추진…내달 27일까지 접수 - 매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030851",
+      "source": "매일일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 담보로 306조 빚잔치…빌린 곳도 빌려준 곳도 '비상' - 한국경제",
+      "url": "https://www.hankyung.com/article/2026121492731",
       "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주시의회, 반도체 클러스터 정책토론회 개최…지역의 미래 논의 - 투데이광주전남",
+      "url": "https://www.todaygwangju.com/news/articleView.html?idxno=332228",
+      "source": "투데이광주전남",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1607,11 +1566,11 @@
   ],
   "extract_failed": [
     {
-      "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/MU/pressreleases/9258265/not-nvidia-not-micron-the-ai-chip-stock-im-buying-on-the-dip-heading-into-2027/",
-      "source": "The Globe and Mail",
-      "score": 10.0,
-      "reason": "fetch_fail"
+      "title": "SK와 HBM 격차 좁힌 삼성, 리벨리온 3천억 투자까지 '광폭 행보' - SBS Biz",
+      "url": "https://biz.sbs.co.kr/article/20000352558",
+      "source": "SBS Biz",
+      "score": 15.0,
+      "reason": "no_body"
     }
   ]
 }
