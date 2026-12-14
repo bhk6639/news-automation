@@ -223,5 +223,14 @@
     "total": 40,
     "summary_empty_count": 9,
     "empty": false
+  },
+  {
+    "ran_at": "2026-12-15T03:30:33.278854+09:00",
+    "window_start": "2026-12-08",
+    "window_end": "2026-12-14",
+    "prev_briefing_date": "2026-12-07",
+    "total": 35,
+    "summary_empty_count": 4,
+    "empty": false
   }
 ]
