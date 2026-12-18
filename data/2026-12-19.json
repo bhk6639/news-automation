@@ -1,0 +1,1501 @@
+{
+  "generated_at": "2026-12-19T03:08:59.529162+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-19",
+  "stats": {
+    "collected_total": 440,
+    "after_resolve": 423,
+    "after_time_filter": 316,
+    "after_dedup": 312,
+    "after_score_filter": 15,
+    "extracted_success": 12,
+    "extracted_failed": 3
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "SK하이닉스, TSMC·ASML과 반도체 기술 동맹…차세대 EUV 공정 혁신 가속 - 제민일보",
+      "date": "2026-12-18",
+      "source": "제민일보",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=852847",
+      "summary": "SK하이닉스, TSMC·ASML과 반도체 기술 동맹…차세대 EUV 공정 혁신 가속 제민일보",
+      "body": "12인치 포토마스크 개발 협의체 합류…웨이퍼 처리량 45% 향상 기대·2028년 하이 NA D램 양산 목표\nSK하이닉스가 대만 TSMC, 네덜란드 ASML과 손잡고 차세대 반도체 제조 기술 확보에 나섰다. 인공지능(AI) 반도체의 고성능화와 미세공정 전환이 빨라지는 가운데 글로벌 반도체 기업들과 협력해 생산 효율을 높이고 제조 비용을 절감한다는 전략이다.\n대만 반도체 전문 매체 디지타임스는 17일 SK하이닉스가 차세대 극자외선(EUV) 노광 공정에 활용할 대형 포토마스크 개발 협의체에 참여했다고 보도했다.\nTSMC와 ASML이 지난 9월 출범시킨 협의체는 기존 가로·세로 6인치 규격의 포토마스크를 6×12인치로 확대하는 것을 목표로 한다. 삼성전자와 인텔도 참여하고 있어 글로벌 반도체 기업들의 공동 기술 개발이 본격화되는 모습이다.\n포토마스크는 반도체 회로 설계 정보를 웨이퍼에 옮기는 과정에서 사용되는 핵심 부품이다. 회로가 더욱 정밀해질수록 포토마스크의 품질과 노광 장비의 성능이 반도체 생산성에 미치는 영향도 커진다.\n차세대 노광 기술인 하이 NA EUV는 빛을 모으는 광학계의 개구수를 기존 0.33에서 0.55로 높인 것이 특징이다. 이를 통해 구현 가능",
+      "score": 7.14,
+      "score_raw": 20.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "TSMC",
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [
+            "EUV"
+          ],
+          "event": [],
+          "domain": [
+            "공정",
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "ASML",
+          "TSMC",
+          "하이닉스",
+          "EUV",
+          "반도체",
+          "공정"
+        ],
+        "summary_hits": [
+          "ASML",
+          "TSMC",
+          "하이닉스",
+          "EUV",
+          "반도체",
+          "공정"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[美 반도체 제조 패권 야망](上) 마이크론, HBM까지 미국서 만든다…삼성·SK 투자 딜레마 - 뉴스핌",
+      "date": "2026-12-18",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261218000506",
+      "summary": "[美 반도체 제조 패권 야망](上) 마이크론, HBM까지 미국서 만든다…삼성·SK 투자 딜레마 뉴스핌",
+      "body": "AI 핵심 요약\nbeta\n- 마이크론은 17일 뉴욕주 마시에 250억달러를 투자해 HBM 첨단 패키징 공장을 짓겠다고 밝혔다.\n- 아이다호와 뉴욕에서 D램을 생산해 2031년부터 미국 내 97㎞ 안에서 HBM까지 완성할 계획이다.\n- 미국산 반도체 조달 압박이 커지며 삼성전자와 SK하이닉스도 D램 현지 생산 여부를 검토해야 할 수 있다.\n!AI가 자동 생성한 요약으로 정확하지 않을 수 있어요.\n첨단 메모리 생산 비중 2%도 안 되는 美…2035년 10%로 확대 전망\n美 자국산 우대 움직임에 삼성·SK하이닉스도 관세·수주 경쟁 부담\n[서울=뉴스핌] 조민교 기자 = 미국 메모리 반도체 기업 마이크론이 D램 전공정부터 고대역폭메모리(HBM) 첨단 패키징까지 미국 내에서 완결하는 생산체계 구축에 나섰다. 미국의 반도체 제조업 육성 정책과 자국산 반도체 조달 확대 움직임을 활용해 새로운 경쟁우위를 확보하려는 전략이다.\n삼성전자와 SK하이닉스의 고민도 깊어지고 있다. 양사 모두 미국 현지 투자를 확대하고 있지만 D램 전공정 공장 건설계획은 발표하지 않았다. 엔비디아 등 주요 고객이 몰린 미국에서 현지 생산 여부가 새로운 수주 경쟁력으로 부상할 경우 삼성전자와 SK하이닉",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "마이크론",
+            "삼성전자"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "마이크론",
+          "HBM",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "마이크론",
+          "HBM",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "마이크론 분기 매출 4.7배로…美 HBM 후공정에 250억 달러 투자 - 포커스타임즈",
+      "date": "2026-12-18",
+      "source": "포커스타임즈",
+      "url": "https://focustimes.co.kr/View.aspx?No=4364549",
+      "summary": "마이크론 분기 매출 4.7배로…美 HBM 후공정에 250억 달러 투자 포커스타임즈",
+      "body": "미국 메모리 반도체 기업 마이크론이 뉴욕주에 250억 달러를 들여 고대역폭메모리(HBM) 후공정 공장을 짓는다. D램 웨이퍼 생산에 이어 여러 장의 D램 칩을 쌓아 연결하는 첨단 패키징까지 미국에서 하겠다는 계획이다.\n마이크론은 17일(현지시간) 자사가 미국에 처음 짓는 HBM 첨단 패키징 공장 부지로 뉴욕주 마시를 선정했다고 밝혔다. 같은 주 클레이에 건설 중인 D램 공장에서 2030년 첫 웨이퍼를 생산하고 이듬해 마시 공장에서 HBM 패키징을 시작할 예정이다.\n마시 공장이 들어서기 전에는 인근에 있는 반도체 업체 울프스피드의 클린룸 일부를 빌려 쓴다. 이곳에 2028년까지 첨단 패키징 연구개발 시설과 소규모 시험 생산라인을 마련하기로 했다.\n마이크론은 이날 실적 발표에서 내년에 공급할 HBM이 이미 모두 팔렸고 가격도 확정됐다고 밝혔다.\n지난 3일 끝난 마이크론의 2027회계연도 1분기 매출은 636억1300만 달러로 전년 동기(136억4300만 달러)보다 366% 늘었다. 7개 분기 연속 사상 최대 매출이다. 영업이익은 527억6300만 달러, 순이익은 472억1100만 달러였다.\n클라우드 메모리 부문 매출은 209억900만 달러, 코어 데이터센터 부문",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "마이크론"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "공정"
+          ]
+        },
+        "title_hits": [
+          "마이크론",
+          "HBM",
+          "투자",
+          "공정"
+        ],
+        "summary_hits": [
+          "마이크론",
+          "HBM",
+          "투자",
+          "공정"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자 - 지디넷코리아",
+      "date": "2026-12-18",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261218074044",
+      "summary": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자 지디넷코리아",
+      "body": "마이크론이 미국 뉴욕주 마시 지역에 현지 첫 최첨단 패키징 시설을 건설한다. 투자 규모는 250억 달러(약 33조 5000억원)로, 고대역폭메모리(HBM) 패키징에 주력할 예정이다.\n마이크론은 17일(현지시간) 공식 뉴스룸에서 이 같은 내용의 투자 계획을 공개했다.\n마이크론은 \"해당 부지에 최첨단 패키징 연구개발(R&D) 및 대량 생산을 위한 클린룸을 마련할 것\"이라며 \"미래 HBM 제품을 위한 투자\"라고 설명했다.\n또한 마이크론은 부지 인근 울프스피드의 기존 팹에 오는 2028년까지 패키징 R&D 및 시생산 라인을 설립할 계획이다. 마이크론과 울프스피드 차세대 HBM 소재 및 패키징 공정 적용을 위한 공동 개발 프로그램을 진행한다.\n관련기사\n- 애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산2026.12.17\n- 마이크론, D램 2위 SK하이닉스 턱밑 추격…점유율 격차 1%포인트2026.10.03\n- 연간 설비투자 '2배' 늘리는 마이크론…삼성·SK 압박2026.10.03\n- 마이크론 \"2028년까지 메모리 부족\"…'피크아웃' 우려 일축2026.10.01\n이번 투자로 마이크론은 미국에 총 2500억 달러(약 335조원) 이상을 투자하게 됐다. 앞서",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "마이크론"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "팹"
+          ]
+        },
+        "title_hits": [
+          "마이크론",
+          "HBM",
+          "투자",
+          "팹"
+        ],
+        "summary_hits": [
+          "마이크론",
+          "HBM",
+          "투자",
+          "팹"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "연간 D램 매출 1위 1년 만에 교체 전망…삼성전자 점유율 38% - Counterpoint Research",
+      "date": "2026-12-18",
+      "source": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/ko/insights/dram-annual-share-2026-samsung-first",
+      "summary": "연간 D램 매출 1위 1년 만에 교체 전망…삼성전자 점유율 38% Counterpoint Research",
+      "body": "- 삼성전자 D램 매출 점유율 38%로 1위…SK하이닉스 28%로 2위\n- 2025년엔 SK하이닉스 35%로 1위…삼성전자와 1%p 차\n- 메모리 시장 2026년 1조300억 달러로 1조 달러 돌파 전망\n- 2027년 D램 매출만 1조2000억 달러 웃돌 전망\n카운터포인트리서치에 따르면 2026년 연간 기준 글로벌 D램 매출 점유율은 삼성전자가 38%로 1위에 오를 전망이다. 2025년에는 SK하이닉스가 35%로 삼성전자(34%)를 근소하게 앞섰지만, 1년 만에 순위가 바뀔 것으로 예상된다.\n2026년 SK하이닉스는 28%, 마이크론은 22%로 예상된다. 창신메모리(CXMT)는 2025년 6%에서 9%로 점유율을 높일 것으로 보인다.\n글로벌 D램 매출 점유율, 2025년과 2026년(E)\n출처: 카운터포인트리서치 Memory (DRAM) Tracker and Forecast, Q3 2026\n메모리 시장 전체 규모도 커진다. 카운터포인트리서치는 2026년 글로벌 메모리 시장(D램과 낸드 합산) 규모가 약 1조300억 달러로 1조 달러를 넘어설 것으로 예상했다. D램은 7000억 달러에 육박하고, 낸드는 3000억 달러를 웃도는 규모다. 2027년에는 D램 매출",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 1년 만에 D램 세계 1위 탈환 전망…점유율 38% - 뉴스핌",
+      "date": "2026-12-18",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261218000894",
+      "summary": "삼성전자, 1년 만에 D램 세계 1위 탈환 전망…점유율 38% 뉴스핌",
+      "body": "AI 핵심 요약\nbeta\n- 카운터포인트리서치는 18일 삼성전자가 올해 글로벌 D램 매출 점유율 38%로 1위에 오를 것으로 전망했다.\n- SK하이닉스는 점유율 28%로 하락하고, 마이크론은 22%, 중국 창신메모리는 9%를 차지할 것으로 예상했다.\n- 올해 메모리 시장은 1조300억달러, 내년 D램 시장은 1조2000억달러를 넘고 공급 부족과 가격 상승이 이어질 전망이다.\n!AI가 자동 생성한 요약으로 정확하지 않을 수 있어요.\n올해 메모리 시장 1조달러 돌파…내년에도 공급 부족·가격 상승 지속\n[서울=뉴스핌] 조민교 기자 = 삼성전자가 올해 글로벌 D램 시장에서 1년 만에 매출 1위 자리를 되찾을 것이라는 전망이 나왔다. 메모리 반도체 공급 부족과 가격 상승세가 이어지면서 내년에는 D램 시장 규모만 올해 전체 메모리 시장 규모를 넘어설 것으로 예상된다.\n18일 시장조사업체 카운터포인트리서치에 따르면 올해 글로벌 D램 시장에서 삼성전자의 연간 매출 기준 점유율은 38%로 전년 대비 4%포인트(p) 상승하며 1위에 오를 전망이다.\n지난해에는 SK하이닉스가 점유율 35%를 기록하며 삼성전자(34%)를 1%p 차이로 앞섰다. 올해는 SK하이닉스의 점유율이 28%",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환 - Chosunbiz",
+      "date": "2026-12-18",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/18/7RY6SDLZVBAGXPNVPFUWCGSUXQ/",
+      "summary": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환 Chosunbiz",
+      "body": "삼성전자가 올해 연간 매출 기준 글로벌 D램 시장에서 SK하이닉스를 제치고 1위에 오를 것이라는 전망이 나왔다.\n18일 시장조사업체 카운터포인트리서치에 따르면 올해 글로벌 D램 매출 점유율은 삼성전자 38%, SK하이닉스 28%, 미국 마이크론 22%로 추정됐다.\n지난해에는 SK하이닉스가 35%로 삼성전자(34%)를 1%포인트 앞섰으나 올해는 삼성전자가 10%포인트 차이로 앞설 것으로 예상됐다. 중국 창신메모리(CXMT)의 점유율도 지난해 6%에서 올해 9%로 확대될 전망이다.\n올해 글로벌 메모리 반도체 시장 규모는 D램과 낸드플래시를 합쳐 약 1조300억달러에 이를 것으로 추산됐다. D램 매출은 7000억달러에 육박하고 낸드 매출은 3000억달러를 웃돌 것으로 예상됐다. 내년에는 D램 매출만 1조2000억달러를 넘어설 전망이다.\n황민성 카운터포인트리서치 리서치 디렉터는 미국의 대중국 반도체 수출 규제와 소비자용 제품 수요 둔화, 데이터센터 투자 불확실성에도 일부 중국향 소비자용 제품을 제외하면 글로벌 메모리 공급 부족과 가격 상승세가 이어질 것으로 내다봤다.",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK D램 합산 점유율 66%로 하락…中 CXMT는 9%로 상승 - 매일일보",
+      "date": "2026-12-18",
+      "source": "매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033025",
+      "summary": "삼성·SK D램 합산 점유율 66%로 하락…中 CXMT는 9%로 상승 매일일보",
+      "body": "매일일보 = 이강민 기자 | 삼성전자의 D램 매출 1위 복귀에도 국내 양사의 합산 점유율은 줄어들 전망이다. SK하이닉스의 점유율이 하락하는 사이 중국 창신메모리(CXMT)는 시장 비중을 높일 것으로 관측된다.\n시장조사업체 카운터포인트리서치는 올해 글로벌 D램 시장에서 삼성전자와 SK하이닉스의 매출 점유율 합계가 지난해 69%보다 3%포인트 낮은 66%를 기록할 것이라고 18일 밝혔다.\n삼성전자는 지난해 34%에서 올해 38%로 높아져 선두에 오를 것으로 예상됐다. SK하이닉스는 35%에서 28%로 하락해 2위로 내려설 전망이다. 두 회사 사이 격차는 1%포인트에서 10%포인트로 벌어진다.\n중국 창신메모리는 점유율이 6%에서 9%로 오르며 존재감을 키울 것으로 보인다. 미국 마이크론은 24%에서 22%로 낮아지지만 3위를 유지할 것으로 추산됐다.\n시장 규모는 확대될 전망이다. D램과 낸드를 합친 올해 글로벌 메모리 매출은 약 1조300억달러로 예측됐다. D램이 7000억달러 수준이고 낸드는 3000억달러를 웃돌 것으로 분석됐다. 2027년에는 D램 매출만 1조2000억달러를 초과할 것으로 전망됐다.\n황민성 카운터포인트리서치 리서치 디렉터는 미국의 대중국 반도",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HBM 만들수록 귀해지는 D램…삼성·SK하이닉스 증설에도 공급난 계속 - 아주경제",
+      "date": "2026-12-18",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261218145804119",
+      "summary": "HBM 만들수록 귀해지는 D램…삼성·SK하이닉스 증설에도 공급난 계속 아주경제",
+      "body": "삼성전자와 SK하이닉스가 대규모 반도체 공장 증설에 나섰지만 내년에도 범용 D램 공급난이 좀처럼 해소되지 않을 것으로 보인다. 인공지능(AI) 반도체의 핵심 부품인 고대역폭메모리(HBM)가 세대를 거듭할수록 생산에 필요한 웨이퍼(반도체 원판)가 늘면서 증설 효과를 상당 부분 흡수하기 때문이다.\n산제이 메흐로트라 미국 마이크론 최고경영자(CEO)는 17일(현지시간) 2027회계연도 1분기 실적 발표에서 \"2027년과 2028년에는 D램 수급이 올해보다 더 빠듯해질 것\"이라고 밝혔다. 마이크론은 내년 세계 HBM 시장 규모가 올해의 3배인 2000억달러에 육박할 것으로 내다봤다.\n문제는 HBM 수요가 늘어나는 속도만큼 생산에 필요한 웨이퍼도 빠르게 증가한다는 점이다.\nHBM은 여러 개의 D램 칩을 수직으로 쌓아 데이터 처리 속도를 높인 제품이다. 세대가 바뀔수록 한꺼번에 주고받는 데이터양을 늘리기 위해 개별 칩의 면적이 커진다. 같은 크기의 웨이퍼 한 장에서 뽑아낼 수 있는 칩의 수는 그만큼 줄어든다.\n메흐로트라 CEO는 동일한 용량의 메모리를 생산하는 데 필요한 웨이퍼가 범용 D램 대비 5세대 HBM인 HBM3E는 약 3배지만 7세대 HBM4E는 4배에 육박할",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "증설"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "하이닉스",
+          "DRAM",
+          "HBM",
+          "증설"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "하이닉스",
+          "DRAM",
+          "HBM",
+          "증설"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "메모리 품귀 올라탄 中 … 창신, D램 점유율 10% 육박·삼성은 1위 탈환 - 뉴데일리 경제",
+      "date": "2026-12-18",
+      "source": "뉴데일리 경제",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850226.html",
+      "summary": "메모리 품귀 올라탄 中 … 창신, D램 점유율 10% 육박·삼성은 1위 탈환 뉴데일리 경제",
+      "body": "- 삼성전자가 올해 연간 기준 글로벌 D램 매출 점유율 1위를 탈환할 전망이다. SK하이닉스에 내줬던 선두 자리를 1년 만에 되찾는 것이다. 이 가운데 중국 창신메모리(CXMT)는 점유율을 9%까지 끌어올리며 추격에 속도를 내고 있다. 18일 시장조사업체 카운터포인트리서치에 따르면 올해 연간 기준 글로벌 D램 매출 점유율은 삼성전자가 38%로 1위를 차지할 것으로 예상됐다. SK하이닉스는 28%로 2위, 마이크론은 22%로 3위를 기록할 전망이다. 삼성전자는 지난해 SK하이닉스에 내줬던 선두 자리를 되찾게 됐다. 지난해 점유율은 SK하이닉스가 35%로 삼성전자(34%)를 근소하게 앞섰다. 올해는 삼성전자가 SK하이닉스와의 격차를 10%포인트까지 벌릴 것으로 예상된다. 중국 메모리 업체의 성장세도 두드러진다. 창신메모리의 D램 매출 점유율은 지난해 6%에서 올해 9%로 3%포인트 상승할 것으로 추정됐다. 글로벌 메모리 시장에서 중국 업체의 존재감이 커지는 모습이다. 창신의 점유율 확대에는 글로벌 메모리 공급 부족과 가격 상승도 영향을 미친 것으로 풀이된다. AI 데이터센터 투자 확대로 고대역폭메모리(HBM)뿐 아니라 서버용 범용 D램 수요까지 늘면서 메모리 공",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM",
+            "메모리"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "메모리",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "메모리",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2% - digitimes",
+      "date": "2026-12-18",
+      "source": "digitimes",
+      "url": "https://www.digitimes.com/news/a20261218PD211/equipment-localization-self-sufficiency-semiconductors-capacity.html",
+      "summary": "US chip curbs test China's semiconductor self-sufficiency as lithography localization remains below 2% digitimes",
+      "body": "As the US expands restrictions on semiconductors and AI computing capacity, China is accelerating efforts to strengthen its domestic chip supply chain.\nThe article requires paid subscription.\nSubscribe Now",
+      "score": 4.2,
+      "score_raw": 11.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "lithography"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "lithography",
+          "semiconductor"
+        ],
+        "summary_hits": [
+          "lithography",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Chip Industry Week In Review",
+      "date": "2026-12-18",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+      "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global. The post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+      "body": "U.S. semiconductor manufacturing investments and deals\n\nSamsung plans to increase its Texas semiconductor investment to as much as $133B, including approximately $75B for three additional fabs in Taylor. The facilities will manufacture chips at 2nm and smaller process nodes, including HBM logic base dies, and support advanced packaging.\n\nMicron announced a $25B advanced packaging facility in Marcy, N.Y., its first U.S. HBM packaging facility, with production expected to begin in 2031. In addition, the memory maker won an $8.5B deal with Apple that includes memory purchases and co-development of LPDDR5X for 5G cellular modems. Separately, Micron plans to invest more than $1B to expand capacity in Manassas, Va., with production expected to begin in 2028, and it signed a $600M collaboration deal with Wolfspeed to develop 300mm SiC solutions.\n\nTSMC announced plans to build a $22.6B 2nm semiconductor fab in Brazos County, Texas, its third U.S. manufacturing site.\n\nIEDM highlights\n\nThis week",
+      "score": 1.79,
+      "score_raw": 5.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 3.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Micron"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "fab",
+            "semiconductor"
+          ]
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "Micron",
+          "fab",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "반도체 국가산단 토허구역 ‘94% 축소’ - KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742854",
+      "source": "KBS 뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락 - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "‘18만 전자·120만 닉스’ 다시 보려면 30년? 반도체 전문가의 경고 - 주간조선",
+      "url": "https://weekly.chosun.com/news/articleView.html?idxno=60834",
+      "source": "주간조선",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주 3개 자치구, 반도체 산단 개발행위 제한 주민의견 청취 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095078",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "경기도, 용인 반도체 방류수 수질기준 대폭 강화…세계 최고 수준 관리체계 마련 - 경기도뉴스포털",
+      "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72329",
+      "source": "경기도뉴스포털",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[기자수첩] 반도체 장비, 중국 특수의 유효기간 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67053",
+      "source": "디일렉",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 훈풍에 사흘만에 반등…나스닥 1.5%↑[뉴욕마감] - 머니투데이",
+      "url": "https://www.mt.co.kr/world/2026/12/17/2026121707011868526",
+      "source": "머니투데이",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "용인 반도체 방류수, 고삼저수지 우회…농작물 피해보상체계 마련 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218038300530",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주통합특별시, 기획예산처에 반도체 등 미래 성장사업 지원 논의 > 뉴스 - 더코리아",
+      "url": "https://www.thekorea.kr/news/578436",
+      "source": "더코리아",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "용인 반도체 방류수 수질기준 강화…추미애 “방류수 감시, 세계 최고 수준으로 할 것” - 경기신문",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=924375",
+      "source": "경기신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[2027 중국전망] AGI·휴머노이드 시대, \"中 반도체 진격, 칩 성능 넘어 시스템 경쟁\" - 뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261218001115",
+      "source": "뉴스핌",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "충북 반도체 클러스터 지정 공동 대응 협약 - KBS 뉴스",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742890&ref=A",
+      "source": "KBS 뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "충북도, '반도체 클러스터 지정' 위해 지자체·기업과 맞손 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218134100064",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[D-BIZ 글로벌 뉴스] HKSTP·진테크 반도체, 전략적 파트너십 MOU 체결 - 데일리비즈온",
+      "url": "https://www.dailybizon.com/news/articleView.html?idxno=72947",
+      "source": "데일리비즈온",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주 3개 자치구, 반도체 산단 개발행위 제한 주민의견 수렴 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261218136200054",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 클러스터 관련 토지거래허가구역 대폭 축소 - KBC광주방송",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612180068",
+      "source": "KBC광주방송",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준 - AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218607",
+      "source": "AI타임스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"반도체도 깨끗한 물도 중요\"… 추미애, 방류수 갈등 해법 찾았다 - OhmyNews",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295650",
+      "source": "OhmyNews",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이상일 용인특례시장 “반도체 국가산단·교통망 확충으로 용인의 성장과 변화 가속화” - 유교신문",
+      "url": "https://www.cfnews.kr/mobile/article.html?no=114474",
+      "source": "유교신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "코스피, 美 반도체 훈풍에도 하락 마감…외국인 11일 연속 ‘팔자’ - 더나은미래",
+      "url": "https://futurechosun.com/archives/170205",
+      "source": "더나은미래",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "미국 리쇼어링 AI 메모리 투자…뉴욕은 HBM, 텍사스는 베이스 다이 - 사이언스모니터",
+      "url": "https://scimonitors.com/%EB%AF%B8%EA%B5%AD-%EB%A6%AC%EC%87%BC%EC%96%B4%EB%A7%81-ai-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%88%AC%EC%9E%90-%EB%89%B4%EC%9A%95%EC%9D%80-hbm-%ED%85%8D%EC%82%AC%EC%8A%A4%EB%8A%94-%EB%B2%A0%EC%9D%B4/",
+      "source": "사이언스모니터",
+      "score": 16.5,
+      "reason": "no_body"
+    },
+    {
+      "title": "삼성전자, 2027년 HBM 출하량 1위 전망…점유율 40% - Counterpoint Research",
+      "url": "https://counterpointresearch.com/ko/insights/hbm-2027-samsung-shipment-share-lead",
+      "source": "Counterpoint Research",
+      "score": 15.0,
+      "reason": "fetch_fail"
+    },
+    {
+      "title": "Micron has already sold its entire HBM production for 2027 - Techzine Global",
+      "url": "https://www.techzine.eu/news/infrastructure/146662/micron-has-already-sold-its-entire-hbm-production-for-2027/",
+      "source": "Techzine Global",
+      "score": 10.0,
+      "reason": "fetch_fail"
+    }
+  ]
+}
