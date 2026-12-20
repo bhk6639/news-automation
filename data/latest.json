@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T03:07:18.922109+09:00",
+  "generated_at": "2026-12-21T03:07:42.206039+09:00",
   "field": "반도체",
-  "field_date": "2026-12-20",
+  "field_date": "2026-12-21",
   "stats": {
-    "collected_total": 367,
-    "after_resolve": 364,
-    "after_time_filter": 251,
-    "after_dedup": 245,
+    "collected_total": 313,
+    "after_resolve": 309,
+    "after_time_filter": 230,
+    "after_dedup": 228,
     "after_score_filter": 15,
     "extracted_success": 13,
     "extracted_failed": 2
@@ -313,55 +313,57 @@
   },
   "items": [
     {
-      "title": "TSMC, 텍사스에 226억 달러 2나노 반도체 공장 짓는다 - 베타뉴스",
-      "date": "2026-12-19",
-      "source": "베타뉴스",
-      "url": "https://www.betanews.net/article/view/beta202612190015",
-      "summary": "TSMC, 텍사스에 226억 달러 2나노 반도체 공장 짓는다 베타뉴스",
-      "body": "세계 최대 파운드리(반도체 위탁생산) 기업인 대만 TSMC가 미국 텍사스에 2나노(nm) 공정 기반의 첨단 반도체 공장을 건설한다. 애리조나에 이어 텍사스까지 생산시설을 확대하며 미국 내 첨단 반도체 공급망 구축에 속도를 내고 있다.\nTSMC는 17일 미국 증권거래위원회(SEC)에 제출한 공시를 통해 텍사스주 브라조스 카운티에 반도체 공장을 건설할 계획이라고 밝혔다. 총 설비투자액은 약 226억달러로 추산된다.\nTSMC는 이미 공장 부지 매입에 착수했으며 맞춤형 반도체 장비와 제작 기간이 긴 설비 부품을 협력업체에 발주했다.\n신규 공장이 완공되면 워싱턴주 캐머스와 애리조나주 피닉스에 이어 TSMC의 미국 내 세 번째 생산거점이 된다. 회사는 2000개 이상의 첨단 기술 분야 직접 일자리와 수만 개의 건설·간접 일자리가 창출될 것으로 예상했다.\n웨이저자(C.C. Wei) TSMC 회장 겸 최고경영자(CEO)는 “텍사스 사업 확장은 견조한 구조적 시장 수요와 변화하는 고객 요구에 대한 직접적인 대응”이라고 밝혔다.\n텍사스주도 투자 유치를 위해 재정 지원에 나섰다. 주지사실은 반도체 혁신기금 2억3000만달러, 기업기금 3148만5000달러, 재향군인 고용 장려금",
-      "score": 7.14,
-      "score_raw": 20.0,
+      "title": "마이크론, ASML에 선급금까지…삼전닉스 EUV 확보전 - 메트로신문",
+      "date": "2026-12-20",
+      "source": "메트로신문",
+      "url": "https://www.metroseoul.co.kr/article/20261220500507",
+      "summary": "마이크론, ASML에 선급금까지…삼전닉스 EUV 확보전 메트로신문",
+      "body": "마이크론, 2029년까지 노광장비 공급 물량 확보\nASML 비유동 계약부채 9개월 새 176% 증가\n삼성전자·SK하이닉스 신규 공장 가동 앞두고 투자 확대\n메모리 반도체 공급난이 핵심 생산장비 확보전으로 번지고 있다. 특히 미국 마이크론이 극자외선(EUV) 노광장비를 선점하기 위해 선급금까지 지급한 가운데 삼성전자와 SK하이닉스도 신규 공장 가동을 앞두고 장비 확보에 속도를 내고 있다. 여기에 EUV 장비를 독점 공급하는 네덜란드 ASML의 공급 제약까지 장기화할 것으로 예상되면서 장비 조달 능력이 메모리 3사의 증설 속도를 가를 전망이다.\n20일 반도체 업계에 따르면 마이크론은 지난 17일(현지시간) 2027회계연도 1분기 실적 발표 콘퍼런스콜에서 ASML로부터 2029년까지 EUV와 심자외선(DUV) 노광장비 공급 물량을 확보했다고 밝혔다. 이 과정에서 회사는 EUV 장비를 안정적으로 공급받기 위해 ASML에 선급금까지 지급했다.\n이는 신규 공장 가동과 차세대 D램 양산에 대비하기 위한 조치다. 마이크론은 내년 중반 미국 아이다호주에 건설 중인 첫 번째 공장에서 웨이퍼 생산을 시작하고 2028년 말까지 두 번째 공장의 클린룸(청정실) 구축을 마칠 계획이다",
+      "score": 6.43,
+      "score_raw": 18.0,
       "score_detail": {
         "buckets": {
           "entity": 5,
           "product": 0.0,
           "tech": 10,
           "event": 0.0,
-          "domain": 2
+          "domain": 0.0
         },
         "bucket_hits": {
           "entity": [
-            "TSMC"
+            "ASML",
+            "마이크론",
+            "삼성전자"
           ],
           "product": [],
           "tech": [
-            "노드"
+            "EUV"
           ],
           "event": [],
-          "domain": [
-            "반도체"
-          ]
+          "domain": []
         },
         "title_hits": [
-          "TSMC",
-          "노드",
-          "반도체"
+          "ASML",
+          "삼성전자",
+          "마이크론",
+          "EUV"
         ],
         "summary_hits": [
-          "TSMC",
-          "노드",
-          "반도체"
+          "ASML",
+          "삼성전자",
+          "마이크론",
+          "EUV"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원 - 지디넷코리아",
+      "title": "원익머트리얼즈·SK하이닉스, 첫 EUV 주석 박막 특허 공동 출원 - Dosya Haber",
       "date": "2026-12-20",
-      "source": "지디넷코리아",
-      "url": "https://zdnet.co.kr/view/?no=20261220024538",
-      "summary": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원 지디넷코리아",
-      "body": "반도체 특수가스가 주력인 원익머트리얼즈가 SK하이닉스와 극자외선(EUV) 노광 공정에 사용할 수 있는 주석 박막 소재 특허를 함께 출원(신청)했다. 두 업체가 특허를 공동 출원한 것은 이번이 처음이다.\n20일 업계에 따르면 원익머트리얼즈와 SK하이닉스가 지난 2025년 5월 함께 출원한 '주석 함유 화합물 및 이를 사용한 주석 함유 박막의 제조방법' 특허(출원번호 10-2025-0066989)가 이달 1일 공개됐다. 발명자는 SK하이닉스 4명, 원익머트리얼즈 3명 등 모두 7명이다.\n해당 특허는 반도체 제조 공정에서 주석 함유 박막을 형성할 때 필요한 전구체와 이를 활용한 박막 제조 방법 관련 기술이다. 열적 안정성과 반응성이 높은 주석 화합물을 이용해 화학기상증착(CVD)이나 원자층증착(ALD) 방식으로 균일한 박막을 형성하는 것이 핵심이다. 특허 공보는 EUV 노광용 금속 산화물 레지스트(MOR)에 적용할 수 있다고 설명했다.\n두 업체가 EUV 노광 공정에 적용할 수 있는 주석계 반도체 소재 기술을 공동 출원했기 때문에 향후 해당 소재 개발과 사업화 과정에서 협력할 가능성이 있다.\n원익머트리얼즈는 2004년 이후 삼성전자와 특허 8건을 함께 출원했다. 2",
+      "source": "Dosya Haber",
+      "url": "https://dosyahaber.com/post/sk-euv-13b41f31-17537384615198",
+      "summary": "원익머트리얼즈·SK하이닉스, 첫 EUV 주석 박막 특허 공동 출원 Dosya Haber",
+      "body": "서울 — 반도체 특수가스 전문기업 원익머트리얼즈가 SK하이닉스와 손을 잡고 극자외선(EUV) 노광 공정용 핵심 소재 특허를 처음으로 공동 출원했다. 미세 공정의 중요성이 커지는 가운데 국내 소재 기업과 글로벌 메모리 제조사 간 기술 협력이 한층 가시화되는 모습이다.\n첫 공동 특허, EUV용 주석 박막 기술에 초점\n20일 업계에 따르면 양사가 지난 2025년 5월 공동 출원한 ‘주석 함유 화합물 및 이를 사용한 주석 함유 박막의 제조방법’ 특허(출원번호 10-2025-0066989)가 이달 1일 공개됐다. 발명진에는 SK하이닉스 4명, 원익머트리얼즈 3명 등 총 7명이 이름을 올렸다.\n해당 기술은 열적 안정성과 반응성이 뛰어난 주석 화합물을 전구체로 활용해 화학기상증착(CVD)이나 원자층증착(ALD) 방식으로 균일한 박막을 형성하는 것이 핵심이다. 특허 공보는 이 소재가 EUV 노광용 금속 산화물 레지스트(MOR) 공정에 적용될 수 있다고 명시했다. 양사가 공동 특허를 낸 것은 이번이 처음으로, 향후 상용화와 공급망 협력으로 이어질 가능성이 제기된다.\n고객사 다변화와 탄탄한 실적 성장세\n원익머트리얼즈는 그동안 삼성전자와 2004년 이후 총 8건의 특허를 공동 ",
       "score": 6.43,
       "score_raw": 18.0,
       "score_detail": {
@@ -398,54 +400,12 @@
       }
     },
     {
-      "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML - TIKR.com",
-      "date": "2026-12-19",
-      "source": "TIKR.com",
-      "url": "https://www.tikr.com/ko/blog/micron-is-paying-in-advance-to-secure-euv-capacity-through-the-end-of-the-decade-thats-great-news-for-asml",
-      "summary": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML TIKR.com",
-      "body": "주요 요점\n- 마이크론 테크놀로지는 12월 17일 실적 발표 컨퍼런스 콜에서 ASML로부터 2030년대 말까지 DUV 및 EUV 장비를 확보했으며, EUV 생산 능력을 확보하기 위해 선불금을 지급하고 있다고 밝혔습니다.\n- 이러한 선수금 수요는 미국 법안이 ASML의 중국 매출을 위협하는 시점에, 주요 메모리 고객으로부터 ASML에 수년간의 가시성을 제공합니다.\n- SemiAnalysis는 메모리가 이제 칩 장비 지출 성장을 주도하고 있으며, 이러한 지출은 KLA에도 영향을 미친다고 분석합니다.\n- ASML은 선행 주당순이익 기준 23배에 거래되고 있으며, 이는 3년 평균인 34배보다 훨씬 낮습니다. 반면 애널리스트들은 2025년부터 2028년까지 ASML의 매출이 두 배 이상 증가할 것으로 예상하고 있습니다.\n마이크론 테크놀로지 (MU)가 방금 ASML (ASML) 투자자들에게 얼마나 앞서 장비를 예약했는지 알려주었습니다.\n마이크론의 회계연도 1분기 실적 발표 컨퍼런스 콜에서 12월 17일, 산자이 메흐로트라 회장 겸 사장 겸 최고경영자는 \"강력한 업계 전반의 수요로 인해 장비 리드타임이 증가하고 있다\"고 말했습니다. 그런 다음 ASML에 중요한 내용이 이",
-      "score": 6.43,
-      "score_raw": 18.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 0.0,
-          "tech": 10,
-          "event": 0.0,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "ASML",
-            "Micron"
-          ],
-          "product": [],
-          "tech": [
-            "EUV"
-          ],
-          "event": [],
-          "domain": []
-        },
-        "title_hits": [
-          "ASML",
-          "Micron",
-          "EUV"
-        ],
-        "summary_hits": [
-          "ASML",
-          "Micron",
-          "EUV"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 - 시사프리즘",
-      "date": "2026-12-19",
-      "source": "시사프리즘",
-      "url": "https://www.giprism.com/news/articleView.html?idxno=13250",
-      "summary": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로 시사프리즘",
-      "body": "[삼성전자가 미국 반도체 생산시설을 대폭 확대하며 AI 반도체 시장의 주도권 확보에 나섰다. 메모리와 파운드리를 결합한 통합 생산전략은 새로운 성장 기회인 동시에 재무적 부담과 기술 경쟁, 지정학적 위험을 수반한다.]\n삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1,330억 달러로 확대하고 첨단 반도체 생산공장 3곳을 추가 건설한다.\n달러당 1,500원을 적용하면 약 199조 5,000억 원에 달하는 규모다. 메모리 반도체 중심의 성장구조를 시스템반도체와 첨단 패키징 분야로 확장하려는 중장기 전략이다.\n이번 투자의 핵심은 2나노 이하 첨단 반도체와 고대역폭메모리(HBM)용 베이스 다이 생산이다.\n인공지능(AI) 시대에는 연산 능력뿐 아니라 데이터 전송 속도와 전력 효율, 반도체 간 연결 기술이 전체 시스템의 성능을 결정한다. 개별 반도체의 기술 경쟁이 통합적인 시스템 경쟁으로 진화하고 있는 것이다.\n미국의 반도체 공급망 재편도 투자 확대의 중요한 배경이다. 미국은 반도체 설계와 AI 소프트웨어 분야에서 우위를 확보하고 있지만 첨단 반도체 제조는 여전히 동아시아에 상당 부분 의존한다.\n삼성전자의 생산시설 확대는 미국의 제조업 재건과 삼성전자의 글로벌 고객",
+      "title": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조 - 경향신문",
+      "date": "2026-12-20",
+      "source": "경향신문",
+      "url": "https://www.khan.co.kr/article/202612201636001",
+      "summary": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조 경향신문",
+      "body": "글로벌 반도체 기업들이 미국 내 생산을 위한 추가 투자와 증설 경쟁에 나서면서 미국이 첨단 인공지능(AI) 반도체 제조 거점으로 부상하는 발판이 마련되고 있다는 관측이 나온다. 삼성전자가 960억 달러(약 130조원) 규모의 추가 대미 투자를 결정한 데 이어 마이크론은 미국 내에 첫 고대역폭메모리(HBM) 패키징 시설 투자를 짓기로 했고, 대만 TSMC도 2나노 기반 첨단 공정으로 반도체 위탁생산에 나선다는 계획이다.\n‘메모리 실적 풍향계’로 꼽히는 마이크론은 지난 17일(현지시간) 2027회계연도 1분기(9월초~12월) 사상 최대 실적 기록과 함께 신규 첨단 패키징 공장 건설 계획도 발표했다. 마이크론은 뉴욕주 마시에 250억달러(약 33조6000억원)를 투자해 HBM 패키징 공장을 짓겠다고 밝혔다. 대만과 일본에서 HBM을 생산하고, 대만에 HBM 패키징 거점을 두고 있는 마이크론이 미국 내 첫 HBM 후공정 제조시설 구축에 나서는 것이다. 마이크론은 뉴욕주 클레이의 D램 공장과 함께 전공정과 후공정을 아우르는 미국 내 반도체 생산 체계를 완성한다는 구상이다.\n삼성전자도 지난 16일(현지시간) 텍사스주에 대한 반도체 투자 규모를 기존 370억달러에서 최대",
       "score": 6.07,
       "score_raw": 17.0,
       "score_detail": {
@@ -453,19 +413,20 @@
           "entity": 5,
           "product": 5,
           "tech": 0.0,
-          "event": 5.0,
+          "event": 5,
           "domain": 2
         },
         "bucket_hits": {
           "entity": [
+            "마이크론",
             "삼성전자"
           ],
           "product": [
-            "AI반도체",
-            "메모리"
+            "HBM"
           ],
           "tech": [],
           "event": [
+            "증설",
             "투자"
           ],
           "domain": [
@@ -474,28 +435,72 @@
         },
         "title_hits": [
           "삼성전자",
-          "메모리",
-          "AI반도체",
+          "마이크론",
+          "HBM",
           "투자",
+          "증설",
           "반도체"
         ],
         "summary_hits": [
           "삼성전자",
-          "메모리",
-          "AI반도체",
+          "마이크론",
+          "HBM",
           "투자",
+          "증설",
           "반도체"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "1년 만에 뒤집혔다…삼성전자 D램 매출 점유율 38%로 1위 탈환 전망 - 테크수다",
-      "date": "2026-12-19",
-      "source": "테크수다",
-      "url": "https://www.techsuda.com/counterpoint-dram-revenue-share-2026-samsung-38-percent-first/",
-      "summary": "1년 만에 뒤집혔다…삼성전자 D램 매출 점유율 38%로 1위 탈환 전망 테크수다",
-      "body": "[테크수다 기자 도안구 eyeball@techsuda.com] 메모리 왕좌는 오래 비어 있지 않았다. 카운터포인트리서치(Counterpoint Research) 분석 결과 D램 매출 점유율이 연간 기준으로 1년 만에 순위가 역전돼, 2026년에는 삼성전자가 38%로 1위, 에스케이하이닉스(SK하이닉스)는 28%로 2위에 오를 전망이다. 2025년에는 에스케이하이닉스가 35%로 삼성전자(34%)를 근소하게 앞섰다. 1%포인트 차로 갈렸던 승부가 1년 만에 10%포인트 차로 벌어진 셈이다.\n주요 내용:\n- 2026년 D램 매출 점유율 삼성전자 38%로 1위, 에스케이하이닉스 28%로 2위 전망\n- 2025년에는 에스케이하이닉스 35%로 1위, 삼성전자와 1%포인트 차\n- 메모리 시장 2026년 1조300억 달러로 1조 달러 돌파, 2027년 D램 매출만 1조2,000억 달러 웃돌 전망\n역전의 폭이 적지 않다. 카운터포인트리서치의 글로벌 D램 매출 점유율 자료를 보면 삼성전자는 2025년 34%에서 2026년 38%로 4%포인트 오르는 반면, 에스케이하이닉스는 35%에서 28%로 7%포인트 내린다. 마이크론(Micron)은 24%에서 22%로 2%포인트 줄고, 창",
+      "title": "[안테나] HBM으로 들어오는 하이브리드 본딩",
+      "date": "2026-12-20",
+      "source": "KIPOST",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344359",
+      "summary": "한 주간의 테크이슈를 정리해드리는 안석현의 테크 나들이, 오늘은 아래 3개 소식을 준비했습니다. 많은 시청 바랍니다.=HBM으로 들어오는 하이브리드 본딩=속도 내는 브로드컴의 패키지 기판 자립 전략=LG전자 TV 사업부 효율화 방향에 대한 AS",
+      "body": "한 주간의 테크이슈를 정리해드리는 안석현의 테크 나들이, 오늘은 아래 3개 소식을 준비했습니다. 많은 시청 바랍니다.\n=HBM으로 들어오는 하이브리드 본딩\n=속도 내는 브로드컴의 패키지 기판 자립 전략\n=LG전자 TV 사업부 효율화 방향에 대한 AS",
+      "score": 5.62,
+      "score_raw": 15.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 1.0,
+          "product": 5,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "브로드컴"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "하이브리드본딩"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "HBM",
+          "하이브리드본딩"
+        ],
+        "summary_hits": [
+          "브로드컴",
+          "HBM",
+          "하이브리드본딩"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 올해 D램 점유율 38% 전망…SK하이닉스 제치고 1위 - 메디컬투데이",
+      "date": "2026-12-20",
+      "source": "메디컬투데이",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632776",
+      "summary": "삼성전자, 올해 D램 점유율 38% 전망…SK하이닉스 제치고 1위 메디컬투데이",
+      "body": "[mdtoday = 김미경 기자] 삼성전자가 SK하이닉스에 내줬던 글로벌 D램 시장 1위 자리를 올해 되찾을 것으로 보인다.\n시장조사업체 카운터포인트리서치에 따르면 올해 글로벌 D램 시장의 연간 매출 점유율은 삼성전자가 38%로 가장 높을 것으로 예상됐다. SK하이닉스는 28%, 마이크론은 22%로 뒤를 이을 전망이다.\n지난해에는 SK하이닉스가 35%의 점유율을 기록하며 삼성전자(34%)를 근소하게 앞섰으나 올해는 양사의 순위가 뒤바뀔 것으로 전망된다.\n마이크론은 지난해 24%에서 올해 22%로 점유율이 낮아지면서도 3위 자리를 유지할 것으로 예상됐다.\n중국 메모리 업체의 시장 점유율도 확대되는 추세다. 중국 창신메모리(CXMT)의 올해 D램 매출 점유율은 9%로 지난해(6%)보다 3%p 상승할 전망이다.\n글로벌 메모리 시장 규모도 확대되고 있다. 카운터포인트리서치는 올해 D램과 낸드를 합산한 글로벌 메모리 시장 규모가 약 1조300억달러에 달할 것으로 내다봤다.\n제품별로는 D램 시장이 7000억달러 규모에 달하고 낸드 시장은 3000억달러를 넘어설 것으로 추산됐다.\n내년에는 D램 시장 매출만 1조2000억달러를 넘어설 것으로 전망됐다.\n메디컬투데이 김미경 ",
       "score": 5.36,
       "score_raw": 15.0,
       "score_detail": {
@@ -508,7 +513,8 @@
         },
         "bucket_hits": {
           "entity": [
-            "삼성전자"
+            "삼성전자",
+            "하이닉스"
           ],
           "product": [
             "DRAM"
@@ -521,11 +527,13 @@
         },
         "title_hits": [
           "삼성전자",
+          "하이닉스",
           "DRAM",
           "시장점유율"
         ],
         "summary_hits": [
           "삼성전자",
+          "하이닉스",
           "DRAM",
           "시장점유율"
         ],
@@ -533,12 +541,12 @@
       }
     },
     {
-      "title": "삼성전자, 올해 글로벌 D램 점유율 38%…1위 탈환 전망 - 서울STV뉴스",
-      "date": "2026-12-19",
-      "source": "서울STV뉴스",
-      "url": "https://www.stvnews.kr/news/articleView.html?idxno=16965",
-      "summary": "삼성전자, 올해 글로벌 D램 점유율 38%…1위 탈환 전망 서울STV뉴스",
-      "body": "지난해 1위 SK하이닉스 28%로 2위…삼성과 10%p 격차\n연간 메모리 시장 1조300억달러 돌파 관측\n2027년 D램 시장 규모만 1조2000억달러 웃돌 것으로 전망\n삼성전자가 올해 글로벌 D램 시장에서 SK하이닉스를 제치고 연간 매출 기준 1위 자리를 탈환할 전망이다.\n18일 시장조사업체 카운터포인트리서치에 따르면 삼성전자의 올해 글로벌 D램 매출 점유율은 38%로 전망됐다. SK하이닉스는 28%, 미국 마이크론은 22%로 뒤를 이을 것으로 예상됐다.\n지난해 SK하이닉스는 35%의 점유율을 확보하며 삼성전자(34%)를 앞섰다. 올해 두 회사의 순위가 다시 뒤바뀌면서 삼성전자가 1년 만에 D램 매출 1위를 되찾는 구도다.\n다른 주요 제조사의 연간 예상 점유율도 집계됐다. 마이크론은 지난해 24%에서 올해 22%로 낮아질 전망이다. 창신메모리(CXMT)의 점유율은 지난해 6%에서 올해 9%로 3%p 높아질 것으로 예상됐다.\n글로벌 메모리 반도체 시장의 외형 성장도 가속화할 전망이다.\n카운터포인트리서치는 올해 D램과 낸드를 합산한 글로벌 메모리 반도체 시장 규모가 약 1조300억달러에 달할 것으로 내다봤다. D램 시장은 7000억달러, 낸드 시장은 3000억",
+      "title": "마이크론, 美 첫 HBM 패키징 공장에 33조원 투자…2031년 가동 - IT조선",
+      "date": "2026-12-20",
+      "source": "IT조선",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003813",
+      "summary": "마이크론, 美 첫 HBM 패키징 공장에 33조원 투자…2031년 가동 IT조선",
+      "body": "미국 메모리 반도체 기업 마이크론이 자국 내 첫 고대역폭메모리(HBM) 첨단 패키징 공장 건설에 250억달러(약 33조6000억원)를 투입한다. 인공지능(AI) 산업 성장으로 고성능 메모리 수요가 급증하는 가운데 미국 내에서 웨이퍼 가공부터 패키징까지 전·후공정을 아우르는 생산체계를 구축해 공급망 경쟁력을 강화한다는 구상이다.\n마이크론은 지난 17일(현지시각) 미국 뉴욕주 마시에 차세대 HBM 연구개발(R&D)과 대량 생산을 위한 첨단 패키징 공장을 건설한다고 밝혔다. 2031년 가동을 목표로 약 2만7871㎡ 규모의 클린룸을 갖출 예정이다. 공장이 완공되면 직접 고용 3000명을 포함해 약 1만8000개의 일자리가 창출될 것으로 회사 측은 내다봤다.\n첨단 패키징은 여러 개의 반도체 칩을 쌓거나 연결해 데이터 처리 속도와 전력 효율을 높이는 기술이다. AI 모델이 고도화하면서 HBM의 대역폭과 용량을 늘리는 동시에 전력 소모를 줄여야 하는 만큼 메모리 제조사들의 기술 경쟁력과 생산성을 좌우하는 핵심 공정으로 부상했다.\n마이크론은 신규 공장 가동에 앞서 미국 반도체 기업 울프스피드의 마시 공장 내 클린룸 일부를 임차해 2028년까지 첨단 패키징 연구개발 시설과",
       "score": 5.36,
       "score_raw": 15.0,
       "score_detail": {
@@ -551,96 +559,10 @@
         },
         "bucket_hits": {
           "entity": [
-            "삼성전자"
+            "마이크론"
           ],
           "product": [
-            "DRAM"
-          ],
-          "tech": [],
-          "event": [
-            "시장점유율"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "삼성전자",
-          "DRAM",
-          "시장점유율"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "DRAM",
-          "시장점유율"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼성전자, 2026년 D램 매출 1위 탈환 전망, 점유율 38% - 디지털포커스",
-      "date": "2026-12-19",
-      "source": "디지털포커스",
-      "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26585",
-      "summary": "삼성전자, 2026년 D램 매출 1위 탈환 전망, 점유율 38% 디지털포커스",
-      "body": "삼성전자가 2026년 D램 매출 기준 세계 1위 자리를 되찾을 것으로 전망된다. 카운터포인트리서치는 삼성의 올해 글로벌 D램 매출 점유율을 38%로 예상했으며, 이는 작년 34%에서 4%포인트 오른 수치다.\nSK하이닉스 1위 자리 1년 만에 내주나\n이 전망이 실현되면 지난해 처음으로 연간 D램 매출 1위에 오른 SK하이닉스는 2위로 밀려난다. 카운터포인트리서치에 따르면 SK하이닉스는 올해 점유율 28%로 2위에 머물 전망이다. 마이크론은 22%로 3위를 유지할 것으로 예상됐다.\n중국 CXMT는 점유율이 6%에서 9%로 늘어날 것으로 보인다. 삼성은 창사 이후 처음으로 SK하이닉스에 연간 D램 매출 1위를 내준 지 1년 만에 다시 선두에 서는 셈이다.\n삼성은 생산 능력이 더 커서 메모리 가격 급등의 혜택을 크게 누리고 있다. 흥미로운 점은 범용 D램 가격이 고대역폭메모리(HBM) 가격을 웃돌 정도로 오른 것이다. 삼성은 HBM 시장 점유율이 SK하이닉스보다 낮지만, 일반 D램 가격이 강세를 보이면서 전체 매출에서 앞서 나가고 있다.\n메모리 시장 매출 사상 처음 1조 달러 넘는다\n카운터포인트는 2026년 D램과 낸드플래시를 합친 메모리 매출이 약 1조 300억 ",
-      "score": 5.36,
-      "score_raw": 15.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "DRAM"
-          ],
-          "tech": [],
-          "event": [
-            "시장점유율"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "삼성전자",
-          "DRAM",
-          "시장점유율"
-        ],
-        "summary_hits": [
-          "삼성전자",
-          "DRAM",
-          "시장점유율"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "[주간브리핑] 삼성 美 투자 3.6배로｜낸드 값 20% 폭락｜현대차·GM 공동개발 중단 - 콕스뉴스",
-      "date": "2026-12-19",
-      "source": "콕스뉴스",
-      "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7428",
-      "summary": "[주간브리핑] 삼성 美 투자 3.6배로｜낸드 값 20% 폭락｜현대차·GM 공동개발 중단 콕스뉴스",
-      "body": "삼성전자가 미국 텍사스 반도체 투자를 기존 계획의 3.6배로 키운다. 텍사스 테일러에 첨단 반도체 공장 3곳을 더 지어, 테일러 한 곳에서만 파운드리(반도체 위탁생산) 공장 5곳을 돌린다. 삼성오스틴반도체는 16일(현지시각) 텍사스 투자 규모를 370억달러 넘는 수준에서 최대 1330억달러(약 179조3771억원)로 늘린다고 밝혔다. 늘어나는 금액은 약 960억달러이고, 이 가운데 약 750억달러가 테일러 새 공장 3곳에 들어간다.\n새 공장 3곳은 2나노 이하 공정으로 칩을 만들고, AI 칩에 쓰는 HBM(고대역폭메모리)의 바닥층 핵심 부품인 베이스 다이도 생산한다. 테일러 1공장은 이미 가동 중이며 2027년 양산이 목표다. 2공장은 짓는 중이다. 새 공장 3곳의 완공 시점과 생산능력은 공개하지 않았다. 지금까지 텍사스 첨단 공장 고객으로 공개된 곳은 테슬라뿐이고, 두 회사는 2033년까지 165억달러 규모 계약을 맺었다. 하루 앞선 15일에는 대만 TSMC가 텍사스 브라조스 카운티에 226억달러 규모 반도체 생산 단지를 짓겠다고 발표했다.\n메모리 반도체 현물값이 5주째 내렸다. 낸드플래시 웨이퍼 값은 일주일 만에 20% 넘게 빠졌고, 주가가 이 신호에 먼",
-      "score": 5.36,
-      "score_raw": 15.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 0.0,
-          "event": 5.0,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자"
-          ],
-          "product": [
-            "낸드"
+            "HBM"
           ],
           "tech": [],
           "event": [
@@ -649,68 +571,110 @@
           "domain": []
         },
         "title_hits": [
-          "삼성전자",
-          "낸드",
+          "마이크론",
+          "HBM",
           "투자"
         ],
         "summary_hits": [
-          "삼성전자",
-          "낸드",
+          "마이크론",
+          "HBM",
           "투자"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
-      "date": "2026-12-19",
-      "source": "SemiEngineering",
-      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
-      "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering.",
-      "body": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.”\n\nAbstract excerpt\n\n“As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and shows that bonding failures are pad-location-dependent. Using this yield model, we develop an I/O optimization framework that identifies high-risk regions and guides pin assignment to mitigate failures in multi-chiplet architectures while respecting reach-dependent I/O placement constraints. Our results demonstrate improvements in yield of up to 19.9%pt on an example system compared to random bump assignment.”\n\nFind the technical paper here. December 2026.\n\nAlexander Phillip Graening, Jialong Chen, Zhichao Chen, Marko Simicic, Jooyeon Jeong, and Puneet Gupta. “Yield-Aware I/O Plann",
-      "score": 5.0,
-      "score_raw": 14.0,
+      "title": "마이크론, 뉴욕 HBM 패키징 공장에 250억달러 투자 - AMEET MEDIA",
+      "date": "2026-12-20",
+      "source": "AMEET MEDIA",
+      "url": "https://ameet-media.com/content/161d5d9d-8212-4505-ac28-b35af558d56a",
+      "summary": "마이크론, 뉴욕 HBM 패키징 공장에 250억달러 투자 AMEET MEDIA",
+      "body": "마이크론이 미국 뉴욕주 마시에 250억달러를 들여 미국 첫 HBM 첨단 패키징 공장을 짓습니다. 17일(현지시간) 2027회계연도 1분기 실적을 내놓으면서 이 계획을 함께 공개했습니다. 패키징은 D램을 쌓아 AI 가속기와 연결하는 후공정입니다.\n공장 일정은 단계별로 나뉩니다. 마이크론은 마시에 있는 울프스피드 공장의 클린룸 일부를 빌려 2028년까지 시험생산 라인을 구축하고, 2031년께 새 공장에서 생산에 들어갈 계획입니다. 뉴욕주 클레이에 짓고 있는 D램 공장과 연결해 웨이퍼 가공부터 칩 적층, 패키징까지 미국 안에서 처리하는 체계를 갖춘다는 구상입니다.\n울프스피드와는 6억달러 규모 계약을 맺었습니다. 클린룸 임대에 더해 울프스피드 지분 2억달러어치를 사들이고, 탄화규소(SiC) 소재를 공동 개발합니다. AI 프로세서 성능이 높아지면서 커지는 열 관리 문제를 개선하는 것이 목적입니다.\n같은 날 공개한 1분기 매출은 636억1000만달러였습니다. 전년 동기보다 366% 늘어난 규모입니다. 마이크론은 하루 전인 16일 애플과 85억달러 규모의 미국산 메모리 공급 계약도 체결했습니다.\n산제이 메흐로트라 최고경영자는 “내년 HBM 물량이 가격과 수량까지 확정돼 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "마이크론"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "마이크론",
+          "HBM",
+          "투자"
+        ],
+        "summary_hits": [
+          "마이크론",
+          "HBM",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "첨단 공정의 CMP 강도 상승에 힘입어 2035년까지 성장할 유전체 연마 슬러리 시장 - 뉴스 및 통계 - IndexBox",
+      "date": "2026-12-20",
+      "source": "IndexBox",
+      "url": "https://www.indexbox.io/ko/blog/dielectric-polishing-slurries-market-demand-to-accelerate-by-2035-as-advanced-nodes-add-cmp-steps/",
+      "summary": "첨단 공정의 CMP 강도 상승에 힘입어 2035년까지 성장할 유전체 연마 슬러리 시장 - 뉴스 및 통계 IndexBox",
+      "body": "글로벌 유전체 연마 슬러리 시장: 규모, 동향 및 2035까지의 예측\n- 전체 PDF 보고서 · Excel 데이터 패키지 · Word 문서 · 경영진 프레젠테이션\n- 주말과 공휴일을 포함해 이메일로 제공\n- 복사 및 붙여넣기 가능 · 인쇄용 형식\n- 제공 후 무제한 질의 및 설명\n첨단 공정 도입으로 CMP 단계 늘어…2035년 유전체 연마 슬러리 수요 가속\n요약\nIndexBox의 글로벌 시장 최신 보고서에 따르면 유전체 연마 슬러리 시장은 2026년 들어 수요 기반이 확대되고 조달이 한층 신중해지는 한편, 공급망의 지역 다변화가 진전되고 있다.\n세계 유전체 연마 슬러리 시장은 반도체 웨이퍼 투입량과 웨이퍼 공정마다 필요한 화학적 기계적 평탄화(CMP) 단계 수에 밀접하게 연동된다. 제공된 시장 전망은 2026년부터 2035년까지 글로벌 시장 물량이 연평균 5~8% 증가할 것으로 예상한다. 첨단 소자 구조가 평탄화 공정 강도를 높이면서 수요 증가율은 웨이퍼 투입량 증가율을 웃돌 전망이다. 보고서는 대만, 한국, 일본, 중국 본토에 파운드리와 메모리 생산시설이 밀집해 있어 아시아태평양이 전 세계 소비량의 65~75%를 차지하는 것으로 추산한다.\n또한 200단 이",
+      "score": 5.36,
+      "score_raw": 15.0,
       "score_detail": {
         "buckets": {
           "entity": 0.0,
           "product": 0.0,
-          "tech": 10,
+          "tech": 10.0,
           "event": 0.0,
-          "domain": 1.0
+          "domain": 2
         },
         "bucket_hits": {
           "entity": [],
           "product": [],
           "tech": [
-            "chiplet",
-            "chiplets",
-            "수율"
+            "CMP",
+            "슬러리"
           ],
           "event": [],
           "domain": [
-            "semiconductor"
+            "공정"
           ]
         },
         "title_hits": [
-          "chiplets",
-          "수율"
+          "슬러리",
+          "CMP",
+          "공정"
         ],
         "summary_hits": [
-          "chiplet",
-          "chiplets",
-          "수율",
-          "semiconductor"
+          "슬러리",
+          "CMP",
+          "공정"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "엑시콘 8%대 하락…CXL 관련주 혼조, 파두·오킨스전자 상승 - CBC뉴스",
-      "date": "2026-12-19",
-      "source": "CBC뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637709",
-      "summary": "엑시콘 8%대 하락…CXL 관련주 혼조, 파두·오킨스전자 상승 CBC뉴스",
-      "body": "[CBC뉴스] CXL 관련주가 18일 정규장에서 종목별로 희비가 갈렸다. 엑시콘(092870)이 8% 넘게 내리며 약세가 두드러졌고, 오픈엣지테크놀로지(394280)와 코리아써키트(007810)도 내렸다. 반면 파두(440110)와 오킨스전자(080580)는 올랐고 SK하이닉스(000660)는 0.1% 미만 오름세에 그쳤다.\n엑시콘은 64,900원으로 6,300원(8.85%) 하락한 뒤 애프터마켓에서도 64,900원으로 같은 가격을 유지했다. 오픈엣지테크놀로지는 8,580원으로 260원(2.94%) 내린 뒤 애프터마켓에서 8,760원으로 낙폭을 0.90%로 줄였다.\n코리아써키트는 75,900원으로 1,400원(1.81%) 밀린 뒤 애프터마켓에서 75,600원으로 2.20% 하락하며 낙폭을 키웠다. 네오셈(253590)은 13,560원으로 90원(0.66%) 내렸고, 애프터마켓에서는 13,640원으로 0.07% 약세를 보였다.\n이날 코스피는 3.18포인트(0.06%) 내린 5,150.48로, 코스닥은 3.46포인트(0.47%) 오른 746.92로 서로 다른 방향을 나타냈다.\n티엘비(356860)는 45,000원으로 250원(0.55%) 내렸지만 애프터마켓에서 ",
+      "title": "EUV·하이NA 노광 수요에 힘입어 2035년까지 성장하는 침지 광학 세정 화학제 시장 - 뉴스 및 통계 - IndexBox",
+      "date": "2026-12-20",
+      "source": "IndexBox",
+      "url": "https://www.indexbox.io/ko/blog/immersion-optics-cleaning-chemicals-market-demand-rises-toward-2035-as-euv-adoption-tightens-purity-requirements/",
+      "summary": "EUV·하이NA 노광 수요에 힘입어 2035년까지 성장하는 침지 광학 세정 화학제 시장 - 뉴스 및 통계 IndexBox",
+      "body": "글로벌 침지 광학 세정 화학제 시장: 규모, 동향 및 2035까지의 예측\n- 전체 PDF 보고서 · Excel 데이터 패키지 · Word 문서 · 경영진 프레젠테이션\n- 주말과 공휴일을 포함해 이메일로 제공\n- 복사 및 붙여넣기 가능 · 인쇄용 형식\n- 제공 후 무제한 질의 및 설명\nEUV 도입에 따른 순도 기준 강화로 2035년까지 수요가 늘어나는 침지 광학 세정 화학제 시장\n개요\nIndexBox의 최신 글로벌 침지 광학 세정 화학제 시장보고서에 따르면 시장은 2026년을 앞두고 수요 기반이 넓어지고 조달 행태가 한층 신중해지는 한편, 공급 구조도 지역별로 다변화되고 있다.\n글로벌 침지 광학 세정 화학제 시장은 2026~2035년 연 8~12% 성장할 전망이며, 중간값을 적용한 시나리오의 연평균성장률은 10%다. 수요는 반도체 제조와 가장 밀접하게 연동된다. 웨이퍼 투입량 증가, 소자당 노광 공정 수 확대, EUV와 하이NA EUV 공정으로의 전환이 맞물리면서 정밀 광학 부품과 관련 표면에서 포토레지스트, 오일, 입자 등 잔류물을 제거하는 고순도 조성물의 필요성이 커진다.\n보고서는 일본, 한국, 대만, 중국에 주요 파운드리와 메모리 팹이 밀집해 있어 동아시",
       "score": 4.64,
       "score_raw": 13.0,
       "score_detail": {
@@ -725,71 +689,73 @@
           "entity": [],
           "product": [],
           "tech": [
-            "CXL"
+            "EUV",
+            "노광"
           ],
           "event": [],
           "domain": []
         },
         "title_hits": [
-          "CXL"
+          "노광",
+          "EUV"
         ],
         "summary_hits": [
-          "CXL"
+          "노광",
+          "EUV"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-      "date": "2026-12-19",
-      "source": "SemiEngineering",
-      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more The post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron) appeared first on Semiconductor Engineering.",
-      "body": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.”\n\nAbstract excerpt\n\n“Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions.\n\nThis paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by interactive proof systems and built with the Google Agent Development Kit (ADK). “\n\nFind the technical paper here. Submitted December 2026.\n\nGhosh, Koushik, Avishek Arora, Crispin Velez, Neelima Reddy, Hafizu",
-      "score": 4.36,
-      "score_raw": 12.2,
+      "title": "‘파죽지세’ 삼성 반도체… 1년 만에 ‘D램 왕좌’ 되찾는다 - 아시아투데이",
+      "date": "2026-12-20",
+      "source": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008362",
+      "summary": "‘파죽지세’ 삼성 반도체… 1년 만에 ‘D램 왕좌’ 되찾는다 아시아투데이",
+      "body": "HBM경쟁력도 '업'… 내년 1위 전망\n\"내년 D램 1조 달러 시대, 위상 확대\"\n20일 관련업계에 따르면 내년 글로벌 D램 전체 매출은 올해 대비 60% 이상 성장해 사상 최초로 1조 달러(1345조원)를 넘어설 것으로 보인다. 올해는 D램과 낸드를 모두 합쳐 1조300억 달러대가 전망되지만, 내년에는 D램만으로 1조 달러를 넘어설 것이라는 관측이다.\n옴디아는 지난 14일 한 발표에서 전체 반도체 매출에서 그간 메모리 비중은 약 25%였지만 최근 2년 연속 50% 이상을 차지했다고 밝혔다. 반도체 시장에서 메모리의 중요도가 계속 높아지는 만큼, 경쟁력 있는 반도체 기업이 주도권을 잡기 유리한 구조로 재편되고 있는 그림이다. 세부 내용을 보면 내년 D램 평균판매가격(ASP)은 1Gb당 2.36달러로 올해 1.67달러에 비해 40.9% 오를 것으로 예상됐다. 옴디아는 직전 9월 보고서에서 31.5% 오를 것으로 전망했으나 곧바로 예상 상승폭을 상향 조정했다.\n지난해 점유율면에서 다소 부진했던 삼성전자는 올해 연간 기준 글로벌 D램 매출 점유율이 1위에 오를 것으로 보인다.\n카운터포인트리서치는 올해 삼성전자의 D램 점유율이 38%, 하이닉스는 28%, 마이크론은",
+      "score": 4.29,
+      "score_raw": 12.0,
       "score_detail": {
         "buckets": {
           "entity": 5,
-          "product": 0.0,
-          "tech": 4.0,
+          "product": 5,
+          "tech": 0.0,
           "event": 0.0,
           "domain": 2
         },
         "bucket_hits": {
           "entity": [
-            "Micron"
+            "삼성전자"
           ],
-          "product": [],
-          "tech": [
-            "metrology",
-            "수율"
+          "product": [
+            "DRAM"
           ],
+          "tech": [],
           "event": [],
           "domain": [
-            "semiconductor"
+            "반도체"
           ]
         },
         "title_hits": [
-          "Micron",
-          "semiconductor"
+          "삼성전자",
+          "DRAM",
+          "반도체"
         ],
         "summary_hits": [
-          "Micron",
-          "수율",
-          "metrology",
-          "semiconductor"
+          "삼성전자",
+          "DRAM",
+          "반도체"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "[투자/반도체] LG이노텍, 베트남 하이퐁에 FC-BGA 1조2천억원 투자…AI 반도체 기판 시장 공략 - 굿모닝베트남미디어",
-      "date": "2026-12-19",
-      "source": "굿모닝베트남미디어",
-      "url": "https://www.goodmorningvietnam.co.kr/news/article.html?no=85258",
-      "summary": "[투자/반도체] LG이노텍, 베트남 하이퐁에 FC-BGA 1조2천억원 투자…AI 반도체 기판 시장 공략 굿모닝베트남미디어",
-      "body": "LG이노텍이 베트남 생산법인에 약 1조2천억원(약 8억9천143만 달러)을 투입해 반도체 기판 생산 기반을 확대한다. 국내 투자까지 합하면 총 3조원 규모로, 인공지능(AI) 인프라 확산에 따른 고성능 반도체 기판 수요를 선점하겠다는 전략이다.\n■ 베트남에 1조2천억원…2029년까지 FC-BGA 설비·인프라 구축\nLG이노텍은 지난 15일 공시를 통해 서버·네트워크용 고성능 플립칩 볼그리드 어레이(FC-BGA) 기판 생산능력을 늘리기 위해 2029년 말까지 총 2조2천686억원을 투자한다고 밝혔다.\n이 가운데 베트남 하이퐁 생산법인의 FC-BGA 생산설비 및 인프라 구축에 1조2천194억원이 투입된다. 이는 지난해 말 연결 기준 자산총액의 10.2%에 해당한다. 국내 신공장 구축에는 1조492억원이 배정됐다. 국내 투자액은 연결 자기자본의 18.2% 수준이다.\nLG이노텍은 이와 별도로 2030년까지 기존 국내 사업장의 설비 개선과 고도화에 7천억원을 추가 투자한다. 이를 모두 합하면 국내 약 1조8천억원, 베트남 약 1조2천억원 등 총 3조원으로, 지난해 말 연결 자기자본(5조7천631억원)의 51.5%에 달한다.\n회사는 글로벌 고객과의 중장기 물량 공급 등 ",
+      "title": "(지면만)AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공 - 경기신문",
+      "date": "2026-12-20",
+      "source": "경기신문",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=924450",
+      "summary": "(지면만)AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공 경기신문",
+      "body": "인천 송도에 첨단 반도체 테스트 시설이 들어서 지역 반도체 산업의 경쟁력 강화에 힘이 실리고 있다.\n생산 중심이던 송도사업장의 기능이 연구개발과 품질 검증까지 아우르는 글로벌 기술 거점으로 확대될 전망이다.\n인천시는 18일 인천 연수구 송도국제도시 첨단산업클러스터(B)에서 앰코테크놀로지코리아 송도공장 테스트동 준공식이 개최됐다고 20일 밝혔다.\n이번 증설에는 외국인직접투자(FDI) 2661억 원이 투입됐다. \n새로 조성된 테스트동은 지상 4층, 연면적 4만 6200㎡ 규모로 클린룸 4개와 첨단 공정설비를 갖췄다.\n반도체 후공정은 웨이퍼에서 생산한 반도체 칩을 패키징하고 성능과 신뢰성을 검사해 최종 제품으로 완성하는 과정이다. AI 반도체의 고성능·고집적화가 가속화하면서 칩을 정밀하게 구현하는 패키징뿐 아니라 완성품의 품질을 검증하는 테스트 기술도 핵심 경쟁력으로 부상하고 있다.\n이번 시설 확충은 고성능 반도체 수요 증가에 대응하기 위한 투자로, 인천이 첨단 후공정 산업의 핵심 거점으로 자리매김하는 데 기여할 것으로 기대된다.\n앰코테크놀로지코리아는 매출과 생산, 수출 규모에서 국내 반도체 후공정 업계 1위 기업이다. 송도사업장은 국내 사업장 중 생산 규모가 가",
       "score": 4.29,
       "score_raw": 12.0,
       "score_detail": {
@@ -810,58 +776,109 @@
             "투자"
           ],
           "domain": [
+            "공정",
             "반도체"
           ]
         },
         "title_hits": [
           "AI반도체",
           "투자",
+          "공정",
           "반도체"
         ],
         "summary_hits": [
           "AI반도체",
           "투자",
+          "공정",
           "반도체"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-      "date": "2026-12-19",
-      "source": "SemiEngineering",
-      "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
-      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more The post BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory) appeared first on Semiconductor Engineering.",
-      "body": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.”\n\nAbstract Excerpt:\n\n“Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support multilayer patterning and reliable vertical interconnects to read-out electronics. Here we report a back-end-of-line-compatible fabrication framework enabling the vertical integration of multichannel perovskite optoelectronics with an active read-out backplane.”\n\nFind the technical paper here. December 2026.\n\nLiu, X., Tsarev, S., Wu, E. et al. Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices. Nat. Photon. (2026). https://doi.org/10.1038/s41566-026-02064-1\n\nCre",
-      "score": 4.07,
-      "score_raw": 11.4,
+      "title": "삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다 - 핀포인트뉴스",
+      "date": "2026-12-21",
+      "source": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946",
+      "summary": "삼성전기, 4분기 사상 최대 실적 전망…AI 반도체가 끌어 올린다 핀포인트뉴스",
+      "body": "삼성전기가 인공지능(AI) 산업 성장에 따른 반도체 패키지와 적층세라믹콘덴서(MLCC) 수요 확대에 힘입어 4분기 사상 최대 실적을 기록할 것이라는 전망이 나왔다.\nIBK투자증권은 최근 보고서에서 환율과 임직원 성과급 충당금 등 일회성 요인으로 이익 전망치가 일부 낮아졌지만, 실제 영업환경은 기존 예상보다 양호한 것이라고 밝혔다.\n삼성전기의 2026년 4분기 매출액은 3조8873억원으로 추정됐다. 직전 분기보다 3.3% 증가한 규모다. 영업이익은 8034억원으로 3분기보다 16.3% 늘어날 것으로 예상됐다. 매출과 영업이익 모두 분기 기준 사상 최대 수준에 도전하는 흐름이다.\n눈여겨볼 대목은 실적 전망이 소폭 낮아진 배경이다. 당초 예상보다 사업 환경이 나빠진 것이 아니라 원·달러 환율 변화와 임직원 성과급 충당금 반영이 영향을 미쳤다는 분석이다. 실제 영업 상황은 기존 전망을 웃돌았지만, 일회성 비용이 영업이익에 반영되면서 추정치가 하향 조정됐다.\n사업 부문별로는 패키지와 컴포넌트가 성장세를 이어갈 것으로 전망됐다. 4분기 패키지 부문 매출은 전 분기보다 6.1%, 컴포넌트는 13.6% 증가할 것으로 예상됐다. 반면 광학 부문은 20% 감소할 것으로 추정됐",
+      "score": 4.29,
+      "score_raw": 12.0,
       "score_detail": {
         "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 8.0,
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
           "event": 0.0,
-          "domain": 1.0
+          "domain": 2
         },
         "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [
-            "BEOL",
-            "박막"
+          "entity": [
+            "삼성전자"
           ],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [],
           "event": [],
           "domain": [
-            "semiconductor"
+            "반도체"
           ]
         },
         "title_hits": [
-          "BEOL"
+          "삼성전자",
+          "AI반도체",
+          "반도체"
         ],
         "summary_hits": [
-          "박막",
-          "BEOL",
-          "semiconductor"
+          "삼성전자",
+          "AI반도체",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain - The Business Standard",
+      "date": "2026-12-21",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/videos/tbs-english/how-nvidia-tsmc-and-asml-control-worlds-most-powerful-ai-chip-supply-chain",
+      "summary": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain The Business Standard",
+      "body": "The global battle for AI chips is intensifying as the United States tightens export controls on China, Nvidia faces scrutiny, and suspected chip-smuggling networks emerge. But why does the world depend on companies like Nvidia, TSMC, ASML, Samsung, and SK Hynix to manufacture advanced AI processors?\nThis explainer explores the global semiconductor supply chain, US-China technology tensions, China's computing workarounds involving Alibaba and Tencent, and the national security concerns surrounding AI surveillance in Xinjiang. It also examines the growing influence of Jensen Huang's Nvidia in the global AI industry.",
+      "score": 3.57,
+      "score_raw": 10.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "Nvidia",
+            "TSMC"
+          ],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "ASML",
+          "TSMC",
+          "Nvidia",
+          "AI반도체"
+        ],
+        "summary_hits": [
+          "ASML",
+          "TSMC",
+          "Nvidia",
+          "AI반도체"
         ],
         "negative_hits": []
       }
@@ -869,8 +886,8 @@
   ],
   "dropped_below_threshold": [
     {
-      "title": "Huawei Digital Power APAC Launched LUTERRA™ S2 as Industry's First Full-SiC All-in-One Residential Energy System",
-      "url": "https://www.kipost.net/news/articleView.html?idxno=344347",
+      "title": "화웨이 디지털 파워 아시아•태평양, 업계 최초 Full-SiC 올인원 가정용 에너지 시스템 LUTERRA™ S2 출시",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344354",
       "source": "KIPOST",
       "score": 3.9,
       "score_detail": {
@@ -895,44 +912,6 @@
         ],
         "summary_hits": [],
         "negative_hits": []
-      }
-    },
-    {
-      "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주 - 비즈워치",
-      "url": "https://news.bizwatch.co.kr/article/market/2026/12/18/0023",
-      "source": "비즈워치",
-      "score": 3.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 5.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [
-            "메모리"
-          ],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "메모리",
-          "반도체"
-        ],
-        "summary_hits": [
-          "메모리",
-          "반도체"
-        ],
-        "negative_hits": [
-          "ETF",
-          "워치"
-        ]
       }
     },
     {
@@ -969,13 +948,13 @@
       }
     },
     {
-      "title": "한주간 KIPOST 회원들이 주목한 콘텐츠",
-      "url": "https://www.kipost.net/news/articleView.html?idxno=344352",
-      "source": "KIPOST",
+      "title": "[재계핫이슈] 마이크론 주가 급락의 3가지 비밀…삼전닉스와 코스피도 엇박자 날까 - 펜앤마이크",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=134811",
+      "source": "펜앤마이크",
       "score": 3.0,
       "score_detail": {
         "buckets": {
-          "entity": 3.0,
+          "entity": 5,
           "product": 0.0,
           "tech": 0.0,
           "event": 0.0,
@@ -983,6 +962,7 @@
         },
         "bucket_hits": {
           "entity": [
+            "마이크론",
             "삼성전자"
           ],
           "product": [],
@@ -990,16 +970,334 @@
           "event": [],
           "domain": []
         },
-        "title_hits": [],
+        "title_hits": [
+          "삼성전자",
+          "마이크론"
+        ],
         "summary_hits": [
-          "삼성전자"
+          "삼성전자",
+          "마이크론"
+        ],
+        "negative_hits": [
+          "급락"
+        ]
+      }
+    },
+    {
+      "title": "내년 D램 가격 41% 급등 전망…사상 첫 매출 1조 달러 시대 열리나 - Dosya Haber",
+      "url": "https://dosyahaber.com/post/d-41-1-a700c9a6-17537384615148",
+      "source": "Dosya Haber",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "DRAM"
+        ],
+        "summary_hits": [
+          "DRAM"
+        ],
+        "negative_hits": [
+          "급등"
+        ]
+      }
+    },
+    {
+      "title": "美, 용산 전자상가도 반도체 수출 통제 대상에 올려 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/21/TFYOFBVRO5DHPCKGDIYQMRHVN4/",
+      "source": "조선일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "[인터뷰] \"반도체 초호황 '28년'까지\"…'韓르네상스' 모간스탠리 보고서 공동저자 - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261218085900008",
+      "title": "[스트레이트] 반도체 '기흥 3라인'의 아픈 아이들 - MBC 뉴스",
+      "url": "https://imnews.imbc.com/replay/straight/10001929_28993.html",
+      "source": "MBC 뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "대만 생산 반도체도 중국산이라는 트럼프에…대만 외교부, “대만산은 대만산” 이례적 공개 반발 - 문화일보",
+      "url": "https://www.munhwa.com/article/11640038",
+      "source": "문화일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[중국증시 주간 포인트] 美 물가지수 발표, 美 반도체 수출통제 법안, 中 12월 LPR, 앤스로픽 나스닥100 편입, 스페이스X 스타십 16차 비행, 텐센트 AI 서비스 종료 등 - 네이버 프리미엄콘텐츠",
+      "url": "https://contents.premium.naver.com/gam/money/contents/261220224726957jj",
+      "source": "네이버 프리미엄콘텐츠",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+] - 한국경제",
+      "url": "https://www.hankyung.com/article/2026122010427",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "‘반도체 수입 → 적자 확대 → 통상 압력’…미의 협상 프레임 깨야 - 경향신문",
+      "url": "https://www.khan.co.kr/article/202612202231005",
+      "source": "경향신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 대만 반도체 ’중국산’ 발언…대만 공개 반발 - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220162559kW7",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "자동차부터 반도체까지 필수 광물…아연 공급망 지키는 고려아연의 페루 '승부수' - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095432",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "추미애 경기도지사, 반도체 방류수 '상생 구상' 결실 - 인천일보",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339836",
+      "source": "인천일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261220037700083?section=international/china",
       "source": "연합뉴스",
       "score": 2.0,
       "score_detail": {
@@ -1029,9 +1327,9 @@
       }
     },
     {
-      "title": "반도체 공장 화재 확산 막는 비금속 덕트 내화채움 기술 개발 - 환경포커스",
-      "url": "https://www.ecofocus.co.kr/news/article.html?no=74430",
-      "source": "환경포커스",
+      "title": "반도체 '기흥 3라인'의 비극‥아이들도 아프다 - MBC 뉴스",
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001918_37004.html",
+      "source": "MBC 뉴스",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1060,9 +1358,9 @@
       }
     },
     {
-      "title": "앰코, 송도에 반도체 테스트동 준공 - 디일렉",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67093",
-      "source": "디일렉",
+      "title": "트럼프 대만산 반도체를 중국산으로 언급…대만 정부 이례적 반발 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095437",
+      "source": "전남일보|진일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1091,9 +1389,9 @@
       }
     },
     {
-      "title": "[집중인터뷰] 용인 반도체 송전선로…무엇이 문제인가? - KBS 뉴스",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8633231&ref=A",
-      "source": "KBS 뉴스",
+      "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발 - MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/world/article/10001891_36925.html",
+      "source": "MBC 뉴스",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1122,9 +1420,9 @@
       }
     },
     {
-      "title": "용인 반도체 방류수 협약, 평택은 빠졌다…하류 평택호는 누가 지키나 - OBC 뉴스",
-      "url": "https://www.theonetv.kr/news/articleView.html?idxno=257943",
-      "source": "OBC 뉴스",
+      "title": "\"역대급 돈잔치 벌였는데…\" 반도체 기업들 '먹구름' - 한국경제",
+      "url": "https://www.hankyung.com/article/2026122011387",
+      "source": "한국경제",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1153,9 +1451,9 @@
       }
     },
     {
-      "title": "인천시, 앰코테크놀로지코리아 송도에 반도체 테스트동 준공 - 일간투데이",
-      "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=811726",
-      "source": "일간투데이",
+      "title": "[사설] 반도체 방류수관리 상생협약 기대된다 - 인천일보",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339825",
+      "source": "인천일보",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1184,291 +1482,9 @@
       }
     },
     {
-      "title": "바이낸스, 금·은·반도체 선물 추가 - 디지털투데이",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723997",
-      "source": "디지털투데이",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "\"확 넓어진 호남권 반도체 산업단지\"...기존보다 1.75배 확장 - YTN",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612191117261228",
-      "source": "YTN",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "[미중 갈등] 러트닉 미 상무장관 중국 겨냥 ‘반도체 속에 GPS 기능 넣겠다’ - https://www.climatepol.com/",
-      "url": "https://www.climatepol.com/news/articleView.html?idxno=39517",
-      "source": "https://www.climatepol.com/",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "[한미정상회담] 미국 측 ‘무역적자’ 문제에 방점…청와대 “반도체·미국산 에너지 구매 등 폭넓게 논의” - 강원도민일보",
-      "url": "https://www.kado.net/news/articleView.html?idxno=2092524",
-      "source": "강원도민일보",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "추미애 “실질적 상생 성과 만들려 최선”⋯용인 반도체 방류수 수질 대폭 강화 - 국민일보",
-      "url": "https://www.kmib.co.kr/article/20261219500100",
-      "source": "국민일보",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "日 반도체, 확장서 '속도 조절'로…히로시마 팹 채용 절반으로 축소 - 전자신문",
-      "url": "https://www.etnews.com/20261218000457",
+      "title": "고위당정, 반도체 초과세수·정년연장·공공기관 이전 논의 - 전자신문",
+      "url": "https://www.etnews.com/20261220000097",
       "source": "전자신문",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체",
-            "팹"
-          ]
-        },
-        "title_hits": [
-          "팹",
-          "반도체"
-        ],
-        "summary_hits": [
-          "팹",
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해” 증권가가 주목한 것은 - 서울경제",
-      "url": "https://www.sedaily.com/article/20128781",
-      "source": "서울경제",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "용인 반도체, 충주댐이라는 수자원 기반 - 광교신문",
-      "url": "https://www.kgnews.net/news/articleView.html?idxno=436579",
-      "source": "광교신문",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "모건스탠리 수석이코노미스트 “반도체 슈퍼사이클, 2028년까지 갈 것” - 부산일보",
-      "url": "https://www.busan.com/view/busan/view.php?code=2026121912042957810",
-      "source": "부산일보",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "전남광주, 기획예산처에 반도체 등 미래 성장사업 지원 논의 - www.newsinjn.com",
-      "url": "http://www.newsinjn.com/news/articleView.html?idxno=121206",
-      "source": "www.newsinjn.com",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1499,18 +1515,18 @@
   ],
   "extract_failed": [
     {
-      "title": "마이크론 주가 6% 하락에도 AI 메모리 투자 확대 - 재경일보",
-      "url": "https://news.jkn.co.kr/post/1178463",
-      "source": "재경일보",
-      "score": 15.0,
+      "title": "TSMC Pledges Guaranteed Automotive-Grade Capacity, to Launch 3nm Automotive Process Cooperation Next Year - BigGo Finance",
+      "url": "https://finance.biggo.com/news/f8fc9876-7467-4f3f-bba4-90ca2deb40ae",
+      "source": "BigGo Finance",
+      "score": 18.0,
       "reason": "fetch_fail"
     },
     {
-      "title": "에프에스티 임직원이 EUV 인프라 장비 첫 해외 출하를 기념했다.(사진=FST) - 전자신문",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXR3bThUNHFiVkdUUTR0WjBHSmFBalgwVEVsL1pRcmJLa0dUVFhGbDBQTTJmR0xiNTZCcm9JL2ZqaWtMOWFmT082NERlRkcvampZYnFzZTJaTzhTdjBqRnM3Q3pkY2NQQms3c3JBaTZNR0pUbnY0M3RuY0swcTY4bVdaZkY0cE8rVm04ZzhaMUZBeE94TGZRQ0ozV01TNU1kRTVidTBaMlprb2tGbHZFRnFVMG85b2FmRU5IMUFlZCtlb2lVcVg3MURrTjRlTFFCMHd0QjJiMU9wNng3TUx4azY5ak9OMmt6ZCtUcWVlR2pVWUdBYjA1dzUrSVhxL0NnMEpMREN2b3pDcUJVZGZTWm90cnJESDJvdldRTXZ4ZU5SbnQrcnlBd1pyZHcycUJvMHZuamZtUmx6enVYbDBGQVdFWWU3bVNhREVZOE5nRlF0dWg2V2l3K2REcFNMZSszZjI5UFA0SVZJdWVPWnB6b3JKUT0",
-      "source": "전자신문",
-      "score": 13.0,
-      "reason": "no_body"
+      "title": "Micron's $25 Billion New York HBM Plant Opens New Front for Korean Chip Equipment Makers - BigGo Finance",
+      "url": "https://finance.biggo.com/news/fcdbe39e-bef7-4e73-a597-9b5f13e4284c",
+      "source": "BigGo Finance",
+      "score": 10.0,
+      "reason": "fetch_fail"
     }
   ]
 }
