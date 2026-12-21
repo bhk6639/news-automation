@@ -1,0 +1,1587 @@
+{
+  "generated_at": "2026-12-22T03:09:54.919761+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-22",
+  "stats": {
+    "collected_total": 436,
+    "after_resolve": 427,
+    "after_time_filter": 329,
+    "after_dedup": 321,
+    "after_score_filter": 15,
+    "extracted_success": 14,
+    "extracted_failed": 1
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "TSMC(2330 TW), 엔비디아 등 요청에 3D D램 생산 검토설…“범용 메모리 진출 아냐” - 알파경제",
+      "date": "2026-12-21",
+      "source": "알파경제",
+      "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=204812",
+      "summary": "TSMC(2330 TW), 엔비디아 등 요청에 3D D램 생산 검토설…“범용 메모리 진출 아냐” 알파경제",
+      "body": "[알파경제 = (상하이) 이금수 특파원] 세계 최대 파운드리업체 TSMC가 로직 반도체와 3차원(3D) 적층 D램(DRAM)을 통합하는 생산 방안을 검토하는 것으로 전해졌다.\n21일 둥팡차이푸에 따르면 엔비디아(NVIDIA) 등 주요 고객사는 TSMC에 3D D램 생산 가능성을 검토해 달라고 요청한 것으로 전해졌다. TSMC의 검토 방향은 메모리를 단독 생산·판매하기보다 로직 반도체와 3D 메모리를 통합하는 방식에 초점이 맞춰진 것으로 알려졌다.\nTSMC는 이달 중순 유럽에서 열린 오픈이노베이션플랫폼(OIP) 행사에서 관련 기술 로드맵을 공개했다. SoIC 3D 적층 기술을 활용해 로직 반도체 위에 D램과 정적램(SRAM)을 직접 쌓는 기술을 개발할 계획이다.\n회사 측은 2029년 단일 시스템인패키지(SiP)에 적용되는 고대역폭메모리(HBM)의 총대역폭을 2024년의 34배 수준으로 높일 계획이다. 3D 적층 D램과 SRAM의 대역폭도 각각 115배와 830배 수준으로 확대한다는 목표를 제시했다.\n보도는 TSMC의 최근 연구개발과 특허 동향을 근거로 회사가 딥트렌치 커패시터 공정보다 수직 적층과 무커패시터 구조에 주력하고 있다고 분석했다. 로직 반도체 공정과",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "TSMC",
+            "엔비디아"
+          ],
+          "product": [
+            "DRAM",
+            "메모리"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "TSMC",
+          "엔비디아",
+          "메모리",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "TSMC",
+          "엔비디아",
+          "메모리",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "NVIDIA and Others Reportedly Ask TSMC to Consider Making 3D DRAM, Hinting at a Shift in AI Chip Manufacturing - XenoSpectrum",
+      "date": "2026-12-21",
+      "source": "XenoSpectrum",
+      "url": "https://xenospectrum.com/en/tsmc-3d-dram-foundry/",
+      "summary": "NVIDIA and Others Reportedly Ask TSMC to Consider Making 3D DRAM, Hinting at a Shift in AI Chip Manufacturing XenoSpectrum",
+      "body": "Taiwanese newspaper Commercial Times (工商時報) reported on December 21 that NVIDIA and others have asked TSMC to consider producing 3D DRAM. According to industry sources, an idea has emerged under which TSMC would take on contract manufacturing of customer-designed 3D DRAM and integrate it with compute chips.\nTSMC already makes the bottom-layer logic chip that handles external data transfer in SK hynix's high-bandwidth memory HBM4. If the idea is realized, AI chip designers would be able to outsource to TSMC even the manufacture of the \"memory array,\" in which large numbers of memory cells that store data are lined up. However, no specific order has been confirmed.\nThat TSMC is weighing 3D DRAM manufacturing was also reported by the US outlet The Information on November 6, citing two people with direct knowledge of the matter. At the time, TSMC told the publication that it would focus on its pure-play foundry business of contract-manufacturing customers' chips.\nIn HBM4, TSMC makes the bo",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Nvidia",
+            "TSMC"
+          ],
+          "product": [
+            "AI반도체",
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "Nvidia",
+          "TSMC",
+          "AI반도체",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "Nvidia",
+          "TSMC",
+          "AI반도체",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[반도체포커스] '돈 되는 메모리' 눈독 들이는 파운드리…3D D램부터 맞붙나 - 이코노미트리뷴",
+      "date": "2026-12-21",
+      "source": "이코노미트리뷴",
+      "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904736",
+      "summary": "[반도체포커스] '돈 되는 메모리' 눈독 들이는 파운드리…3D D램부터 맞붙나 이코노미트리뷴",
+      "body": "[이코노미트리뷴 = 김용현 기자] 인공지능(AI) 반도체 시장의 성장과 함께 고부가가치 메모리 시장을 둘러싼 경쟁이 메모리 3사에서 파운드리 업계로 확산할 조짐을 보이고 있다.\n기존 고대역폭메모리(HBM)처럼 연산 칩 옆에 메모리를 배치하는 대신 연산 칩 위에 메모리를 직접 수직 적층하는 차세대 기술이 부상하면서 로직과 메모리로 구분돼 온 반도체 산업의 경계가 허물어질 가능성이 제기된다.\n삼성전자는 이러한 구조의 차세대 메모리를 'zHBM'으로 명명했으며, SK하이닉스도 로직 칩 위에 D램을 직접 적층하는 기술(3D Stacked DRAM-on-Logic)을 개발하고 있다.\n두 회사가 별도로 개발 중인 3D 셀 D램은 개별 D램 칩 내부의 메모리 셀을 수직으로 쌓아 집적도를 높이는 기술로 별도의 기술이며, 이들 기술은 D램과 연산 칩 자체를 수직으로 연결해 데이터 전송 속도와 전력효율을 높이는 것이 핵심이다.\n◇ TSMC, 3D D램·S램 기술 로드맵 공개…'메모리 파운드리' 사업 모델 부상\n21일 대만 공상시보에 따르면 세계 최대 파운드리 업체인 TSMC는 엔비디아 등 주요 고객사의 요청에 따라 3차원(3D) D램 생산을 검토하고 있는 것으로 전해졌다.\n앞",
+      "score": 7.14,
+      "score_raw": 20.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM",
+            "메모리"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": [
+            "반도체",
+            "파운드리"
+          ]
+        },
+        "title_hits": [
+          "메모리",
+          "DRAM",
+          "수직D램",
+          "파운드리",
+          "반도체"
+        ],
+        "summary_hits": [
+          "메모리",
+          "DRAM",
+          "수직D램",
+          "파운드리",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips - Wccftech",
+      "date": "2026-12-21",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/tsmc-soic-3d-packaging-memory-foundry-ai-chips/",
+      "summary": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips Wccftech",
+      "body": "- 0-20%: Unlikely - Lacks credible sources\n- 21-40%: Questionable - Some concerns remain\n- 41-60%: Plausible - Reasonable evidence\n- 61-80%: Probable - Strong evidence\n- 81-100%: Highly Likely - Multiple reliable sources\n55%\nPlausible\nDespite TSMC publicly maintaining that it will remain a pure wafer foundry and stay out of standard memory manufacturing, the foundry giant could be brewing something legendary behind closed doors. The latest report claims that accelerating demands from major AI customers like NVIDIA are pushing the Taiwanese wafer manufacturer toward an entirely new business model where, instead of building standalone RAM modules to compete with Samsung, SK hynix, and Micron, TSMC is reportedly evaluating a memory foundry approach.\nCustomers will handle the memory architecture design, while TSMC uses its SoIC 3D stacking technology to manufacture and integrate custom memory directly onto AI logic dies\nThe challenge right now is that traditional on-chip SRAM has hit hard ",
+      "score": 6.61,
+      "score_raw": 18.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 5.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "TSMC"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "SoIC"
+          ],
+          "event": [],
+          "domain": [
+            "foundry"
+          ]
+        },
+        "title_hits": [
+          "TSMC",
+          "DRAM",
+          "SoIC",
+          "foundry"
+        ],
+        "summary_hits": [
+          "TSMC",
+          "DRAM",
+          "SoIC",
+          "foundry"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "TSMC to Invest $22.6 Billion in Texas 2nm Chip Plant - International Business Times",
+      "date": "2026-12-21",
+      "source": "International Business Times",
+      "url": "https://mx.ibtimes.com/tsmc-22-billion-texas-2nm-plant-7888",
+      "summary": "TSMC to Invest $22.6 Billion in Texas 2nm Chip Plant International Business Times",
+      "body": "Taiwan Semiconductor Manufacturing Co. (TSMC) announced on Dec. 17 that it plans to build and operate an advanced semiconductor wafer plant using 2nm technology in Brazos County, Texas, with an estimated investment of about $22.6 billion. The move will further expand the company’s US manufacturing footprint. TSMC Chairman and CEO C.C. Wei said the investment responds to strong structural global demand for advanced chips and continued growth in customer product demand. (Central News Agency report)\nUnder TSMC’s preliminary plans, the Texas plant will directly create more than 2,000 highly skilled technology jobs and generate additional employment through construction and related industries. TSMC has begun acquiring land in the area and started off-site work, including ordering customized equipment and long-lead items for plant infrastructure from suppliers.\nThe Texas state government said the investment would receive support through programs including the Texas Enterprise Fund and the Te",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "TSMC"
+          ],
+          "product": [],
+          "tech": [
+            "노드"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "TSMC",
+          "노드"
+        ],
+        "summary_hits": [
+          "TSMC",
+          "노드"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools - Wccftech",
+      "date": "2026-12-21",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
+      "summary": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools Wccftech",
+      "body": "China’s HBM manufacturers like CXMT were already facing difficulties in producing acceptable DRAM yields, and the latest decision from the U.S. is positioned to push its technological nemesis into a corner. On December 20, the U.S. Senate unanimously passed the Export Controls Modernization Act of 2026 (S.6088), a bipartisan package that folds in the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The legislation targets cutting-edge tools Chinese chipmakers need to manufacture their in-house next-generation memory at scale.\nUnable to stop China’s self-sufficiency momentum, the U.S. goes directly after the source of the country’s ambitions; TSV, TC bonders, and hybrid bonding equipment to face tighter controls\nFor years, U.S. semiconductor restrictions focused primarily on front-end wafer fabrication tools such as EUV and DUV machinery. The MATCH Act takes it one step further. Since China cannot obtain HBM shipments through traditional means like other customers,",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "TSV",
+            "하이브리드본딩"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "HBM",
+          "DRAM",
+          "TSV",
+          "하이브리드본딩"
+        ],
+        "summary_hits": [
+          "HBM",
+          "DRAM",
+          "TSV",
+          "하이브리드본딩"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수혜 주목 - 톱스타뉴스",
+      "date": "2026-12-21",
+      "source": "톱스타뉴스",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306284",
+      "summary": "삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수혜 주목 톱스타뉴스",
+      "body": "카운터포인트, 내년 HBM 출하량 삼성전자 40%·SK하이닉스 37% 전망\n전체 시장 24.3% 초과 성장하면 SK하이닉스도 출하량 증가 가능\nHBM4 베이스다이 수요 확대…삼성전자 파운드리 실적 개선 기대\n(톱스타뉴스 김윤교 기자) 삼성전자 HBM 출하량 점유율이 내년 40%에 이를 전망이다.\nSK하이닉스는 37%로 밀리지만 시장 확대에 따른 성장 여지가 있다.\n시장조사업체 카운터포인트리서치가 21일 발표한 전망에 따르면 2027년 글로벌 고대역폭메모리(HBM) 출하량 점유율은 삼성전자 40%, SK하이닉스 37%, 마이크론 23%로 예상된다.\n올해 예상 점유율은 SK하이닉스 46%, 삼성전자 31%, 마이크론 22%다. 삼성전자가 내년 점유율을 9%포인트 끌어올리는 동안 SK하이닉스는 9%포인트 하락할 것으로 전망됐다. 양사의 점유율 격차가 1년 사이 18%포인트 변화하는 셈이다.\n삼성전자의 HBM 경쟁력 회복은 이미 매출 점유율에서도 나타나고 있다. 카운터포인트리서치에 따르면 올해 1분기 HBM 매출 점유율은 SK하이닉스 58%, 삼성전자 21%였으나 3분기에는 각각 44%, 35%로 격차가 좁혀졌다.\n1분기 37%포인트였던 양사의 매출 점유율 격차가 ",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": [
+            "파운드리"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율",
+          "파운드리"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율",
+          "파운드리"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK, 240조 美 투자에도…메모리 전공정까지 압박하나 - 이데일리",
+      "date": "2026-12-21",
+      "source": "이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03519446645680816&mediaCodeNo=257",
+      "summary": "삼성·SK, 240조 美 투자에도…메모리 전공정까지 압박하나 이데일리",
+      "body": "[이데일리 김소연 최오현 기자] 간밤 미국 상원이 처리한 반도체 수출통제법에서는 미국 정부와 의회의 K반도체 압박이 다시 한 번 드러났다. 미국이 중국의 첨단 반도체 생산능력 확대에 제동을 거는 동시에 자국 내 생산시설 유치에 속도를 내면서 삼성전자와 SK하이닉스의 투자 셉법이 복잡해졌다. 미국의 통상 압박이 국내 기업들의 투자 규모는 물론 생산 거점까지 좌우하는 모양새다.\n中 낸드 생산 비중 최대 45%…장비 반입 허가 ‘촉각’\n미국 상원이 20일(현지시간) 만장일치로 통과시킨 반도체 수출통제 법안은 중국 등 우려국에 첨단 인공지능(AI) 반도체 수출을 제한하고 제3국을 통한 우회 유출을 차단하는 게 골자다. 중국의 핵심 반도체 제조장비 확보를 막는 ‘매치법’과 미국 기업의 AI 모델에서 기술적 역량을 추출하는 ‘증류’를 차단하는 조항도 담겼다.\n중국은 삼성전자와 SK하이닉스의 주요 판매처이자 생산기지다. 미국의 수출 규제로 고대역폭메모리(HBM)의 대중 수출이 제한된 상황에서도 두 회사의 중국 매출은 가파르게 늘고 있다.\n올해 3분기 누적 삼성전자의 대중 수출액은 158조2787억원으로 전년 동기 대비 221.7% 급증했다. 별도 기준 전체 매출의 36.",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "공정"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "메모리",
+          "투자",
+          "공정"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "메모리",
+          "투자",
+          "공정"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund",
+      "date": "2026-12-22",
+      "source": "I/O Fund",
+      "url": "https://io-fund.com/ai-stocks/tsmc-cowos-packaging-ai-chip-bottleneck",
+      "summary": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? I/O Fund",
+      "body": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck?\nWritten by\nI/O Fund Editorial Team\nResearch Team\nPublished: December 21, 2026\nLast Updated: December 21, 2026\nKey Points\n- CoWoS, short for Chip-on-Wafer-on-Substrate, is TSMC's chip packaging technology that places an AI processor and its high-bandwidth memory side by side on a thin layer called an interposer.\n- Institutional investors cited by Economic Daily News estimate TSMC's CoWoS capacity at 120,000 to 140,000 wafers a month in 2026, with the supply-demand gap narrowing from about 20% to about 10% by end-2026.\n- New capacity is coming from outside TSMC. Nvidia is funding SPIL to triple its Nvidia-dedicated packaging capacity by mid-2029, and Microsoft became the first company to publicly commit to Intel's EMIB packaging in November.\nOn this page\nCoWoS is TSMC’s technology for packaging an AI processor together with its memory, and has been one of the main bottlenecks in the supply of AI chips since 2022. Producing",
+      "score": 5.89,
+      "score_raw": 16.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 5.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "TSMC"
+          ],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [
+            "CoWoS"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "TSMC",
+          "AI반도체",
+          "CoWoS"
+        ],
+        "summary_hits": [
+          "TSMC",
+          "AI반도체",
+          "CoWoS"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 전망…점유율 40% - 전자신문",
+      "date": "2026-12-21",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261221000234",
+      "summary": "삼성전자, 내년 HBM 출하량 1위 전망…점유율 40% 전자신문",
+      "body": "삼성전자가 내년 고대역폭 메모리(HBM) 시장에서 SK하이닉스를 제치고 출하량 1위 자리에 오를 것이라는 전망이 나왔다.\n카운터포인트리서치에 따르면 삼성전자의 HBM(고대역폭메모리) 출하량 점유율이 2027년 40%로 SK하이닉스(37%)를 제치고 1위에 오를 전망이다. 2026년에는 SK하이닉스가 46%로 1위, 삼성전자가 31%로 2위일 것으로 예상된다.\n마이크론은 2026년 22%에서 2027년 23%로 소폭 오를 것으로 보인다. 삼성전자는 1년 새 점유율이 9%포인트 오르고, SK하이닉스는 9%포인트 내려갈 전망이다.\nHBM4 경쟁도 치열해지고 있다. 2026년 3분기에는 SK하이닉스, 삼성전자, 마이크론 3사 모두 본격적으로 HBM4 매출이 나오기 시작했으며, 2027년부터는 HBM4가 각 사 매출에서 두 자릿수 비중을 차지할 것으로 전망된다.\n황민성 카운터포인트리서치 디렉터는 “미국의 대중국 GPU 규제로 HBM에 대한 중국 수요 둔화 우려가 있다. 중국이 HBM을 자체 생산하려면 많은 범용 D램 캐파를 투입하거나, 여의치 않을 경우 많은 범용 D램 자체를 AI에 사용할 수밖에 없다”며 “HBM 공급은 수요에 크게 못 미쳐 D램 수급 불균형은 지속",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나 - 매일일보",
+      "date": "2026-12-21",
+      "source": "매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033699",
+      "summary": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나 매일일보",
+      "body": "매일일보 = 안종열 기자 | SK하이닉스가 주도해 온 고대역폭메모리(HBM) 시장의 판도가 내년 바뀔 수 있다는 분석이 나왔다.\n21일 시장조사업체 카운터포인트리서치는 삼성전자의 내년 HBM 출하량 점유율이 올해보다 9%포인트 상승한 40%에 이를 것으로 내다봤다.\n반면 SK하이닉스는 46%에서 37%로 하락하고 마이크론은 22%에서 23%로 소폭 상승할 것으로 예상했다.\n차세대 제품인 HBM4의 판매 확대도 시장 경쟁에 변수로 작용할 전망이다.\n메모리 3사 모두 올해 3분기부터 HBM4 매출이 본격화한 가운데 내년에는 각사 매출에서 HBM4가 차지하는 비중이 두 자릿수에 이를 것으로 관측됐다.",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월” - Chosunbiz",
+      "date": "2026-12-21",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/21/PMRPWFN3SZCDJBYAQV7Q5QYO5I/",
+      "summary": "“삼성전자, 내년 HBM 출하량 1위 전망… 점유율 40%로 SK하이닉스 추월” Chosunbiz",
+      "body": "삼성전자가 내년 글로벌 고대역폭메모리(HBM) 시장에서 출하량 기준으로 SK하이닉스를 제치고 1위에 오를 것이란 전망이 나왔다. 6세대 HBM(HBM4) 출하가 본격화하면서 시장 경쟁 구도에도 변화가 나타날 것이란 분석이다.\n시장조사업체 카운터포인트리서치는 삼성전자의 내년 HBM 출하량 점유율이 40%에 달해 SK하이닉스(37%)를 앞설 것으로 전망한다고 21일 밝혔다.\n올해 HBM 출하량 점유율은 SK하이닉스가 46%로 가장 높고, 삼성전자(31%)와 마이크론(22%)이 뒤를 이을 것으로 예상했다. 삼성전자와 SK하이닉스의 점유율 격차가 올해 15%포인트에 달하지만 내년에는 삼성전자가 오히려 3%포인트 앞설 것이란 전망이다. 마이크론은 내년 점유율이 23%로 소폭 상승해 3위를 유지할 것으로 내다봤다.\n삼성전자와 SK하이닉스의 HBM 매출액 기준 점유율 격차도 좁혀지고 있다. 카운터포인트리서치에 따르면 올해 3분기 SK하이닉스와 삼성전자의 HBM 매출액 기준 점유율은 각각 44%, 35%로 집계됐다. 지난해 3분기 33%포인트에 달했던 양사의 격차는 1년 만에 9%포인트로 줄었다. 마이크론의 점유율은 21%로 전년 동기와 같았다.\n카운터포인트리서치는 올해 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"삼성전자, 내년 HBM 출하 점유율 40%로 1위 전망\" - 디일렉",
+      "date": "2026-12-21",
+      "source": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67157",
+      "summary": "\"삼성전자, 내년 HBM 출하 점유율 40%로 1위 전망\" 디일렉",
+      "body": "삼성전자가 내년 SK하이닉스를 제치고 고대역폭메모리(HBM) 출하량 선두를 차지할 것이라는 전망이 나왔다. 6세대 HBM4 공급이 본격화하면서 삼성전자의 HBM 점유율이 상승하고 있다는 점을 감안한 예측인 것으로 보인다.\n21일 시장조사업체 카운터포인트리서치는 내년 삼성전자의 HBM 출하량 점유율이 40%로 SK하이닉스(37%)를 앞설 것으로 전망했다. 마이크론은 전체 시장의 23%를 차지할 것으로 예상했다.\n내년 삼성전자의 점유율은 올해 대비 9%p 상승하고 SK하이닉스는 9%p 하락한다. 양사 점유율 격차는 내년 삼성전자가 3%p 앞서는 것으로 역전된다. 올해는 SK하이닉스가 15%p 앞섰다.\n올해까지는 SK하이닉스가 46%로 HBM 점유율 1위를 수성할 예정이다. 삼성전자가 31%, 마이크론이 22%를 차지할 것으로 관측됐다.\nHBM4 시장 경쟁은 이미 시작됐다. 카운터포인트리서치는 올해 3분기 삼성전자와 SK하이닉스, 마이크론 모두 유의미한 규모의 HBM4 매출을 올리기 시작했다고 분석했다. 내년 HBM4가 메모리 3사의 매출에서 각각 두 자릿수 비중을 차지할 것으로 봤다.\nHBM 공급 부족에 따른 D램 수급 불균형은 지속될 전망이다.\n황민성 카운터포",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "카운터포인트 \"삼성전자, 내년 HBM 점유율 1위…SK하이닉스는 3p 차이로 자리바꿈\" - 뉴스웍스",
+      "date": "2026-12-21",
+      "source": "뉴스웍스",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907566",
+      "summary": "카운터포인트 \"삼성전자, 내년 HBM 점유율 1위…SK하이닉스는 3p 차이로 자리바꿈\" 뉴스웍스",
+      "body": "[뉴스웍스=채윤정 기자] 삼성전자의 내년도 고대역폭메모리(HBM) 출하량 점유율이 40%로 상승해 1위에 오를 것이란 전망이 나왔다. SK하이닉스는 46%에서 37%로 하락하며 2위로 내려갈 것으로 예상됐다.\n21일 시장조사업체 카운터포인트리서치는 삼성전자의 2027년 HBM 출하량 점유율은 올해(31%) 대비 9%포인트 상승한 40%를 기록할 것으로 분석했다.\n이어 SK하이닉스는 올해(46%) 대비 9%포인트 하락한 37%로 2위를 차지할 것으로 전망했다. SK하이닉스는 올해 삼성전자보다 15%포인트 앞선 점유율로 1위를 차지할 것으로 관측된다. 마이크론은 올해 22%에서 내년 23%로 소폭 오를 것으로 예상됐다.\nHBM4 경쟁도 치열해질 전망이다. 2026년 3분기 SK하이닉스, 삼성전자, 마이크론 3사 모두 본격적으로 HBM4 매출을 거두기 시작했다. 내년부터는 HBM4가 각 사 매출에서 두 자릿수 비중을 차지할 것으로 예상된다.\n황민성 카운터포인트리서치 디렉터는 \"미국의 대중국 그래픽처리장치(GPU) 규제로 HBM에 대한 중국 수요 둔화 우려가 있다\"며 \"중국이 HBM을 자체 생산하려면 많은 범용 D램 생산 능력을 투입하거나, 여의치 않을 경우 많은 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [],
+          "event": [
+            "시장점유율"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "하이닉스",
+          "HBM",
+          "시장점유율"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "아메리카 비즈니스 포럼, 마이애미에서 폐막… 트럼프의 투자, 밀레이의 자유, 베센트의 성장, 샤키라의 콜롬비아 33개 학교 건립 약속 조명",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344387",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 3.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "투자"
+        ],
+        "summary_hits": [],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Apple reworked its chip design for faster memory. Qualcomm reportedly won't follow suit for 2027 phones. - Digital Trends",
+      "url": "https://www.digitaltrends.com/phones/apple-reworked-its-chip-design-for-faster-memory-qualcomm-reportedly-wont-follow-suit-for-2027-phones/",
+      "source": "Digital Trends",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "퀄컴"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "퀄컴"
+        ],
+        "summary_hits": [
+          "퀄컴"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Broadcom Guides for $38.7 Billion in Fiscal First-Quarter Revenue - www.tokenpost.com",
+      "url": "https://www.tokenpost.com/news/business/79472",
+      "source": "www.tokenpost.com",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "브로드컴"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "브로드컴"
+        ],
+        "summary_hits": [
+          "브로드컴"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\" - 조세금융신문",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209977",
+      "source": "조세금융신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "영광군, 반도체·미래차·에너지로 새 산업지도 그린다 - 에너지경제신문",
+      "url": "http://www.ekn.kr/web/view.php?key=20261221021226328",
+      "source": "에너지경제신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "12월 중순 수출액 789억달러 '역대최대'…반도체 237.3%↑ - 머니투데이",
+      "url": "https://www.mt.co.kr/economy/2026/12/21/2026122108302544830",
+      "source": "머니투데이",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "월가, 오픈AI에 반도체 담보 대출 기간 단축 요구 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/22/ENGXKJV675CXTOR6BW5FCJ56HM/",
+      "source": "조선일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "美 상원 반도체 수출통제법 통과에 中 강력 반발 - 아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008922",
+      "source": "아시아투데이",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "음성군의회, 반도체클러스터 지정 건의문 채택 - 뉴데일리 충청세종",
+      "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150388.html",
+      "source": "뉴데일리 충청세종",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[알고보니] 대한민국은 왜 반도체 강국이 됐을까? - 강릉뉴스",
+      "url": "https://www.gangneungnews.kr/news/articleView.html?idxno=71238",
+      "source": "강릉뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 최적화 맡겼더니 결혼 준비…오픈AI, 에이전트 테스트 중단 - 전자신문",
+      "url": "https://www.etnews.com/20261221000417",
+      "source": "전자신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원 - 연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261221130000002",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 장비 중국 반입 문턱 높이고, 통제 목록 확대…한국 ‘불똥’ - 경향신문",
+      "url": "https://www.khan.co.kr/article/202612212057005",
+      "source": "경향신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[亞증시-종합] 일제히 상승…美 반도체 규제 우려에도 정책 기대 - 연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450668",
+      "source": "연합인포맥스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "싱가포르 \"美반도체 안보 이해\"…메가스피드 재조사 착수 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221104000009",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통과 - 매일경제",
+      "url": "https://www.mk.co.kr/news/world/12239743",
+      "source": "매일경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "최원 어보브반도체 대표, 9개월 만에 무보수 벗어났다 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67158",
+      "source": "디일렉",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "뉴욕증시 프리뷰, 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대 - 뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261221001201",
+      "source": "뉴스핌",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "영광군, 반도체·미래차·에너지로 새로운 산업지도 그린다 - 세계환경신문",
+      "url": "https://www.e-newsp.com/news/article.html?no=94757",
+      "source": "세계환경신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 호황 이후는…정부, 한국 경제 새 성장 동력 모색 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221101300002",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "TSMC Launches 3D DRAM Evaluation at Nvidia's Request — Will Memory Be Stacked Directly on AI Chips? - BigGo Finance",
+      "url": "https://finance.biggo.com/news/eb8fd318-42b3-40a9-9169-9c8df86d0809",
+      "source": "BigGo Finance",
+      "score": 23.0,
+      "reason": "fetch_fail"
+    }
+  ]
+}
