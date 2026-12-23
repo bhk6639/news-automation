@@ -1,0 +1,1546 @@
+{
+  "generated_at": "2026-12-24T03:09:00.629745+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-24",
+  "stats": {
+    "collected_total": 440,
+    "after_resolve": 430,
+    "after_time_filter": 340,
+    "after_dedup": 339,
+    "after_score_filter": 15,
+    "extracted_success": 15,
+    "extracted_failed": 0
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "SK하이닉스, 7년 주력 128단 낸드 '퇴출'…AI eSSD 올인 - 한국신용신문",
+      "date": "2026-12-23",
+      "source": "한국신용신문",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34137",
+      "summary": "SK하이닉스, 7년 주력 128단 낸드 '퇴출'…AI eSSD 올인 한국신용신문",
+      "body": "- 입력 2026.12.23 15:19\n- 수정 2026.12.23 15:30\n- 日本語版\n128단 낸드플래시 신규 웨이퍼 투입 전면 중단\n범용 제품 공급과잉 선제 대응…단종 수순 돌입\n빈자리는 AI 데이터센터용 고용량 eSSD로 대체\nSK하이닉스가 구형 128단 낸드플래시 생산라인의 신규 웨이퍼 투입을 전면 중단하며 단계적 단종 수순에 들어갔다. 범용 메모리 시장의 공급 과잉 우려를 사전 차단하고, 확보한 생산 능력을 인공지능(AI) 데이터센터용 고부가가치 기업용 솔리드스테이트드라이브(eSSD)로 돌려 수익성을 극대화하는 전략이다.\n22일(현지시간) 대만 IT 전문 매체 디지타임스에 따르면 SK하이닉스는 최근 128단 낸드플래시 생산라인에 새로운 웨이퍼 투입을 중단했다. 2019년 무렵 양산을 시작해 약 7년간 회사의 주력 제품 역할을 해온 128단 낸드 세대의 공식적인 퇴출 작업이 시작된 것이다.\n이번 조치의 주된 배경은 범용 낸드 시장에 감도는 공급 과잉(Glut) 우려다. PC와 스마트폰 등 전통적인 IT 기기 수요가 정체된 상황에서 구형 128단 제품의 생산을 유지하는 것은 재고 부담과 단가 하락으로 이어진다. 신규 웨이퍼 투입 중단은 사실상의 공급",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "낸드"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "낸드",
+          "단수"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "낸드",
+          "단수"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아-AMD, 데이터센터용 CXL 메모리 협력 모색 - FETV",
+      "date": "2026-12-23",
+      "source": "FETV",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315889",
+      "summary": "파네시아-AMD, 데이터센터용 CXL 메모리 협력 모색 FETV",
+      "body": "[FETV=정일주 기자] 파네시아와 AMD가 손잡고 차세대 인공지능(AI) 데이터센터의 메모리 확장 기술 협력 방안을 모색한다고 23일 밝혔다.\n양사는 AMD의 서버용 중앙처리장치(CPU) 제품군 에픽 프로세서와 파네시아의 'PCIe(Peripheral Component Interconnect Express) 6.4-CXL(Compute Express Link) 3.2' 퓨전 스위치를 포함한 여러 협력 기회를 지속 논의할 계획이다.\nPCIe는 PC와 서버를 포함한 연산장치의 주변 부품 상호연결(인터커넥트) 표준 규격이다. CXL은 서로 다른 연산장치를 고속 연결하는 인터커넥트 규격이다. 메모리를 필요에 따라 유연하게 늘릴 수 있다. PCIe 규격 기반으로 만들어졌지만 데이터 전송 방식(프로토콜)은 서로 다르다. 스위치는 두 인터커넥트 규격을 이어주는 징검다리 역할이다.\n기존 CXL 규격은 메모리 확장이 서버 한 대 수준으로 국한됐다. 반면 파네시아의 스위치를 사용하면 여러 서버 랙(Rack) 규모로 확대할 수 있다. 거대한 공유 메모리 공간(메모리 풀)을 각 랙에 탑재된 CPU들이 자유롭게 이용하는 형태다. 해당 형태는 이더넷 등 별도의 통신장치를 거치지 않",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아, AMD와 CXL 메모리 확장 협력 - 디일렉",
+      "date": "2026-12-23",
+      "source": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67286",
+      "summary": "파네시아, AMD와 CXL 메모리 확장 협력 디일렉",
+      "body": "파네시아가 AMD와 여러 서버 랙이 하나의 대용량 메모리를 공유할 수 있는 인공지능(AI) 데이터센터 기술을 개발한다.\n파네시아는 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'와 AMD의 EPYC 서버 프로세서를 연계하는 협력 방안을 모색한다고 23일 밝혔다.\n핵심은 컴퓨트 익스프레스 링크(CXL) 기반 메모리 확장의 범위를 여러 서버 랙으로 넓히는 것이다. CXL은 중앙처리장치(CPU)와 메모리, 가속기 등을 고속으로 연결하는 개방형 인터페이스다. 서버에 장착된 메모리만 사용하는 기존 방식과 달리 외부 메모리를 추가하거나 여러 시스템이 메모리를 공유할 수 있다.\nAI 모델이 커질수록 서버가 처리해야 할 데이터와 필요한 메모리 용량도 늘어난다. 파네시아는 퓨전 스위치를 이용해 여러 랙에 있는 CPU가 하나의 대용량 CXL 메모리 풀을 공유하도록 할 계획이다.\n기존 CXL 메모리 확장은 주로 서버 한 대나 하나의 노드 안에서 이뤄졌다. 파네시아 퓨전 스위치는 CPU와 메모리 확장장치, 가속기를 연결해 이를 여러 랙 규모로 확장할 수 있도록 설계됐다.\n이 구조에서는 서로 다른 랙의 CPU가 네트워크를 거쳐 데이터를 주고받는 대신 공유 메모리에 직접 ",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아, AMD와 손잡고 AI 데이터센터 CXL 메모리 확장 시장 공략 - 전자신문",
+      "date": "2026-12-23",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261223000066",
+      "summary": "파네시아, AMD와 손잡고 AI 데이터센터 CXL 메모리 확장 시장 공략 전자신문",
+      "body": "인공지능(AI) 인프라용 링크 솔루션 개발기업 파네시아(대표 정명수)가 AMD와 손잡고 차세대 AI 데이터센터의 핵심 인프라인 CXL(Compute Express Link) 기반 메모리 확장 시장 공략에 나섰다.\n파네시아는 AMD와 AI 데이터센터 메모리 확장 기술을 중심으로 협력 기회를 모색한다고 밝혔다. 양사는 파네시아의 PCIe 6.4·CXL 3.2 퓨전 스위치와 AMD EPYC 프로세서를 연계한 다양한 기술 협력 및 사업 기회를 발굴할 계획이다.\nCXL은 CPU와 메모리, 가속기 등 컴퓨팅 장치 간 고속 연결을 지원하는 개방형 표준이다. AI 모델이 대형화되고 데이터 처리량이 급증하면서 기존 서버 메모리 용량 한계를 극복할 대안으로 주목받고 있다. 특히 필요한 메모리를 유연하게 확장하고 여러 연산 장치가 공유할 수 있다는 점에서 차세대 AI 데이터센터의 핵심 기술로 부상하고 있다.\n파네시아의 PCIe 6.4·CXL 3.2 퓨전 스위치는 CPU와 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 연결하는 핵심 솔루션이다. 기존 CXL 메모리 확장이 주로 개별 서버 노드 수준에 머물렀던 것과 달리, 여러 랙에 걸쳐 대규모 메모리 풀을 구성하고 ",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아-AMD, 데이터센터 CXL 메모리 확장 협력 - 지디넷코리아",
+      "date": "2026-12-23",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261223100214",
+      "summary": "파네시아-AMD, 데이터센터 CXL 메모리 확장 협력 지디넷코리아",
+      "body": "인공지능(AI) 인프라용 링크 솔루션 기업 파네시아가 AMD와 AI 데이터센터용 컴퓨트익스프레스링크(CXL) 기반 메모리 확장 기술을 확보한다. 양사는 파네시아 스위치 기술과 AMD 서버 프로세서를 결합해 AI 워크로드 메모리 수요 급증에 대응할 계획이다.\n파네시아는 AMD와 AI 데이터센터를 위한 CXL 기반 메모리 확장 분야에서 협력할 예정이라고 23일 밝혔다. 양사는 파네시아의 'PCIe 6.4-CXL 3.2 퓨전 스위치'와 AMD EPYC 프로세서를 아우르는 협력 기회를 모색한다.\n개방형 연결표준인 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있는 기술이다. AI 모델 규모가 커지면서 메모리 수요가 급증하자 업계에서 핵심 기술로 주목받고 있다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 중앙처리장치(CPU), 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 연결한다. 기존에 주로 노드 수준에 머물렀던 CXL 메모리 확장 범위를 여러 랙 단위로 넓혔다. 하나의 대용량 메모리 풀을 여러 랙에 걸쳐 구성하고, 각 랙의 CPU가 이를 자유롭게 공유할 수 있도록 지원다. 서로 다른 랙의 CPU가 네트워크를 거치지 않고 공유 메모리",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아, AMD와 CXL 기반 AI 데이터센터 메모리 확장 협력 - e4ds news",
+      "date": "2026-12-23",
+      "source": "e4ds news",
+      "url": "https://www.e4ds.com/sub_view.asp?idx=24452",
+      "summary": "파네시아, AMD와 CXL 기반 AI 데이터센터 메모리 확장 협력 e4ds news",
+      "body": "PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서 결합\nAI 인프라 링크 솔루션 기업 파네시아가 AMD와 손잡고 CXL(Compute Express Link) 기반 AI 데이터센터 메모리 확장에 나선다. 양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서를 연계해 대규모 AI 워크로드의 메모리 수요를 충족하는 방안을 함께 모색할 계획이다.\n파네시아는 23일 AMD와 AI 데이터센터용 CXL 기반 메모리 확장 협력 계획을 공식 발표했다.\n양사는 퓨전 스위치와 EPYC™ 프로세서를 아우르는 다양한 협력 기회를 지속적으로 검토해 나갈 방침이다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 현재 사전 배포 칩(pre-release silicon) 형태로 제공되고 있다.\n파네시아의 퓨전 스위치는 CPU·메모리 확장 장치·가속기 등 다양한 CXL·PCIe 장치를 연결하는 역할을 한다.\n기존에 노드 단위에 머물렀던 CXL 메모리 확장 범위를 멀티 랙 규모로 넓혀, 복수의 랙에 걸친 대용량 메모리 풀을 각 랙의 CPU가 공유할 수 있도록 한다고 파네시아는 설명했다.\n이 경우 서로 다른 랙에 위치한 CPU",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아·AMD, CXL 기반 메모리 확장 기술 고도화 ‘맞손’ - IT비즈뉴스",
+      "date": "2026-12-23",
+      "source": "IT비즈뉴스",
+      "url": "https://www.itbiznews.com/news/articleView.html?idxno=235643",
+      "summary": "파네시아·AMD, CXL 기반 메모리 확장 기술 고도화 ‘맞손’ IT비즈뉴스",
+      "body": "카이스트(KAIST) 교원창업기업 파네시아가 AMD와 컴퓨트익스프레스링크(CXL) 기반 메모리 확장 기술 고도화에 나선다고 23일 밝혔다.\n개방형 연결 표준인 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있게 해주는 기술로 인공지능(AI) 모델 규모가 커지면서 메모리 수요가 급증하자 최근 주목받고 있다.\n양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD의 에픽(EPYC) 프로세서를 아우르는 다양한 협력 기회를 모색할 계획이다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 CPU, 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 잇는 솔루션이다.\n주로 노드 수준에 머물렀던 CXL 메모리 확장의 범위를 넓혀 단일 대용량 메모리 풀을 여러 랙에 걸쳐 구성하고 각 랙의 CPU가 이를 자유롭게 공유할 수 있도록 해 공유 메모리 공간을 읽고 쓰는 것만으로 정보를 동기화하거나 공유할 수 있어 효율적인 통신이 가능해진다.\n특히 포트 기반 라우팅(Port-Based Routing, PBR)을 지원하면서 CPU·메모리·가속기 등의 장치를 각 응용에 가장 알맞은 토폴로지로 자유롭게 연결할 수 있어 통신 효율을 높일 수도 있다.\n이",
+      "score": 7.32,
+      "score_raw": 20.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아, AMD와 협력해 CXL 기반 AI 데이터센터 고도화 나선다",
+      "date": "2026-12-23",
+      "source": "KIPOST",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344431",
+      "summary": "AI 인프라용 링크 솔루션 업체인 파네시아(대표 정명수)는 AI 데이터센터를 위한 CXL(Compute Express Link) 기반 메모리 확장을 위해 AMD와 협력할 예정이라고 23일 밝혔다. 양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서를 아우르는 다양한 협력 기회를 지속적으로 모색해 나갈 계획이다. 개방형 연결 표준인 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있게 해주는 기술이다. AI 모델 규모가 커지면서 메모리 수요가 급증하자 최근 더욱 주목받고 있다. 파네시아의 PCI",
+      "body": "파네시아 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서를 아우르는 협력 모색\nAI 인프라용 링크 솔루션 업체인 파네시아(대표 정명수)는 AI 데이터센터를 위한 CXL(Compute Express Link) 기반 메모리 확장을 위해 AMD와 협력할 예정이라고 23일 밝혔다. 양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서를 아우르는 다양한 협력 기회를 지속적으로 모색해 나갈 계획이다.\n개방형 연결 표준인 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있게 해주는 기술이다. AI 모델 규모가 커지면서 메모리 수요가 급증하자 최근 더욱 주목받고 있다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 CPU, 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 잇는 다리 역할을 한다. 이 스위치는 그동안 주로 노드 수준에 머물렀던 CXL 메모리 확장의 범위를 넓혀, 하나의 대용량 메모리 풀을 여러 랙에 걸쳐 구성하고 각 랙의 CPU들이 이를 자유롭게 공유할 수 있게 한다. 그 결과 서로 다른 랙에 있는 CPU들은 더 이상 네트워크를 통해 데이터를 주고받을 필요가 없다. 대신 공유 ",
+      "score": 6.25,
+      "score_raw": 17.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 2.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "메모리",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아-AMD, CXL 기반 AI 데이터센터 고도화 위해 손잡는다 - Businesskorea",
+      "date": "2026-12-23",
+      "source": "Businesskorea",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284579",
+      "summary": "파네시아-AMD, CXL 기반 AI 데이터센터 고도화 위해 손잡는다 Businesskorea",
+      "body": "파네시아 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC™ 프로세서를 아우르는 협력 기회 지속 모색\n인공지능(AI) 모델의 급격한 대형화로 메모리 수요가 폭증하는 가운데, 국내 기업 파네시아가 글로벌 반도체 기업 AMD와 손잡고 차세대 메모리 연결 표준인 CXL(Compute Express Link) 기반의 데이터센터 혁신을 추진한다.\nAI 인프라용 링크 솔루션 개발사 파네시아는 AI 데이터센터의 메모리 확장을 위해 AMD와 협력한다고 23일 밝혔다. 이번 협력은 파네시아가 보유한 PCIe 6.4-CXL 3.2 퓨전 스위치 기술과 AMD의 서버용 프로세서인 에픽(EPYC™) 시리즈를 결합해 차세대 컴퓨팅 인프라의 효율성을 극대화하는 것이 핵심이다.\n파네시아의 퓨전 스위치는 CPU와 메모리 확장 장치, 가속기 등 다양한 장치를 연결하는 가교 역할을 수행한다. 기존에는 CXL 메모리 확장이 개별 노드 수준에 머물렀으나, 이 스위치를 활용하면 하나의 대용량 메모리 풀을 여러 랙에 걸쳐 구성할 수 있다. 서로 다른 랙에 위치한 CPU들이 네트워크를 거치지 않고 공유 메모리 공간을 직접 읽고 쓰는 방식으로 정보를 동기화해 통신 효율이 대폭 향상된다.\n기술",
+      "score": 5.54,
+      "score_raw": 15.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아, AMD와 협력…CXL 기반 AIDC 고도화 추진 - 정보통신신문",
+      "date": "2026-12-23",
+      "source": "정보통신신문",
+      "url": "https://www.koit.co.kr/news/articleView.html?idxno=210616",
+      "summary": "파네시아, AMD와 협력…CXL 기반 AIDC 고도화 추진 정보통신신문",
+      "body": "[정보통신신문=서유덕기자]\n파네시아는 인공지능 데이터센터(AIDC)를 위한 컴퓨트익스프레스링크(CXL) 기반 메모리 확장을 위해 AMD와 협력할 예정이라고 23일 밝혔다.\n양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC 프로세서를 아우르는 다양한 협력 기회를 지속적으로 모색해 나갈 계획이다.\n개방형 연결 표준인 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있게 해주는 기술이다. 인공지능(AI) 모델 규모가 커지면서 메모리 수요가 급증하자 최근 주목받고 있다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 중앙처리장치(CPU), 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 잇는다. 이 스위치는 그간 주로 노드 수준에 머물렀던 CXL 메모리 확장의 범위를 넓혀 하나의 대용량 메모리 풀을 여러 랙에 걸쳐 구성하며, 각 랙의 CPU들이 이를 자유롭게 공유할 수 있게 한다.\n이로써 서로 다른 랙에 있는 CPU들이 네트워크를 통해 데이터를 주고받는 대신 공유 메모리 공간을 읽고 쓰는 것만으로 정보를 동기화하거나 공유할 수 있게 돼 한층 효율적인 통신이 가능해진다.\n또한 퓨전 스위치는 계층(트리) 구조상의 위치",
+      "score": 5.54,
+      "score_raw": 15.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[파네시아, AMD와 CXL 기반 AI 데이터센터 기술 협력 추진 - 디지털데일리",
+      "date": "2026-12-23",
+      "source": "디지털데일리",
+      "url": "https://m.ddaily.co.kr/page/view/2026122313320143226",
+      "summary": "[파네시아, AMD와 CXL 기반 AI 데이터센터 기술 협력 추진 디지털데일리",
+      "body": "[디지털데일리 고성현기자] 파네시아가 AMD와 손잡고 인공지능(AI) 데이터센터 메모리 확장 기술 고도화에 나선다. 양사의 반도체를 결합해 여러 서버 랙(Rack)에 걸쳐 메모리 자원을 공유할 수 있는 인프라 구현을 모색한다.\n파네시아는 컴퓨트익스프레스링크(CXL) 기반 메모리 확장을 위해 AMD와 협력을 추진한다고 23일 밝혔다. 양사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD 에픽(EPYC) 서버 프로세서를 활용한 다양한 협력 기회를 모색할 계획이다.\nCXL은 중앙처리장치(CPU)와 메모리, 가속기 등을 연결해 메모리 자원을 유연하게 확장·공유할 수 있도록 하는 개방형 연결 표준이다. AI 모델 대형화로 메모리 수요가 급증하면서 주목받고 있다.\n파네시아의 퓨전 스위치는 PCIe와 CXL을 하나의 칩으로 지원하는 반도체다. 기존 서버 노드 단위에 머물렀던 CXL 메모리 확장 범위를 여러 랙으로 넓혀 대용량 메모리 풀을 구성할 수 있도록 한 것이 특징이다. 서로 다른 랙에 위치한 CPU들이 네트워크를 통한 데이터 전송 대신 공유 메모리 공간을 읽고 쓰는 방식으로 정보를 교환할 수 있다.\n포트 기반 라우팅(PBR) 기술도 지원한다. PBR",
+      "score": 5.54,
+      "score_raw": 15.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파네시아-AMD, ‘CXL 기반 AI 데이터센터’ 고도화 협력 - BI KOREA",
+      "date": "2026-12-23",
+      "source": "BI KOREA",
+      "url": "https://m.bikorea.net/news/articleView.html?idxno=48184",
+      "summary": "파네시아-AMD, ‘CXL 기반 AI 데이터센터’ 고도화 협력 BI KOREA",
+      "body": "- PCIe 6.4-CXL 3.2 퓨전 스위치-EPYC 프로세서 매핑\n파네시아(대표 정명수)는 23일 발표를 통해, AI 데이터센터를 위한 CXL(Compute Express Link) 기반 메모리 확장을 위해 AMD와 협력할 예정이라고 밝혔다.\n두 회사는 파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치와 AMD EPYC 프로세서를 아우르는 다양한 협력 기회를 지속적으로 모색해 나갈 계획이다.\n개방형 연결 표준 CXL은 메모리를 필요에 따라 유연하게 확장할 수 있게 해주는 기술이다.\nAI 모델 규모가 커지면서 메모리 수요가 급증하자 최근 더욱 주목받고 있다.\n파네시아의 PCIe 6.4-CXL 3.2 퓨전 스위치는 CPU, 메모리 확장 장치, 가속기 등 다양한 CXL·PCIe 장치를 잇는 다리 역할을 한다.\n이 스위치는 그동안 주로 노드 수준에 머물렀던 CXL 메모리 확장의 범위를 넓혀, 하나의 대용량 메모리 풀을 여러 랙에 걸쳐 구성하고 각 랙의 CPU들이 이를 자유롭게 공유할 수 있게 한다.\n그 결과 서로 다른 랙에 있는 CPU들은 더 이상 네트워크를 통해 데이터를 주고받을 필요가 없다.\n대신 공유 메모리 공간을 읽고 쓰는 것만으로 정보를 동기화하거나",
+      "score": 5.54,
+      "score_raw": 15.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [
+            "CXL"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "summary_hits": [
+          "AMD",
+          "CXL"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+      "date": "2026-12-23",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection. The post Chip Industry Technical Paper Roundup: Dec. 23 appeared first on Semiconductor Engineering.",
+      "body": "New technical papers recently added to Semiconductor Engineering’s library:\n\nTechnical Paper\nResearch Organizations\n\nEnergy–reliability tradeoffs at the limits of CMOS voltage scaling\nMIT\n\nThree-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices\nETH Zurich, Empa, Emory University\n\nYield-Aware I/O Planning for Hybrid-Bonded Chiplets\nUCLA, imec\n\nA Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing\nGoogle, Micron Technology\n\nDovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores\nMIT\n\nHigh-performance wavelength division multiplexers enabled by co-optimized inverse design\nStanford University\n\nTargeted Test Generation for Uncovering Cell-Embedded Hardware Trojans\nGeorge Mason University, University of Florida\n\nFind more semiconductor research papers here.\n\nThe post Chip Industry Technical Paper Roundup: Dec. 23 appeared first on Semiconductor Engineering.",
+      "score": 2.57,
+      "score_raw": 7.2,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 4.0,
+          "event": 0.0,
+          "domain": 2.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "chiplets",
+            "수율"
+          ],
+          "event": [],
+          "domain": [
+            "fab",
+            "semiconductor"
+          ]
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "수율",
+          "chiplets",
+          "semiconductor",
+          "fab"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "date": "2026-12-23",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+      "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering.",
+      "body": "Full-chip inverse lithography technology (ILT) and manual retargeting rules create substantial mask-synthesis bottlenecks as advanced-node layouts become more complex.\n\nThis paper explains how Siemens Calibre Monotonic Machine Learning (MML) uses supervised clustering of optical, density and geometric features to learn deterministic corrections from rigorous ILT references or wafer metrology. It covers representative-pattern selection, main-feature and sub-resolution assist feature prediction, curvilinear contour retargeting, compound models for coverage, and selective model updates that preserve validated behavior in unchanged clusters. Reported application results include 30X to 100X acceleration versus rigorous full-chip ILT and 38% critical dimension uniformity improvement in a validated retargeting case, alongside process-compensation and hotspot-screening applications. The paper also outlines production integration, coverage checks and independent accuracy validation.\n\nWhat you’l",
+      "score": 2.11,
+      "score_raw": 5.9,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 3.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "lithography"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "semiconductor"
+        ],
+        "summary_hits": [
+          "lithography",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Blog Review: Dec. 23",
+      "date": "2026-12-23",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/blog-review-dec-23-2/",
+      "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review: Dec. 23 appeared first on Semiconductor Engineering.",
+      "body": "Siemens’ Ethan Maguire and Moatsm Elde show how a GPU-native approach to curvilinear mask rule checking eliminates recursion and measures thousands of Bezier curve pairs simultaneously, removing a bottleneck in optical proximity correction workflows.\n\nCadence’s Jean-Francois Lepere explains how a contact layer between two face-to-face dies pairs physical bumps, catches pin-contact, net-mapping, and pin-count mismatches, and controls how changes propagate during ECO iterations.\n\nSynopsys’ Thomas Andersen argues that decisions about how much autonomy to give AI agents in chip design should account for what an error would cost and when it would be discovered, and urges organizations to document expert judgment while the people who developed it are still available.\n\nArm’s Andy Powers considers how open chiplet architectures can meet the varied computing needs of vehicles, robots, and industrial equipment, and why reusing proven silicon across products depends on common ways for chiplets fr",
+      "score": 1.29,
+      "score_raw": 3.6,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 2.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "chiplets"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "chiplets",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "FP 마켓츠, 주요 미국 주식 CFD 10종의 거래 시간 연장",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344446",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 3.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "엔비디아"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "엔비디아"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성디스플레이, 'CES 2027'서 최대 밝기 5,200니트 TV용 QD-OLED 첫 공개",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344430",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자"
+        ],
+        "summary_hits": [
+          "삼성전자"
+        ],
+        "negative_hits": [
+          "가전"
+        ]
+      }
+    },
+    {
+      "title": "FP Markets extends trading hours on 10 leading US Share CFDs",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344419",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 3.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Nvidia"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "Nvidia"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "글로벌테크놀로지, 車 스마트글래스용 초소형 패키지 개발",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67293",
+      "source": "THELEC_반도체",
+      "score": 2.6,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 2.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "신뢰성"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "신뢰성"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "German Federal Patent Court Invalidates Key Infineon Patent Claims Underlying Infringement Judgment Against Innoscience; Munich Court Rejects Additional Infringement Claims",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344441",
+      "source": "KIPOST",
+      "score": 2.6,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 2.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "GaN"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "GaN"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HCL테크, AMD AI 팩토리 허브 개소",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344439",
+      "source": "KIPOST",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD"
+        ],
+        "summary_hits": [
+          "AMD"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HCLTech launches AMD AI Factory Hub",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344417",
+      "source": "KIPOST",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "AMD"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "AMD"
+        ],
+        "summary_hits": [
+          "AMD"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프, ’中 반도체 통제법’ 서명 딜레마…반도체주 ’뚝’ - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224010025Ve6",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 \"대중 반도체 수출 규제법, 대규모 무역전쟁 초래할 것\" - 연합인포맥스",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451103",
+      "source": "연합인포맥스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "에너지 산업, 제2의 반도체 되려면…[아침을 열며] - 한국일보",
+      "url": "https://www.hankookilbo.com/news/article/A2026122210340005934",
+      "source": "한국일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\" - MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/world/article/10002740_36925.html",
+      "source": "MBC 뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/",
+      "source": "조선일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "AI·반도체 키우는 전남광주…관련 공공기관은 대구로 - 광주드림",
+      "url": "https://www.gjdream.com/news/articleView.html?idxno=675381",
+      "source": "광주드림",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "美반도체 봉쇄에 中'희토류 전면 금수 카드'…글로벌 반도체 비상 - 한국경제",
+      "url": "https://www.hankyung.com/article/202612239040i",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난 - 재외동포신문",
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62493",
+      "source": "재외동포신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프, 대중 반도체 수출 통제 반대…\"무역전쟁 촉발할 것\" - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223193113W4q",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발할 것\" - 연합뉴스 한민족센터",
+      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1458647",
+      "source": "연합뉴스 한민족센터",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신 - 특허뉴스",
+      "url": "http://www.e-patentnews.com/16242",
+      "source": "특허뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223171500083",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"中, 美 반도체 수출 통제에 희토류 수출 제한 검토\" - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR202612231927565Z0",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": []
+}
