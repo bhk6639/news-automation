@@ -1,0 +1,1577 @@
+{
+  "generated_at": "2026-12-28T03:09:17.905989+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-28",
+  "stats": {
+    "collected_total": 437,
+    "after_resolve": 428,
+    "after_time_filter": 294,
+    "after_dedup": 292,
+    "after_score_filter": 15,
+    "extracted_success": 13,
+    "extracted_failed": 2
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 - JTBC",
+      "date": "2026-12-27",
+      "source": "JTBC",
+      "url": "https://news.jtbc.co.kr/article/NB12334963",
+      "summary": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 JTBC",
+      "body": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
+      "score": 10.0,
+      "score_raw": 30.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산",
+          "반도체"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다] - 디지털데일리",
+      "date": "2026-12-27",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122710265455869",
+      "summary": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다] 디지털데일리",
+      "body": "[디지털데일리 고성현기자] SK하이닉스가 7세대 고대역폭메모리(HBM)인 HBM4E 양산에 돌입했다. 글로벌 빅테크 고객사들의 수요가 8단 제품 중심으로 재편되는 데 맞춰 당초 계획보다 양산 시점을 앞당겼다.\nSK하이닉스는 차세대 인공지능(AI)용 초고성능 D램인 HBM4E 개발을 완료하고 양산을 시작한다고 27일 밝혔다.\n이번에 양산하는 제품은 32Gb(기가비트) D램 칩 8개를 적층한 32GB(기가바이트) 용량의 HBM4E다. 최근 AI 알고리즘 고도화로 HBM을 탑재한 시스템 구축 효율성이 높아지고 AI 가속기 대규모 확장에 필요한 HBM 큐브(Cube) 수요가 급증하면서 고객사 수요가 8단 제품에 집중된 결과다.\nSK하이닉스는 지난 6월 HBM4E 12단 48GB 제품 샘플을 고객사에 공급하는 한편 시장 수요 변화에 대비해 8단 제품도 개발해 왔다. 이를 통해 고객사 수요 변화에 빠르게 대응하고 양산 시점을 앞당길 수 있게 됐다.\n김주선 SK하이닉스 AI 인프라총괄 사장은 \"이번 조기 양산을 통해 검증에 필요한 양산 제품을 다수의 글로벌 고객사에 대량으로 제공하고, 고객별 시스템에 최적화하는 작업을 본격화할 것\"이라며 \"각 고객사의 제품 출시 일정에 ",
+      "score": 10.0,
+      "score_raw": 30.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산",
+          "반도체"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입⋯ 7세대 HBM 경쟁 치열 - 국민일보",
+      "date": "2026-12-27",
+      "source": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261227501340",
+      "summary": "하이닉스 ‘HBM4E 8단’ 양산 돌입⋯ 7세대 HBM 경쟁 치열 국민일보",
+      "body": "SK하이닉스가 7세대 고대역폭메모리(HBM4E) 개발을 완료하고 조기 양산에 돌입했다. 고객사의 인공지능(AI) 칩 수요 다변화에 대응해 당초 준비하던 12단 대신 8단 제품을 먼저 내놓으며 차세대 메모리 시장 선점에 나선 것이다. 올해 HBM4 양산과 HBM4E 12단 샘플 공급에서 한발 앞섰던 삼성전자 역시 시장 외연을 빠르게 넓히고 있는 만큼, 양사의 HBM 주도권 경쟁은 한층 치열해질 전망이다.\nSK하이닉스는 32기가비트(Gb) D램 칩 8개를 수직으로 쌓은 32기가바이트(GB) 용량 HBM4E 8단 제품 개발을 마치고 양산을 시작한다고 27일 밝혔다. 애초 12단 제품 개발에 집중해 왔으나 고객사 수요가 8단으로 몰리면서 관련 제품 양산 일정을 앞당겼다는 설명이다. 앞서 지난 6월에는 고객사에 HBM4E 12단(48GB) 샘플을 공급한 바 있다.\n8단 제품이 주목받는 배경에는 개별 칩의 고사양화보다 안정적인 물량 확보와 데이터센터 전체의 효율성을 중시하는 고객사들의 전략 변화가 자리한다. 12단은 8단보다 D램 칩을 1.5배 더 적층해 성능과 용량이 뛰어나지만, 수율 확보가 까다롭고 발열에 따른 냉각·전력 부담도 크다. AI 인프라 확장을 서둘러야 ",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, HBM 선두 사수...'HBM4E 8단' 조기 양산 - 테크M",
+      "date": "2026-12-27",
+      "source": "테크M",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158696",
+      "summary": "SK하이닉스, HBM 선두 사수...'HBM4E 8단' 조기 양산 테크M",
+      "body": "'1c 32Gb D램 8장+12나노 베이스 다이' 적용\nSK하이닉스가 고대역폭메모리(HBM) 선두 사수에 나섰다. HBM은 인공지능(AI) 반도체용 D램이다. 7세대 HBM(HBM4E) 양산에 착수했다.\nSK하이닉스는 HBM4E 양산을 시작했다고 27일 밝혔다.\n김주선 SK하이닉스 AI인프라총괄(CMO, 최고마케팅책임자)은 \"이번 조기 양산을 통해 검증에 필요한 양산 제품을 다수의 글로벌 고객사에 대량으로 제공하고 고객별 시스템에 최적화하는 작업을 본격화할 것\"이라며 \"각 고객사의 제품 출시 일정에 맞춰 고객이 필요로 하는 시점부터 대규모 공급에 나설 수 있도록 긴밀히 협력해 나가겠다\"고 말했다.\nSK하이닉스 최대 고객사는 엔비디아다. 올해 6세대 HBM(HBM4) 공급을 본격화했다. 시장조사기관 트렌드포스에 따르면 매출 기준 올해 HBM 시장 점유율 1위는 SK하이닉스다. 올해 점유율은 45%로 추산했다. 삼성전자와 마이크론테크놀로지의 도전이 거세다. 내년에는 삼성전자가 수위에 오를 것이라는 전망도 있다. SK하이닉스의 HBM4E 조기 양산은 HBM 시장 선두 고수를 위한 승부수다.\n생산 제품은 HBM4E 8단이다. D램 8장을 쌓았다. 10나노미터(nm)",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 'HBM4E 8단' 세계 첫 양산…HBM 경쟁 공식 바뀐다 - 이투데이",
+      "date": "2026-12-27",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665501",
+      "summary": "SK하이닉스, 'HBM4E 8단' 세계 첫 양산…HBM 경쟁 공식 바뀐다 이투데이",
+      "body": "SK하이닉스, 12단 샘플 공개하고 8단부터 조기 양산\n삼성전자도 고객 수요 고려해 16단 사업화 보류\n美 빅테크 전담 조직 신설…고객 공동 개발 확대\n글로벌 고대역폭메모리(HBM) 시장의 경쟁 공식이 바뀌고 있다. D램을 경쟁사보다 한 층이라도 더 높게 쌓는 데 주력했던 메모리 기업들이 고객 맞춤형 제품 개발에 무게를 싣고 있다. AI 반도체 시장이 다변화하면서 고객이 원하는 사양의 메모리를 제때 공급하는 역량이 새로운 경쟁력으로 떠올랐다.\nSK하이닉스는 27일 7세대 HBM인 HBM4E 8단 32GB(기가바이트) 제품 개발을 마치고 조기 양산에 들어갔다고 밝혔다. 6월 고객사에 공급한 샘플은 12단 48GB 제품이었지만 양산은 이보다 네 층 낮은 8단부터 시작했다.\n양산 순서를 결정한 건 고객 수요다. AI 가속기 보급이 확대되면서 32GB 제품을 찾는 고객사가 늘자 양산 시점을 앞당겼다. SK하이닉스는 고객사별 시스템에 맞춰 제품을 최적화한 뒤 각사의 AI 반도체 출시 일정에 맞춰 대규모 공급에 나설 계획이다.\n신제품의 핀당 데이터 처리 속도는 16Gbps 이상이다. 전력 효율은 전작인 HBM4보다 20% 이상 높였다. 같은 수의 D램 칩으로 8단 제품",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 차세대 AI용 HBM4E 8단 제품 양산 돌입…고객 수요 선제적 대응 - 데일리인베스트",
+      "date": "2026-12-27",
+      "source": "데일리인베스트",
+      "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73186",
+      "summary": "SK하이닉스, 차세대 AI용 HBM4E 8단 제품 양산 돌입…고객 수요 선제적 대응 데일리인베스트",
+      "body": "핀당 16Gbps 이상 업계 최고 속도 구현…전력 효율 20% 이상 개선\n1c D램·12나노 베이스 다이·어드밴스드 MR-MUF 최적 조합… 성능·양산성 동시 확보",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조 - 디일렉",
+      "date": "2026-12-27",
+      "source": "디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+      "summary": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조 디일렉",
+      "body": "SK하이닉스가 7세대 고대역폭메모리(HBM)인 HBM4E 개발을 완료하고 당초 계획보다 일찍 양산에 돌입했다고 밝혔다. 12단보다 8단 제품이 먼저다. 경쟁사인 삼성전자를 의식한 듯 기술적 우위도 구체적으로 강조했다.\nSK하이닉스는 27일 HBM4E 개발을 완료하고 양산을 시작한다고 밝혔다. 이번에 생산하는 제품은 32기가비트(Gb) D램 칩 8개를 수직 적층한 32기가바이트(GB) 용량의 HBM4E 8단 제품이다. HBM4E 8단 제품 양산 발표는 SK하이닉스가 업계 최초다.\nSK하이닉스가 이날 언급한 '양산'은 내년 고객사의 AI 가속기 출시에 앞서 검증용 물량을 생산하는 것을 의미한다. BM 개발과 공급은 초기 개발 샘플(ES) 공급, 고객사 샘플(CS) 양산, 상업용 제품 대량 공급 등의 단계를 거친다. SK하이닉스는 ES 공급과 내부 인증을 마치고 CS 양산 단계에 들어선 것으로 보인다.\n전작인 HBM4도 비슷한 과정을 거쳤다. SK하이닉스는 지난해 9월 HBM4 개발 완료와 양산체제 구축을 발표했지만 주요 고객사에 양산 제품을 공급하기 시작한 것은 올해 2분기다. SK하이닉스는 지난 2분기 실적발표 컨퍼런스콜에서도 HBM4E의 본격 양산 목표 시점",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입 - 전자신문",
+      "date": "2026-12-27",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261227000005",
+      "summary": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입 전자신문",
+      "body": "SK하이닉스가 업계 처음으로 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히 하려는 포석이다.\nSK하이닉스는 27일 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔다. 지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제 대응해 8단 제품 양산 시점을 당초 계획보다 앞당겼다.\nHBM4E는 6세대 고대역폭메모리(HBM4)의 데이터 처리 속도와 전력 효율을 끌어올린 확장(Extended) 버전이다. 8단과 12단은 D램 단품 칩을 수직으로 각각 8개, 12개 쌓아 올린 적층 구조를 의미한다.\nSK하이닉스의 8단 제품 조기 양산은 AI 인프라 환경 변화에 따른 전략적 판단이다. 최근 AI 알고리즘 고도화로 시스템 구축 효율성이 높아지면서, AI 가속기 대규모 확장에 필요한 HBM 큐브(단품을 수직 적층해 패키징한 개별 모듈) 수요가 급증했다. 고객사 요구도 32Gb(기가비트) D램 단품 칩 8개를 쌓은 32GB 제품 중심으로 바뀌는 추세다.\nHBM4E 8단 제품은 초기 샘플 단계부터 글로벌 빅테크 고객사와 실시한 검증 과정에서",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합) - 연합뉴스",
+      "date": "2026-12-27",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227012800003",
+      "summary": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합) 연합뉴스",
+      "body": "SK하이닉스, 7세대 HBM4E 개발 완료·양산 돌입\n세계 최초 HBM4E 8단 양산…양산 시점 앞당겨\n데이터 처리 속도 향상·전력 효율 20% 개선\n전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.\n(서울=연합뉴스) 김민지 기자 = SK하이닉스가 7세대 고대역폭메모리인 'HBM4E' 제품 개발을 완료하고 양산에 들어가면서 차세대 인공지능(AI)용 D램인 HBM 시장을 둘러싼 경쟁이 다시 치열해질 전망이다.\nSK하이닉스는 27일 HBM4E 개발을 완료하고 양산을 시작한다고 밝혔다.\n이번 제품은 HBM4E 8단으로, HBM4E 제품 중에서 8단 양산은 세계 반도체 업계에서 처음이다.\nAI 인프라 시장 변화에 따라 고객들이 요구하는 HBM 용량과 적층 단수가 32Gb(기가비트) D램 단품 칩 8개를 적층한 HBM4E 8단 32GB(기가바이트) 제품 중심으로 재편되는 흐름에 대응한 결과라고 회사 측은 설명했다.\nSK하이닉스는 지난 6월 HBM4E 12단 48GB 제품 샘플을 고객사에 공급하며 고객 일정에 맞춘 개발을 진행한 바 있다.\n이와 함께 8단 제품도 선제적으로 준비해 고객 수요 변화에 빠르게 대응할 수 있었으며, 양산 시점도 당초보다 앞당겼다",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 7세대 ‘HBM4E’ 개발…8단 제품 조기 양산 - 대한경제",
+      "date": "2026-12-27",
+      "source": "대한경제",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612270949434280845",
+      "summary": "SK하이닉스, 7세대 ‘HBM4E’ 개발…8단 제품 조기 양산 대한경제",
+      "body": "8단 32GB 제품 수요 몰려 양산 시점 앞당겨\n6세대 HBM4 대비 전력 효율 20% 이상 개선",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 차세대 HBM4E 8단 개발 완료…조기 양산 돌입 - https://www.moneystorm.kr/",
+      "date": "2026-12-27",
+      "source": "https://www.moneystorm.kr/",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10052",
+      "summary": "SK하이닉스, 차세대 HBM4E 8단 개발 완료…조기 양산 돌입 https://www.moneystorm.kr/",
+      "body": "- 32Gb D램 8개 적층해 32GB 구현…AI 가속기 수요 변화 대응\n- 핀당 16Gbps 이상 처리…HBM4 대비 전력 효율 20% 이상 개선\n- 글로벌 고객사 검증 거쳐 대규모 공급 추진…맞춤형 HBM 공동 개발\nSK하이닉스가 차세대 고대역폭메모리인 ‘HBM4E’ 개발을 완료하고 양산에 들어갔다고 27일 밝혔다.\nAI 인프라 구축에 필요한 메모리 수요가 8단 중심으로 재편되면서 당초 계획보다 양산 시점을 앞당겼다.\nHBM4E는 이전 세대인 HBM4보다 전력 효율을 20% 이상 개선했다. 핀당 데이터 처리 속도는 16Gbps이상으로 업계 최고 수준이라고 회사 측은 설명했다.\n이번에 양산하는 HBM4E는 32Gb D램 칩 8개를 수직으로 쌓아 32GB 용량을 구현했다.\n최근 AI 알고리즘 고도화로 HBM을 탑재한 시스템의 구축 효율이 높아지고 AI 가속기 확장에 필요한 HBM 큐브 수요가 늘면서 8단 제품에 주문이 집중되고 있다. HBM 큐브는 D램 칩을 수직으로 쌓아 하나로 패키징한 메모리 모듈이다.\nSK하이닉스는 지난 6월 HBM4E 12단 48GB 샘플을 고객사에 공급하는 한편 시장 변화에 대비해 8단 개발도 병행해 왔다.\nHBM4E에는 10나노급 ",
+      "score": 10.0,
+      "score_raw": 28.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK hynix’s 8-Hi HBM4E suggests most Rubin Ultra GPUs may get 256GB of memory - Crypto Briefing",
+      "date": "2026-12-27",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/sk-hynix-8-hi-hbm4e-rubin-ultra-256gb/",
+      "summary": "SK hynix’s 8-Hi HBM4E suggests most Rubin Ultra GPUs may get 256GB of memory Crypto Briefing",
+      "body": "The memory maker's shift to shorter HBM4E stacks points to less capacity per chip than Nvidia's current Rubin.\nNvidia’s next flagship AI accelerator may end up with less memory than the chip it replaces.\nSK hynix’s move to 8-Hi HBM4E production suggests most Nvidia Rubin Ultra models will carry 256GB of memory, below the 288GB on Rubin, according to semiconductor commentator Jukan. Next-gen parts don’t usually show a smaller number on the spec sheet.\nThe stack math\nHigh-bandwidth memory, or HBM, is a tower of DRAM chips glued on top of each other. “8-Hi” means eight layers, and “12-Hi” means twelve.\nOn December 27, 2026, SK hynix said it had finished development of an 8-Hi HBM4E stack and begun early mass production. Each stack uses eight 32Gb DRAM dies for 32GB in total.\nThe company says the stacks run above 16Gbps per pin. It also says they are more than 20% more power-efficient than the HBM4 generation before them.\nRubin Ultra is expected to use eight HBM stacks per GPU. Eight stack",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "단수"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "단수"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "단수"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK hynix starts mass production of HBM4E memory with 16Gbps pins and a 12nm base die - Business Upturn",
+      "date": "2026-12-27",
+      "source": "Business Upturn",
+      "url": "https://businessupturn.com/technology/sk-hynix-starts-mass-production-of-hbm4e-memory-with-16gbps-pins-and-a-12nm-base-die/",
+      "summary": "SK hynix starts mass production of HBM4E memory with 16Gbps pins and a 12nm base die Business Upturn",
+      "body": "SK hynix has finished developing HBM4E, its next generation of high-bandwidth memory for AI accelerators, and has started mass production. The company announced the milestone from Seoul on 27 December India time (the same morning in Korea), and the first product off the line is the 8-High 32GB version rather than the taller stack it sampled in June.\nWhat did SK hynix announce?\nDevelopment is complete and volume production has begun, earlier than the company had planned. The release describes the part as “8-High 32GB HBM4E for AI, offering over 16Gbps per pin and 20% better power efficiency”, built from 32Gb DRAM dies on its 1c process, a 12nm base die and its Advanced MR-MUF packaging. SK hynix said the early start lets it put production-grade units into customer qualification while those customers tune their systems.\nWhat do the numbers mean?\nHBM is memory stacked vertically and packaged next to a GPU or accelerator, so the figures that matter are speed per pin, power and capacity per",
+      "score": 7.68,
+      "score_raw": 21.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 5.0,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "베이스다이"
+          ],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "HBM",
+          "베이스다이",
+          "양산"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "HBM",
+          "베이스다이",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "삼성전자, 고효율 히트펌프 냉난방시스템 'EHS 올인원' 국내 출시",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344476",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자"
+        ],
+        "summary_hits": [
+          "삼성전자"
+        ],
+        "negative_hits": [
+          "에어컨"
+        ]
+      }
+    },
+    {
+      "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227036800063",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "'반도체·공공기관·야구장'…장성군, 3대 전략 사업 건의 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098979",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "2030년 반도체 팹 가동, 전력·용수·정주 대책 과제 - 광주드림",
+      "url": "https://www.gjdream.com/news/articleView.html?idxno=675309",
+      "source": "광주드림",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체",
+            "팹"
+          ]
+        },
+        "title_hits": [
+          "팹",
+          "반도체"
+        ],
+        "summary_hits": [
+          "팹",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "내년 1분기 반도체 뺀 제조업 먹구름… 기업 10곳중 7곳이 “수비-비상 경영” - 동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261227/135272772/2",
+      "source": "동아일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/28/UDMFBR2CONEKVKYGD5C4G5YROA/",
+      "source": "조선일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "포스텍 나노융합기술원, 영남권 전력반도체 산업화 지원 연계 거점으로 - 영남경제",
+      "url": "https://www.ynenews.kr/news/articleView.html?idxno=87347",
+      "source": "영남경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "UNIST, 나선형 반도체 전류 방향 바꾸는 양자 특성 규명 - 수소신문",
+      "url": "https://www.hydrogennews.co.kr/news/articleView.html?idxno=5455",
+      "source": "수소신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락사 - MBC 뉴스",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003406_36918.html",
+      "source": "MBC 뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "연고대 반도체학과 합격자 60% 등록 포기…의대 등록 포기는 감소 - 문화일보",
+      "url": "https://www.munhwa.com/article/11641499",
+      "source": "문화일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "천안 반도체 검사공장 신축 현장서 추락사고…2명 숨져 - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227180045qgJ",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "충북과학고, 현직 연구원에게 듣는 반도체 산업과 미래 진로 : 네이버 블로그 - Naver Blog",
+      "url": "https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224530045220&redirect=Dlog",
+      "source": "Naver Blog",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "호남 800조 반도체 꿈, 이제 실행의 시간 - 광주드림",
+      "url": "https://www.gjdream.com/news/articleView.html?idxno=675287",
+      "source": "광주드림",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "용인 반도체에 양자·AI 더한다…용인산업진흥원, '융합기술' 육성에 첫발 - 전자신문",
+      "url": "https://www.etnews.com/20261228000001",
+      "source": "전자신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보 - 전자신문",
+      "url": "https://www.etnews.com/20261228000011",
+      "source": "전자신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주통합특별시, ‘반도체 정주여건 신속행정협의체’ 가동 > 뉴스 - 더코리아",
+      "url": "https://www.thekorea.kr/news/580969",
+      "source": "더코리아",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "“원자 사슬의 꼬임 방향 바뀌면 전류도 반전”... UNIST, 반도체 속 양자 기하학적 특성 규명 - 특허뉴스",
+      "url": "http://www.e-patentnews.com/16271",
+      "source": "특허뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다” - 매일경제",
+      "url": "https://www.mk.co.kr/news/stock/12243534",
+      "source": "매일경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "김한종 장성군수, 860만㎡ 반도체 클러스터 지정·재정 지원 건의 - 천지일보",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3461019",
+      "source": "천지일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남광주통합특별시, 빛그린산단에 ‘반도체 대기환경산업 거점’ 조성 > 뉴스 - 더코리아",
+      "url": "https://www.thekorea.kr/news/580924",
+      "source": "더코리아",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "HBM 고객사의 수요가 달라졌다 : SK하이닉스 차세대 HBM4E 8단 조기 양산 들어가 - 허프포스트코리아",
+      "url": "https://www.huffingtonpost.kr/article/263268",
+      "source": "허프포스트코리아",
+      "score": 28.0,
+      "reason": "no_body"
+    },
+    {
+      "title": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global",
+      "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612270001",
+      "source": "KED Global",
+      "score": 15.0,
+      "reason": "fetch_fail"
+    }
+  ]
+}
