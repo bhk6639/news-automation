@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T03:30:37.456705+09:00",
+  "generated_at": "2026-12-29T03:30:37.712800+09:00",
   "window": {
-    "today": "2026-12-22",
+    "today": "2026-12-29",
     "window_start": "2026-12-15",
-    "window_end": "2026-12-21",
+    "window_end": "2026-12-28",
     "prev_briefing_date": "2026-12-14"
   },
   "empty": false,
@@ -536,8 +536,482 @@
         "글로벌",
         "파운드리"
       ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-8112-9b1c-f61f72c18b47",
+      "page_url": "https://app.notion.com/p/12-22-AI-BBC-43e15d7ef6ef81129b1cf61f72c18b47",
+      "headline": "12/22 '엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과 - BBC",
+      "date": "2026-12-22",
+      "link": "https://www.bbc.com/korean/articles/cjp33997ql5qo",
+      "summary": "미 하원이 21일 AI 반도체 수출 규제 법안을 찬성 331표, 반대 0표로 가결했다. 기업에 반도체 추적 의무를 부과하며 트럼프 대통령의 서명 여부는 미정이다.",
+      "summary_empty": false,
+      "categories": [
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-814a-bb33-c6d15838b1a6",
+      "page_url": "https://app.notion.com/p/12-22-KAIST-IDEC-2-43e15d7ef6ef814abb33c6d15838b1a6",
+      "headline": "12/22 KAIST IDEC 개최 '제2회 시스템반도체설계 챌린지' 성료 - 전자신문",
+      "date": "2026-12-22",
+      "link": "https://www.etnews.com/20261222000542",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "설계"
+      ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-815e-9f70-ddca9388cbf1",
+      "page_url": "https://app.notion.com/p/12-22-TSG-TV-43e15d7ef6ef815e9f70ddca9388cbf1",
+      "headline": "12/22 [리포트] 글라시온 “구멍 뚫지 않고 심는다”...반도체 유리기판 신기술 'TSG' 공개 - 팍스경제TV",
+      "date": "2026-12-22",
+      "link": "https://www.paxetv.com/news/articleView.html?idxno=290115",
+      "summary": "글라시온이 구멍을 뚫지 않는 유리기판 기술 TSG를 공개했다. 공정을 6개에서 4개로 줄였고 2028년 말 양산을 목표로 1억 달러 투자 유치에 나선다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-817a-a20c-ed06a1add633",
+      "page_url": "https://app.notion.com/p/12-22-Monotonic-Machine-Learning-Improves-Full-Chip-Inverse-Lithography-43e15d7ef6ef817aa20ced06a1add633",
+      "headline": "12/22 Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+      "date": "2026-12-22",
+      "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+      "summary": "마스크 합성은 ILT와 리타기팅의 연산·유지보수 부담으로 양산 일정을 지연시킨다. 단조 머신러닝(MML)은 이 두 한계를 함께 해결하는 접근으로 소개됐다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재",
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-817c-a406-cf6974f1328b",
+      "page_url": "https://app.notion.com/p/12-22-3-https-www-newscenterkorea-com-43e15d7ef6ef817ca406cf6974f1328b",
+      "headline": "12/22 미 ‘반도체 3법’ 통과에 정부·업계 긴급 회동…메모리·소부장 영향 점검 - https://www.newscenterkorea.com/",
+      "date": "2026-12-22",
+      "link": "https://www.newscenterkorea.com/news/articleView.html?idxno=3533",
+      "summary": "산업통상부가 22일 반도체 기업·협회와 민-관 산업안보 대화를 열고 미국 반도체 3법 대응을 논의했다. 첨단 메모리·장비 기업 5개사와 비공개 개별 면담도 진행했다.",
+      "summary_empty": false,
+      "categories": [
+        "글로벌",
+        "메모리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "43f15d7e-f6ef-812c-8831-cb7741878c58",
+      "page_url": "https://app.notion.com/p/12-23-Blog-Review-Dec-23-43f15d7ef6ef812c8831cb7741878c58",
+      "headline": "12/23 Blog Review: Dec. 23",
+      "date": "2026-12-23",
+      "link": "https://semiengineering.com/blog-review-dec-23-2/",
+      "summary": "지멘스는 GPU 기반 곡선형 마스크 규칙 검사로 OPC 워크플로 병목을 제거하는 방식을 소개했다. 케이던스·시높시스·Arm은 다이 연결, AI 에이전트 자율성, 오픈 칩렛을 다뤘다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "43f15d7e-f6ef-8144-8ac7-ea23e2a2b060",
+      "page_url": "https://app.notion.com/p/12-23-Chip-Industry-Technical-Paper-Roundup-Dec-23-43f15d7ef6ef81448ac7ea23e2a2b060",
+      "headline": "12/23 Chip Industry Technical Paper Roundup: Dec. 23",
+      "date": "2026-12-23",
+      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "summary": "MIT의 CMOS 전압 스케일링 한계와 UCLA·imec의 하이브리드 본딩 칩렛 논문이 소개됐다. 구글·마이크론의 반도체 제조 불량 원인분석 프레임워크 논문도 포함됐다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "43f15d7e-f6ef-816d-bed8-cbf7de5499e3",
+      "page_url": "https://app.notion.com/p/12-23-Monotonic-Machine-Learning-For-Semiconductor-Mask-Synthesis-43f15d7ef6ef816dbed8cbf7de5499e3",
+      "headline": "12/23 Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "date": "2026-12-23",
+      "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+      "summary": "지멘스 Calibre MML은 광학·밀도·기하 특징을 군집화해 ILT 마스크 보정을 학습한다. 전체 칩 ILT 대비 30~100배 가속과 CDU 38% 개선 사례가 보고됐다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "43f15d7e-f6ef-819b-828a-c4153d3df1da",
+      "page_url": "https://app.notion.com/p/12-23-AMD-CXL-43f15d7ef6ef819b828ac4153d3df1da",
+      "headline": "12/23 파네시아, AMD와 CXL 메모리 확장 협력 - 디일렉",
+      "date": "2026-12-23",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67286",
+      "summary": "파네시아가 AMD와 여러 서버 랙이 대용량 메모리를 공유하는 AI 데이터센터 기술을 모색한다. PCIe 6.4-CXL 3.2 퓨전 스위치와 EPYC 프로세서를 연계한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "설계"
+      ]
+    },
+    {
+      "page_id": "43f15d7e-f6ef-81d0-8bf9-ef70785d4eb5",
+      "page_url": "https://app.notion.com/p/12-23-SK-7-128-AI-eSSD-43f15d7ef6ef81d08bf9ef70785d4eb5",
+      "headline": "12/23 SK하이닉스, 7년 주력 128단 낸드 '퇴출'…AI eSSD 올인 - 한국신용신문",
+      "date": "2026-12-23",
+      "link": "https://www.creditnews.kr/news/articleView.html?idxno=34137",
+      "summary": "SK하이닉스가 128단 낸드 생산라인의 신규 웨이퍼 투입을 중단하고 단종 수순에 들어갔다. 범용 낸드 공급과잉에 대응해 생산능력을 AI용 eSSD로 돌린다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "43e15d7e-f6ef-8197-9c7e-c7420b85b20a",
+      "page_url": "https://app.notion.com/p/12-23-8-SiC-LTA-43e15d7ef6ef81979c7ec7420b85b20a",
+      "headline": "12/23 인피니언, 日레조낙과 8인치 SiC 에피택셜 웨이퍼 LTA 체결",
+      "date": "2026-12-23",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67267",
+      "summary": "인피니언이 레조낙과 8인치 SiC 에피택셜 소재 다년 공급계약을 체결했다. 레조낙은 CVD 방식으로 SiC 단결정층을 성장시키며, 계약 조건은 비공개다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-8102-afd7-f2b8679b4e7b",
+      "page_url": "https://app.notion.com/p/12-24-2-EUV-Traders-Union-44015d7ef6ef8102afd7f2b8679b4e7b",
+      "headline": "12/24 삼성전자, 내년 2월 국산 EUV 블랭크마스크 재평가 - Traders Union",
+      "date": "2026-12-24",
+      "link": "https://tradersunion.com/ko/news/companies/show/4853480-samsung-domestic-euv-blank-mask-reassessment/",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "파운드리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-8106-b7cd-c14e8c921b74",
+      "page_url": "https://app.notion.com/p/12-24-EUV-2-44015d7ef6ef8106b7cdc14e8c921b74",
+      "headline": "12/24 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉",
+      "date": "2026-12-24",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67390",
+      "summary": "삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 EUV 블랭크마스크를 다시 평가한다. 업계는 에스앤에스텍이 내년 첫 양산 매출을 올릴 가능성이 높다고 본다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-8122-8434-d2d373fe4fa7",
+      "page_url": "https://app.notion.com/p/12-24-QnC-HBM-TSV-44015d7ef6ef81228434d2d373fe4fa7",
+      "headline": "12/24 원익QnC, HBM 고사양화·TSV 급증 '직수혜'…\"증착·식각 쿼츠웨어 수요 폭증 기대 시점\" - 프라임경제",
+      "date": "2026-12-24",
+      "link": "https://www.newsprime.co.kr/news/article/?no=760591&sec_no=",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-8151-8064-d2c6bdae4e91",
+      "page_url": "https://app.notion.com/p/12-24-44015d7ef6ef81518064d2c6bdae4e91",
+      "headline": "12/24 브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정' - 디일렉",
+      "date": "2026-12-24",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67378",
+      "summary": "삼성전기의 반도체용 유리기판이 브로드컴의 초기 신뢰성 평가를 통과한 것으로 확인됐다. 패키지 완제품 단계에서 대형 고객사 평가를 통과한 것은 업계 최초다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재",
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-81ad-a01e-e860ac4b2850",
+      "page_url": "https://app.notion.com/p/12-24-SMIC-HBM-44015d7ef6ef81ada01ee860ac4b2850",
+      "headline": "12/24 美 매치법에 中 반도체 추격 제동…SMIC·화웨이 증설부터 HBM 개발까지 영향 - 중앙이코노미뉴스",
+      "date": "2026-12-24",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=573247",
+      "summary": "카운터포인트리서치는 미국 매치법의 신규 노광장비 규제가 SMIC·화웨이의 첨단 공정 증설을 늦출 것으로 전망했다. 중국 메모리 기업의 HBM과 고단 낸드 개발에도 영향이 예상된다.",
+      "summary_empty": false,
+      "categories": [
+        "글로벌",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-81c0-b9b3-e3ad96643d8d",
+      "page_url": "https://app.notion.com/p/12-24-News-SK-hynix-Reportedly-Builds-U-S-Testbed-to-Validate-Memory-with-NVIDIA-AMD-AI-Chips-Am-44015d7ef6ef81c0b9b3e3ad96643d8d",
+      "headline": "12/24 [News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push - TrendForce",
+      "date": "2026-12-24",
+      "link": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/",
+      "summary": "SK하이닉스가 실리콘밸리에 엔비디아·AMD 칩으로 메모리를 검증할 SK AI Testbed 구축을 준비 중이다. 1~5MW 규모로 단계적으로 개발하며 산호세 건물 일부를 사용한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-81e8-9972-d898c8933ba2",
+      "page_url": "https://app.notion.com/p/12-24-AI-Chip-Boom-Lifts-Foundry-2-0-Revenue-31-5-as-TSMC-Grabs-43-Samsung-4-BigGo-Finance-44015d7ef6ef81e89972d898c8933ba2",
+      "headline": "12/24 AI Chip Boom Lifts Foundry 2.0 Revenue 31.5% as TSMC Grabs 43%, Samsung 4% - BigGo Finance",
+      "date": "2026-12-24",
+      "link": "https://finance.biggo.com/news/8bfaf896-ce15-4b6f-bb93-f51e225422c7",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-81fa-b034-fdc9955795ed",
+      "page_url": "https://app.notion.com/p/12-24-CXL-SK-44015d7ef6ef81fab034fdc9955795ed",
+      "headline": "12/24 삼성, 차세대 CXL 메모리 국내 출하 착수…SK와 상용화 경쟁 - 뉴스핌",
+      "date": "2026-12-24",
+      "link": "https://www.newspim.com/news/view/20261224000573",
+      "summary": "삼성전자가 CXL 메모리 MD310의 국내 출하 절차를 마치고 내년 초 고객사에 샘플을 공급할 계획이다. 고객 인증 후 하반기 양산을 추진하며, SK하이닉스도 대역폭 80GB/s의 2세대 제품을 준비 중이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44015d7e-f6ef-81ff-9a54-e998ee519af9",
+      "page_url": "https://app.notion.com/p/12-24-CXL-44015d7ef6ef81ff9a54e998ee519af9",
+      "headline": "12/24 삼성전자, 차세대 CXL 메모리 국내 출하 착수 - 데일리바이트",
+      "date": "2026-12-24",
+      "link": "https://www.mydailybyte.com/littlebit/news/c17b4846-59c8-4224-9c4f-b4124eb7d32b?iscd=000660",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-8129-ad5d-f4c66dae098c",
+      "page_url": "https://app.notion.com/p/12-25-D-16-SK-44115d7ef6ef8129ad5df4c66dae098c",
+      "headline": "12/25 D램 한계 넘는 두 길, 삼성 16단 적층·SK하이닉스 커패시터 없는 셀 - 디지털포커스",
+      "date": "2026-12-25",
+      "link": "https://www.digitalfocus.news/news/articleView.html?idxno=26841",
+      "summary": "삼성은 셀을 16단으로 쌓는 방식을, SK하이닉스는 커패시터 없는 셀을 IEDM에서 공개했다. 두 회사는 D램 미세화 한계를 각기 다른 방식으로 풀려 한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-815e-833f-d7604b78cf54",
+      "page_url": "https://app.notion.com/p/12-25-SK-AI-PRESS9-44115d7ef6ef815e833fd7604b78cf54",
+      "headline": "12/25 마이크론 추격에 삼성·SK 증설 속도전…AI 메모리 주도권 주목 - PRESS9",
+      "date": "2026-12-25",
+      "link": "https://www.press9.kr/news/articleView.html?idxno=90961",
+      "summary": "마이크론이 유휴 공장을 전환해 DRAM·HBM 증설 속도를 높이고 있다. 삼성과 SK하이닉스도 기존 라인 전환과 신규 투자를 병행해 대응한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-8166-bf5a-d1571aa7f87d",
+      "page_url": "https://app.notion.com/p/12-25-2027-HBM-40-44115d7ef6ef8166bf5ad1571aa7f87d",
+      "headline": "12/25 삼성전자, 2027년 HBM 매출 점유율 40% 전망 - 토큰포스트",
+      "date": "2026-12-25",
+      "link": "https://www.tokenpost.kr/news/tech/460246",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-81e2-a857-f0f050eaae59",
+      "page_url": "https://app.notion.com/p/12-25-Samsung-aims-to-reclaim-HBM-crown-eyes-foundry-rebound-in-2027-The-Korea-Times-44115d7ef6ef81e2a857f0f050eaae59",
+      "headline": "12/25 Samsung aims to reclaim HBM crown, eyes foundry rebound in 2027 - The Korea Times",
+      "date": "2026-12-25",
+      "link": "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027",
+      "summary": "삼성 DS부문은 내년 사업계획에서 HBM 1위 탈환과 파운드리 흑자 전환을 목표로 세웠다. Exynos 2700은 전력 효율이 개선된 것으로 공개됐다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-81ee-8b98-f44749dba962",
+      "page_url": "https://app.notion.com/p/12-25-CXMT-3D-D-3-SK-44115d7ef6ef81ee8b98f44749dba962",
+      "headline": "12/25 [단독] CXMT, 3D D램 미국 특허 3건 등록…삼성·SK 정조준 - 한스경제",
+      "date": "2026-12-25",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898407",
+      "summary": "CXMT가 3D D램 핵심 기술 관련 미국 특허 3건을 같은 날 동시 등록했다. 커패시터 공정 특허는 제조 방법 청구항뿐이라 권리 행사 범위에 한계가 있다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "44215d7e-f6ef-8103-a311-f5d85ce8cd2a",
+      "page_url": "https://app.notion.com/p/12-26-CVD-2035-IndexBox-44215d7ef6ef8103a311f5d85ce8cd2a",
+      "headline": "12/26 첨단 반도체 공정 확산에 글로벌 트리실란 CVD 전구체 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "date": "2026-12-26",
+      "link": "https://www.indexbox.io/ko/blog/trisilane-cvd-precursor-market-demand-rises-toward-2035-as-advanced-nodes-expand-low-temperature-deposition-needs/",
+      "summary": "IndexBox 보고서는 트리실란 CVD 전구체 시장이 2026~2035년 연평균 7~10% 성장할 것으로 전망했다. 고순도·특수 등급이 시장 가치의 65~75%를 차지하며 프리미엄 제품군은 연 8~12% 성장이 제시됐다.",
+      "summary_empty": false,
+      "categories": [
+        "장비소재",
+        "파운드리"
+      ]
+    },
+    {
+      "page_id": "44215d7e-f6ef-8184-8ad9-ec11af0d543e",
+      "page_url": "https://app.notion.com/p/12-26-HBM-1-44215d7ef6ef81848ad9ec11af0d543e",
+      "headline": "12/26 삼성전자, HBM 반격 본격화…내년 매출 1위 전망 - 뉴스토마토",
+      "date": "2026-12-26",
+      "link": "https://www.newstomato.com/ReadNews.aspx?no=1325395",
+      "summary": "트렌드포스는 내년 HBM 매출 점유율을 삼성전자 40%, SK하이닉스 32%, 마이크론 23%로 전망했다. HBM4 경쟁력 향상과 엔비디아 루빈 울트라, AMD MI500 생산 확대가 삼성전자 공급 증가를 이끌 것으로 분석됐다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44215d7e-f6ef-81ab-bd11-d047314b79ff",
+      "page_url": "https://app.notion.com/p/12-26-SK-44215d7ef6ef81abbd11d047314b79ff",
+      "headline": "12/26 [반도체포커스] 삼성·SK하이닉스 메모리 성능 따라 규제?…美 수출통제 뜯어보니 - 이코노미트리뷴",
+      "date": "2026-12-26",
+      "link": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904775",
+      "summary": "미 의회가 수출통제현대화법을 통과시켰고 트럼프 대통령은 24일 서명 의사를 밝혔다. AI 반도체의 총 D램 대역폭이 초당 6500GB 이상이면 고강도 수출규제 대상이 되어 HBM 대역폭이 핵심 기준이 됐다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "44215d7e-f6ef-81fd-aec1-fd82336a755d",
+      "page_url": "https://app.notion.com/p/12-26-6-MU-HBM-9-6-44215d7ef6ef81fdaec1fd82336a755d",
+      "headline": "12/26 마이크론, 6억 달러 투자로 울프스피드와 전략적 파트너십 체결 (MU, HBM, 9.6%) - 민심뉴스",
+      "date": "2026-12-26",
+      "link": "https://www.minsimnews.com/news/articleView.html?idxno=110169",
+      "summary": "마이크론이 울프스피드에 6억 달러를 투자해 지분 9.6%를 확보하고 HBM 패키징 역량을 사전에 확보했다. 클린룸 임대용 선불 2억 7,500만 달러와 5년 공동 R&D 비용 1억 2,500만 달러가 포함된다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리",
+        "장비소재"
+      ]
+    },
+    {
+      "page_id": "44215d7e-f6ef-81ff-b0c9-cce1a6888b42",
+      "page_url": "https://app.notion.com/p/12-26-China-s-First-8-Inch-Silicon-Photonics-Fab-Trails-TSMC-and-GlobalFoundries-12-Inch-Lines-But-44215d7ef6ef81ffb0c9cce1a6888b42",
+      "headline": "12/26 China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI - Wccftech",
+      "date": "2026-12-26",
+      "link": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/",
+      "summary": "Xingyao Photonics가 12월 26일 쑤저우에서 중국 최초의 8인치 90nm 실리콘 포토닉스 양산 라인을 가동한다. TSMC와 GlobalFoundries의 12인치 라인에는 뒤지지만 제재 영향을 피해 국산 AI 칩 클러스터를 연결할 수단이 된다.",
+      "summary_empty": false,
+      "categories": [
+        "파운드리",
+        "글로벌"
+      ]
+    },
+    {
+      "page_id": "44115d7e-f6ef-8110-897c-e677d3348648",
+      "page_url": "https://app.notion.com/p/12-26-2027-HBM-40-SK-44115d7ef6ef8110897ce677d3348648",
+      "headline": "12/26 삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 발목 - 위키트리",
+      "date": "2026-12-26",
+      "link": "https://www.wikitree.co.kr/articles/1186472",
+      "summary": "트렌드포스는 삼성의 2027년 HBM 매출 점유율이 40%로 올라 SK하이닉스 32%를 앞선다고 전망했다. 엔비디아와의 긴밀한 관계가 SK하이닉스의 가격 협상력을 제한한다는 분석이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-810a-b18f-e68b26cddf71",
+      "page_url": "https://app.notion.com/p/12-27-SK-hynix-starts-mass-production-of-HBM4E-memory-with-16Gbps-pins-and-a-12nm-base-die-Busines-44315d7ef6ef810ab18fe68b26cddf71",
+      "headline": "12/27 SK hynix starts mass production of HBM4E memory with 16Gbps pins and a 12nm base die - Business Upturn",
+      "date": "2026-12-27",
+      "link": "https://businessupturn.com/technology/sk-hynix-starts-mass-production-of-hbm4e-memory-with-16gbps-pins-and-a-12nm-base-die/",
+      "summary": "SK하이닉스가 HBM4E 개발을 마치고 양산을 시작했으며 첫 제품은 8단 32GB다. 6월에 샘플을 공급한 더 높은 적층 제품이 아닌 8단이 먼저 나왔다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-810d-a69e-f57e8f1d135d",
+      "page_url": "https://app.notion.com/p/12-27-SK-8-HBM4E-44315d7ef6ef810da69ef57e8f1d135d",
+      "headline": "12/27 SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조 - 디일렉",
+      "date": "2026-12-27",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+      "summary": "SK하이닉스가 HBM4E 8단 32GB 양산 돌입을 밝혔으며 12단보다 8단이 먼저다. 여기서 양산은 내년 AI 가속기 출시 전 검증용 물량 생산을 뜻한다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-8139-9721-e7727ac67408",
+      "page_url": "https://app.notion.com/p/12-27-HBM-SK-HBM4E-8-44315d7ef6ef81399721e7727ac67408",
+      "headline": "12/27 HBM 고객사의 수요가 달라졌다 : SK하이닉스 차세대 HBM4E 8단 조기 양산 들어가 - 허프포스트코리아",
+      "date": "2026-12-27",
+      "link": "https://www.huffingtonpost.kr/article/263268",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-8148-b856-e75560a9e8f7",
+      "page_url": "https://app.notion.com/p/12-27-SK-HBM4E-8-44315d7ef6ef8148b856e75560a9e8f7",
+      "headline": "12/27 SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입 - 전자신문",
+      "date": "2026-12-27",
+      "link": "https://www.etnews.com/20261227000005",
+      "summary": "SK하이닉스가 업계 처음으로 HBM4E 8단(32GB) 양산을 시작했다. 6월 12단 샘플 공급 후 시장 수요 변화에 맞춰 양산 시점을 앞당겼다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-818b-8a18-e318fc62cb04",
+      "page_url": "https://app.notion.com/p/12-27-SK-HBM4E-8-HBM-44315d7ef6ef818b8a18e318fc62cb04",
+      "headline": "12/27 SK하이닉스, 'HBM4E 8단' 세계 첫 양산…HBM 경쟁 공식 바뀐다 - 이투데이",
+      "date": "2026-12-27",
+      "link": "https://www.etoday.co.kr/news/view/2665501",
+      "summary": "HBM 시장 경쟁 공식이 높이 쌓기에서 고객 맞춤형 개발로 바뀌고 있다. SK하이닉스는 12단 샘플 후 수요가 몰린 8단부터 양산에 들어갔다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-818f-917f-cd287fe99035",
+      "page_url": "https://app.notion.com/p/12-27-HBM4E-8-7-HBM-44315d7ef6ef818f917fcd287fe99035",
+      "headline": "12/27 하이닉스 ‘HBM4E 8단’ 양산 돌입⋯ 7세대 HBM 경쟁 치열 - 국민일보",
+      "date": "2026-12-27",
+      "link": "https://www.kmib.co.kr/article/20261227501340",
+      "summary": "SK하이닉스가 고객 수요에 맞춰 12단 대신 8단 HBM4E를 먼저 양산한다. 삼성전자도 시장을 넓히고 있어 HBM 주도권 경쟁이 치열해질 전망이다.",
+      "summary_empty": false,
+      "categories": [
+        "메모리"
+      ]
+    },
+    {
+      "page_id": "44315d7e-f6ef-81d7-885f-f43908a3ac9c",
+      "page_url": "https://app.notion.com/p/12-27-SK-Hynix-starts-mass-production-of-industry-first-8-layer-HBM4E-to-defend-AI-lead-KED-Global-44315d7ef6ef81d7885ff43908a3ac9c",
+      "headline": "12/27 SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global",
+      "date": "2026-12-27",
+      "link": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612270001",
+      "summary": "",
+      "summary_empty": true,
+      "categories": [
+        "메모리"
+      ]
     }
   ],
-  "total": 42,
-  "summary_empty_count": 12
+  "total": 80,
+  "summary_empty_count": 20
 }
