@@ -1,0 +1,1548 @@
+{
+  "generated_at": "2026-12-30T03:11:09.873940+09:00",
+  "field": "반도체",
+  "field_date": "2026-12-30",
+  "stats": {
+    "collected_total": 440,
+    "after_resolve": 436,
+    "after_time_filter": 322,
+    "after_dedup": 310,
+    "after_score_filter": 15,
+    "extracted_success": 13,
+    "extracted_failed": 2
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' - 핀포인트뉴스",
+      "date": "2026-12-29",
+      "source": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518544",
+      "summary": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' 핀포인트뉴스",
+      "body": "뉴욕증시에서 반도체 장비 및 테스트 관련 종목들이 전반적인 상승 흐름을 나타냈다. 반도체 제조공정에 필요한 노광·식각·증착 장비부터 검사·테스트 장비까지 주요 기업들의 주가가 동반 강세를 보이면서 반도체 설비투자 회복에 대한 기대가 다시 부각됐다.\n28일(현지시간) 뉴욕증권거래소에서 반도체 장비 및 테스트 업종의 전체 거래량은 3168만7014주, 거래대금은 50억2239만달러로 집계됐다. 대형 장비 기업을 중심으로 거래가 집중된 가운데 중소형 검사·테스트 업체들도 상승 대열에 합류했다. 업종 내에서는 포트로닉스가 4.52% 올라 가장 높은 상승률을 기록했고, ASML과 램리서치, 온투 이노베이션도 강세를 나타냈다.\n가장 많은 거래대금이 몰린 종목은 네덜란드 반도체 장비업체 ASML 홀딩 ADR이었다. ASML은 3.66% 상승한 1393.78달러에 거래를 마쳤으며, 거래대금은 14억7876만달러에 달했다. 시가총액은 약 5372억달러로 업종 내 최대 규모를 유지했다. ASML은 첨단 반도체 생산에 필수적인 극자외선(EUV) 노광장비를 공급하는 기업이다. 미세공정 경쟁이 심화할수록 고성능 노광장비의 중요성이 커지는 만큼 글로벌 파운드리와 메모리 업체들의 투자",
+      "score": 8.93,
+      "score_raw": 25.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "AI반도체"
+          ],
+          "tech": [
+            "검사장비",
+            "노광",
+            "식각"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "AI반도체",
+          "검사장비",
+          "식각",
+          "노광",
+          "투자",
+          "반도체"
+        ],
+        "summary_hits": [
+          "AI반도체",
+          "검사장비",
+          "식각",
+          "노광",
+          "투자",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "2029년 첫 3D D램 전망…산화물 트랜지스터 앞선 삼성·SK - Counterpoint Research",
+      "date": "2026-12-29",
+      "source": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/ko/insights/3d-dram-oxide-transistor-samsung-sk",
+      "summary": "2029년 첫 3D D램 전망…산화물 트랜지스터 앞선 삼성·SK Counterpoint Research",
+      "body": "- 메모리 적층, D램 칩에서 칩 속 셀 단위로 확대 전망\n- 첫 3D D램은 2029년경, HBM 적용은 2030년대 전망\n- 산화물 트랜지스터는 삼성, SK 선행…마이크론은 미공개\n- HBM 맞춤화, 베이스 다이에서 메모리 셀 설계로 확대\n서울 – 2026년 12월 29일\nD램 칩을 위로 쌓아 온 메모리 적층 기술이 칩 내부의 메모리 셀을 쌓는 단계로 넓어질 전망이다. 카운터포인트리서치(Counterpoint Research)는 셀까지 쌓는 첫 3D D램이 2029년경 등장할 것으로 내다봤다.\n3D D램은 3D 낸드플래시처럼 메모리 셀을 층층이 올리는 방식이다. 현재 고대역폭메모리(HBM)는 D램 칩 16개를 적층하는데, 칩 안의 셀까지 쌓으면 칩을 추가하지 않고도 용량을 늘릴 수 있다. 여기에 쓰일 수 있는 산화물 트랜지스터 분야에서는 삼성전자와 SK하이닉스가 앞서 있다. 두 회사는 산화물 기반 D램을 개발 중인 반면, 마이크론은 관련 작업을 공개하지 않았다.\n카운터포인트리서치 리서치 부사장인 Neil Shah는 국제전자소자학회(IEDM)에서 발표된 SK하이닉스 연구를 분석하며 “산화물 트랜지스터가 대규모로 구현된다면 한국 두 업체가 3D D램에서 우위",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "D램 칩 속까지 쌓는다⋯삼성·SK, 2029년 '3D D램' 승부 - 아이뉴스24",
+      "date": "2026-12-29",
+      "source": "아이뉴스24",
+      "url": "http://www.inews24.com/view/9993159",
+      "summary": "D램 칩 속까지 쌓는다⋯삼성·SK, 2029년 '3D D램' 승부 아이뉴스24",
+      "body": "[아이뉴스24 황세웅 기자] 삼성전자와 SK하이닉스가 차세대 메모리 반도체 시장의 판도를 바꿀 3차원(3D) D램 기술 경쟁에서 앞서 있다는 분석이 나왔다.\n기존 고대역폭메모리(HBM)가 여러 개의 D램 칩을 수직으로 쌓아 용량을 늘리는 방식이었다면 앞으로는 칩 내부의 메모리 셀까지 적층하는 방향으로 기술이 진화할 전망이다.\n29일 시장조사업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 적층하는 첫 3D D램은 2029년경 등장할 것으로 예상된다.\n칩 내부까지 수직 적층⋯삼성·SK, 핵심 기술 선행\n3D D램은 데이터를 저장하는 최소 단위인 메모리 셀을 3D 낸드플래시처럼 수직으로 쌓는 기술이다.\n기존 HBM은 D램 칩의 적층 단수를 높여 용량을 확대해 왔다. 반면 3D D램을 적용하면 칩 자체의 저장 용량을 늘릴 수 있어 적층 단수를 높이지 않고도 더 많은 데이터를 저장할 수 있다.\n3D D램 구현에 활용될 수 있는 핵심 기술 중 하나로는 산화물 트랜지스터가 꼽힌다.\n삼성전자와 SK하이닉스는 산화물 기반 D램 기술을 개발하고 있는 반면 경쟁사인 마이크론은 관련 연구개발 내용을 공개하지 않은 상태다.\n닐 샤 카운터포인트리서치 리서치 부사장은 \"산화물 트",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"2029년 첫 3D D램 등장\"… 삼성·SK, 산화물 트랜지스터로 차세대 HBM 우위 - 디지털데일리",
+      "date": "2026-12-29",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122916364654462",
+      "summary": "\"2029년 첫 3D D램 등장\"… 삼성·SK, 산화물 트랜지스터로 차세대 HBM 우위 디지털데일리",
+      "body": "29일 카운터포인트리서치 분석… 칩 적층에서 칩 내부 '셀 적층' 단계로 진화\n삼성전자·SK하이닉스 산화물 D램 개발 선도 vs 마이크론은 관련 작업 미공개\nHBM 맞춤화 축 '베이스 다이→메모리 셀' 이동… 2030년대 HBM 적용 예상",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK하닉 3D D램 기술 앞서…29년 첫 등장, 30년대 HBM에 적용 - 뉴스1",
+      "date": "2026-12-29",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/industry/general-industry/6402108",
+      "summary": "삼성·SK하닉 3D D램 기술 앞서…29년 첫 등장, 30년대 HBM에 적용 뉴스1",
+      "body": "D램 칩 내부 메모리 셀 수직 적층…칩당 저장 용량 확대\n고객 맞춤형 셀 설계 경쟁 본격화",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HBM 용량 한계 뚫을 ‘3D D램’…“삼전·SK하닉, 기술 경쟁 한발 앞섰다” - www.dt.co.kr",
+      "date": "2026-12-29",
+      "source": "www.dt.co.kr",
+      "url": "https://www.dt.co.kr/article/12103064?ref=naver",
+      "summary": "HBM 용량 한계 뚫을 ‘3D D램’…“삼전·SK하닉, 기술 경쟁 한발 앞섰다” www.dt.co.kr",
+      "body": "산화물 트랜지스터 기술서 한국 업체 앞서\n2029년 첫 3D D램 등장…2030년대 HBM 적용 전망\n고대역폭메모리(HBM)의 용량을 늘리기 위한 기술 경쟁이 D램 칩 적층에서 칩 내부의 메모리 셀 적층으로 확대되고 있다. D램 칩을 추가로 쌓지 않고도 저장 용량을 늘릴 수 있는 3차원(3D) D램이 차세대 메모리 시장의 주요 기술로 떠오르면서 관련 연구에서 앞선 삼성전자와 SK하이닉스가 주도권을 확보할 수 있다는 전망이 나온다.\n글로벌 시장조사업체 카운터포인트리서치는 29일 메모리 셀을 수직으로 적층하는 첫 3D D램이 2029년께 등장할 것으로 내다봤다.\n기존 HBM이 여러 개의 D램 칩을 수직으로 쌓아 용량을 확대하는 방식이라면 3D D램은 3D 낸드플래시처럼 개별 칩 내부의 메모리 셀을 여러 층으로 쌓는 기술이다. 이를 HBM에 적용하면 동일한 수의 D램 칩으로도 더 큰 메모리 용량을 구현할 수 있다.\n카운터포인트리서치는 3D D램 구현에 활용할 수 있는 산화물 트랜지스터 분야에서 삼성전자와 SK하이닉스가 앞서 있다고 평가했다. 두 회사는 산화물 기반 D램을 개발하고 있는 반면 미국 마이크론은 관련 연구 내용을 공개하지 않은 상태다.\n닐 샤 카운터포인",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "엔비디아 AI칩 EUV 설비 최대 9% 차지, 메모리 몫이 GPU보다 많아 - 디지털포커스",
+      "date": "2026-12-29",
+      "source": "디지털포커스",
+      "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26961",
+      "summary": "엔비디아 AI칩 EUV 설비 최대 9% 차지, 메모리 몫이 GPU보다 많아 디지털포커스",
+      "body": "엔비디아 AI 칩이 쓰는 극자외선(EUV) 노광 설비 수요가 2027년 2분기 전 세계 생산 능력의 최대 9%에 이를 것이라는 추정이 나왔다. 이 중 상당 부분은 GPU 칩이 아니라 칩에 함께 쌓이는 고대역폭 메모리(HBM) 생산에 쓰인다.\n엔비디아 칩의 EUV 사용량이 빠르게 늘어난 이유\nAI 연구기관 에포크 AI(Epoch AI)는 HBM이 약 5%, GPU 칩이 약 3.6%를 차지해 메모리 몫이 약 58%에 이를 것으로 추정했다. 엔비디아 AI 칩에 쓰인 노광은 2023년 약 73만 회에서 2025년 740만 회로 10배 넘게 늘었고, 올해 추정치는 1,260만 회다. 올해 엔비디아 사용량은 약 72% 늘었지만 전 세계 EUV 생산 능력은 24~25%만 늘어 엔비디아가 차지하는 몫이 계속 커지고 있다.\n메모리 몫이 커진 데에는 두 가지 이유가 있다. 첫째, 칩 한 개에 들어가는 메모리 용량이 늘었다. H100의 메모리는 80GB였지만 B300과 루빈은 288GB다.\n둘째, 메모리를 만드는 방식이 바뀌었다. HBM3는 EUV를 거의 쓰지 않았지만 SK하이닉스와 삼성전자의 HBM3E와 HBM4는 4~7개 층에 EUV를 쓴다. 이 때문에 칩 한 개당 EUV ",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "엔비디아"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "EUV"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "엔비디아",
+          "메모리",
+          "EUV"
+        ],
+        "summary_hits": [
+          "엔비디아",
+          "메모리",
+          "EUV"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "월덱스, 새해 반도체 식각 부품 수율·설비 가동률 높인다 - 인더스트리뉴스",
+      "date": "2026-12-29",
+      "source": "인더스트리뉴스",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92473",
+      "summary": "월덱스, 새해 반도체 식각 부품 수율·설비 가동률 높인다 인더스트리뉴스",
+      "body": "[인더스트리뉴스 한원석 기자] 배종식 월덱스 대표가 29일 발표한 2027년 신년사에서 반도체 식각 공정에 쓰이는 실리콘·쿼츠 부품의 생산 수율과 설비 가동률을 높이겠다는 방침을 밝혔다. 고객사 생산 공정이 복잡해지는 데 맞춰 부품 공급과 함께 기술 지원을 강화하고 신규 시장을 개척하겠다는 계획도 제시했다.\n배 대표는 부품 시장의 경쟁이 치열해지면서 생산 효율과 품질을 함께 개선해야 한다고 봤다. 그는 “부품 시장이 과거와 달리 경쟁이 치열해 진 상황이며, 자발적인 생존 경쟁력을 갖추지 못한 기업은 도태될 수밖에 없다”며 “우리만의 독보적인 노하우를 바탕으로 반도체 에칭 공정 핵심 부품인 실리콘·쿼츠 파츠의 생산 수율과 설비 가동률을 높여 운영 효율을 극대화하고, 품질 차별화를 통해 초격차 경쟁력을 확보하자”고 당부했다.\n생산능력을 늘리기 위한 투자도 진행 중이다. 월덱스는 구미시와 2600억원 규모의 투자 양해각서(MOU)를 체결한 데 이어 2026년 11월 이사회에서 440억8802만원 규모의 유형자산 투자를 확정했다. 경북 구미시 산동읍 도중리 구미 국가5산업단지 내 부지 9만2717㎡ 매입과 공장 증설을 포함한 금액이다.\n배 대표는 데이터센터와 로봇을",
+      "score": 7.14,
+      "score_raw": 20.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 10,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "수율",
+            "식각"
+          ],
+          "event": [
+            "가동률"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "식각",
+          "수율",
+          "가동률",
+          "반도체"
+        ],
+        "summary_hits": [
+          "식각",
+          "수율",
+          "가동률",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) - Semiconductor Engineering",
+      "date": "2026-12-29",
+      "source": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+      "summary": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) Semiconductor Engineering",
+      "body": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research.\nAbstract:\n“Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions. Here, we introduce Bond IQ, an automated image-based metrology framework that converts registered cross-sectional FIB-SEM datasets into physically interpretable descriptors using classical computer-vision methods. We apply the framework to five blanket chip-level pairings spanning three engineered copper microstructures: coarse-grain (CG), fine-grain locked (FG-L), and fine-grain thermally dynamic (FG-TD) Cu, thermocompression bonded at 210 °C for 2 h. Three coupled but distinct metrics are extracted: Bridged Interface Fraction (BIF), Interface Void",
+      "score": 7.14,
+      "score_raw": 20.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "램리서치"
+          ],
+          "product": [],
+          "tech": [
+            "metrology",
+            "하이브리드본딩"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "램리서치",
+          "하이브리드본딩",
+          "metrology",
+          "semiconductor"
+        ],
+        "summary_hits": [
+          "램리서치",
+          "하이브리드본딩",
+          "metrology",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "The Transcputing TC1000 chip received 10 GB of 3D DRAM and support for 35 billion parameter models. - GameGPU",
+      "date": "2026-12-29",
+      "source": "GameGPU",
+      "url": "https://en.gamegpu.com/news/zhelezo/chip-transcputing-tc1000-poluchil-10-gb-3d-dram-i-podderzhku-modelej-na-35-mlrd-parametrov",
+      "summary": "The Transcputing TC1000 chip received 10 GB of 3D DRAM and support for 35 billion parameter models. GameGPU",
+      "body": "Chinese startup Guangyu Xinchen has unveiled and mass-produced the TC1000 chip for local AI inference under the Transcputing brand. The device is built on a 3D near-memory computing architecture, with a four-layer stack of 3D DRAM (10 GB total) placed directly above the compute die. The claimed performance is 56 TOPS, and the generation rate for a language model with 3 billion parameters reaches 300 tokens per second. Thanks to the vertical memory placement, the developers have achieved a tenfold increase in effective throughput and a threefold reduction in power consumption compared to traditional chips of similar performance.\nThe key feature of the TC1000 is its ability to locally run large language models with a Mixture of Experts architecture, up to 35 billion parameters, while maintaining a limited thermal footprint. Unlike traditional accelerators, which are limited by latency when transferring data between the processor and external memory, Guangyu Xinchen's solution combines in",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의 - 지디넷코리아",
+      "date": "2026-12-29",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261229101708",
+      "summary": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의 지디넷코리아",
+      "body": "삼성전자와 SK하이닉스 낸드 사업부가 올해에 이어 새해에도 생산능력 확대 대신 전환투자에 무게를 둔다. 수요·공급 측면에서 낸드 병목현상이 거의 해소된 가운데, 인공지능(AI)용 고부가품 비중 확대로 수익성을 최대화하려는 전략으로 풀이된다.\n28일 복수 업계 관계자에 따르면 삼성전자, SK하이닉스는 새해 국내 팹을 중심으로 최신 낸드 전환투자에 주력하기 위해 여러 장비 협력사와 논의 중이다.\n삼성전자는 현재 중국 시안 X2 팹에서 9세대(V9) 낸드 전환투자를 진행하고 있다. 규모는 웨이퍼 투입 기준 월 4만 5000장 수준이다. 삼성전자 V9 낸드는 셀(Cell:데이터 저장 최소 단위)을 280단대로 쌓은 제품이다. 대량 양산 중인 제품 가운데 가장 최신 세대에 해당한다.\n삼성전자는 해당 투자 후 새해부터 평택 P2·P3 팹에서 V9 낸드 전환투자를 진행할 계획이다. 반도체 업계 한 관계자는 \"아직 구매주문(PO)이 나오진 않았지만, 삼성전자는 중국 시안 팹 투자가 끝나는대로 평택 V9 전환투자를 집행할 계획\"며 \"전체 투자 규모는 월 7만~8만장 수준으로 관측된다\"고 말했다.\nSK하이닉스는 새해 청주 M15 팹에서 10세대(V10) 등 최첨단 낸드 전환투",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "낸드"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "팹"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "낸드",
+          "투자",
+          "팹"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "낸드",
+          "투자",
+          "팹"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[심층분석] AI 투자 ‘속도 조절’ 국면 진입…내년 HBM·소부장·전력 인프라 실적 차별화 본격화 - 더페어",
+      "date": "2026-12-30",
+      "source": "더페어",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99258",
+      "summary": "[심층분석] AI 투자 ‘속도 조절’ 국면 진입…내년 HBM·소부장·전력 인프라 실적 차별화 본격화 더페어",
+      "body": "[더페어] 최준규 기자 = 올 한 해 동안 글로벌 증시를 뜨겁게 달궜던 인공지능(AI) 설비투자 열기가 내년을 기점으로 ‘무조건적 확장’에서 ‘효율과 수익성 점검’ 단계로 옮겨가고 있다.\n100%에 육박했던 글로벌 빅테크의 AI 데이터센터 투자 증가율이 2027년에는 40~50%대로 둔화할 것이라는 전망이 고개를 들면서 그동안 동반 상승을 누렸던 고대역폭메모리(HBM)와 반도체 소재·부품·장비(소부장) 그리고 전력 인프라 전반의 실적 온도 차가 뚜렷해질 조짐이다.\n가장 먼저 시험대에 오른 영역은 HBM을 중심으로 한 메모리 반도체 밸류체인이다. 설비투자 증가율이 절반 수준으로 꺾인다고 해서 절대적인 투자 규모가 줄어드는 것은 아니다. 여전히 대규모 AI 인프라 구축이 이어지겠지만 과거처럼 모든 사양의 칩을 싹쓸이하던 양적 팽창 흐름은 진정될 가능성이 높다.\n내년에는 차세대 HBM 적층 공정에서의 수율 확보 여부와 발열 제어 및 맞춤형 AI 칩(ASIC) 수요에 얼마나 기민하게 대응할 수 있느냐가 메모리 기업 간 실적 격차를 가르는 핵심 잣대가 된다.\n반도체 소부장 업종 역시 단순한 증설 수혜주에서 기술 장벽과 국산화 역량을 갖춘 기업 위주로 옥석 가리기가 한",
+      "score": 5.89,
+      "score_raw": 16.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 5.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "소부장"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "HBM",
+          "소부장",
+          "투자"
+        ],
+        "summary_hits": [
+          "HBM",
+          "소부장",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) - Semiconductor Engineering",
+      "date": "2026-12-29",
+      "source": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "summary": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) Semiconductor Engineering",
+      "body": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al.\nAbstract Excerpt:\n“We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.”\nFind the technical paper here. December 2026.\nShah, Jainil Dharmil, Shao-Heng Yang, Xinyu Jia, Rishi Parikh, Shantanu Gupta, Vijay Gupta, Aditya Balu et al. “ALDTwin-A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing.” arXiv preprint arXiv:2612.29634 (2026). CC BY-NC-ND 4.0",
+      "score": 4.2,
+      "score_raw": 11.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "증착"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "증착",
+          "semiconductor"
+        ],
+        "summary_hits": [
+          "증착",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "삼성전자, 'CES 2027'에 'C랩 전시관' 마련…C랩 스타트업, 글로벌 성장 기회 모색",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344497",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자"
+        ],
+        "summary_hits": [
+          "삼성전자"
+        ],
+        "negative_hits": [
+          "가전"
+        ]
+      }
+    },
+    {
+      "title": "[내가 쓰는 반도체①] 스냅드래곤이 뭐길래…스마트폰 속 퀄컴의 정체 - 월요신문",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322914",
+      "source": "월요신문",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "퀄컴"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "퀄컴",
+          "반도체"
+        ],
+        "summary_hits": [
+          "퀄컴",
+          "반도체"
+        ],
+        "negative_hits": [
+          "스마트폰"
+        ]
+      }
+    },
+    {
+      "title": "Major U.S. Stock Indexes Open Slightly Lower; Chip Stocks Under Pressure, Intel and Others Fall Over 1% - BigGo Finance",
+      "url": "https://finance.biggo.com/news/4128f3d0-264e-4374-b6f5-7773d5bcebd6",
+      "source": "BigGo Finance",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "인텔"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "인텔"
+        ],
+        "summary_hits": [
+          "인텔"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100101",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SFA반도체, 834억원 투입해 생산능력 확대 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67565",
+      "source": "디일렉",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이천시·경기대·융기원, 반도체 산업 육성 맞손 - 서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612290037",
+      "source": "서울경제TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이천시, '반도체 연구단지' 조성 본격화…경기대·융기원과 협약 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229143300061",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "내년에도 반도체가 끈다…빅테크 ‘돈줄 가뭄’이 변수 - 이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05356246645683440&mediaCodeNo=257",
+      "source": "이데일리",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "美, 中 CXMT 블랙리스트 제외…반도체 규제 강화 속 이례 조치 - 블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682755",
+      "source": "블로터",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "’반도체 호황’ 수도권, 전국 생산비중 53.3% - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229172720yWu",
+      "source": "연합뉴스TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[내가 쓰는 반도체·별책부록] 사람의 몸으로 읽는 로봇 반도체 - 월요신문",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322916",
+      "source": "월요신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "무협, “내년 반도체·선박 등 수출 호조…물류비·환율은 부담” - 물류신문",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324319",
+      "source": "물류신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 호황에도 기업 체감경기 악화…2년 만에 최대폭 하락 - JTBC",
+      "url": "https://news.jtbc.co.kr/article/NB12335388",
+      "source": "JTBC",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...‘반도체 낙수효과’ 한계 - 비즈월드",
+      "url": "https://www.bizwnews.com/news/articleView.html?idxno=156933",
+      "source": "비즈월드",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이와이엘, 양자 기술 기반 보안 반도체 IP 사업 나서 - 보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148332",
+      "source": "보안뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "용인시 반도체 국가산단 내 기업이전단지 49만㎡ 확정…국토부 승인 - 머니투데이",
+      "url": "https://www.mt.co.kr/policy/2026/12/29/2026122917474657868",
+      "source": "머니투데이",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 “대만 반도체는 중국산”…대만 외교부 “중국에 예속되지 않았다” 반발 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100498",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"반도체 포기하겠다\" 백기 선언…靑 강제 빅딜이 낳은 기업들 - 한국경제",
+      "url": "https://www.hankyung.com/article/2026122991641",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "르네사스, 휴머노이드 기업 '아톰'과 전방위 협력…\"피지컬 AI에 반도체 날개 단다\" - 더구루",
+      "url": "https://theguru.co.kr/news/article.html?no=111642",
+      "source": "더구루",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "배터리 장비 엠플러스, 반도체용 로봇 첫 공급 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67456",
+      "source": "디일렉",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "엔비디아 AI칩, 2027년 EUV 생산능력 8~9% 차지…절반 이상 HBM - 테크42",
+      "url": "https://www.tech42.co.kr/https-www-tech42-co-kr-nvidia-euv-capacity-2027/",
+      "source": "테크42",
+      "score": 23.0,
+      "reason": "fetch_fail"
+    },
+    {
+      "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/27/TJMUV56KDVAGXKGUDPE32K5ERU/",
+      "source": "조선일보",
+      "score": 15.0,
+      "reason": "no_body"
+    }
+  ]
+}

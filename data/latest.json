@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T03:10:40.523259+09:00",
+  "generated_at": "2026-12-30T03:11:09.873940+09:00",
   "field": "반도체",
-  "field_date": "2026-12-29",
+  "field_date": "2026-12-30",
   "stats": {
-    "collected_total": 340,
-    "after_resolve": 338,
-    "after_time_filter": 204,
-    "after_dedup": 202,
+    "collected_total": 440,
+    "after_resolve": 436,
+    "after_time_filter": 322,
+    "after_dedup": 310,
     "after_score_filter": 15,
     "extracted_success": 13,
     "extracted_failed": 2
@@ -313,607 +313,586 @@
   },
   "items": [
     {
-      "title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 - JTBC",
-      "date": "2026-12-28",
-      "source": "JTBC",
-      "url": "https://news.jtbc.co.kr/video/NB12334963",
-      "summary": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초 JTBC",
-      "body": "[앵커]\nSK하이닉스가 차세대 AI용 메모리인 HBM4E 8단 제품을 업계 처음으로 양산하기 시작했습니다. 전작보다 전력 효율을 20% 이상 높였는데, 삼성전자와의 차세대 HBM 경쟁도 더 치열해질 전망입니다.\n정아람 기자입니다.",
-      "score": 10.0,
-      "score_raw": 30.0,
+      "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' - 핀포인트뉴스",
+      "date": "2026-12-29",
+      "source": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518544",
+      "summary": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' 핀포인트뉴스",
+      "body": "뉴욕증시에서 반도체 장비 및 테스트 관련 종목들이 전반적인 상승 흐름을 나타냈다. 반도체 제조공정에 필요한 노광·식각·증착 장비부터 검사·테스트 장비까지 주요 기업들의 주가가 동반 강세를 보이면서 반도체 설비투자 회복에 대한 기대가 다시 부각됐다.\n28일(현지시간) 뉴욕증권거래소에서 반도체 장비 및 테스트 업종의 전체 거래량은 3168만7014주, 거래대금은 50억2239만달러로 집계됐다. 대형 장비 기업을 중심으로 거래가 집중된 가운데 중소형 검사·테스트 업체들도 상승 대열에 합류했다. 업종 내에서는 포트로닉스가 4.52% 올라 가장 높은 상승률을 기록했고, ASML과 램리서치, 온투 이노베이션도 강세를 나타냈다.\n가장 많은 거래대금이 몰린 종목은 네덜란드 반도체 장비업체 ASML 홀딩 ADR이었다. ASML은 3.66% 상승한 1393.78달러에 거래를 마쳤으며, 거래대금은 14억7876만달러에 달했다. 시가총액은 약 5372억달러로 업종 내 최대 규모를 유지했다. ASML은 첨단 반도체 생산에 필수적인 극자외선(EUV) 노광장비를 공급하는 기업이다. 미세공정 경쟁이 심화할수록 고성능 노광장비의 중요성이 커지는 만큼 글로벌 파운드리와 메모리 업체들의 투자",
+      "score": 8.93,
+      "score_raw": 25.0,
       "score_detail": {
         "buckets": {
-          "entity": 5,
+          "entity": 0.0,
           "product": 5,
           "tech": 10,
-          "event": 5,
+          "event": 5.0,
           "domain": 2
         },
         "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
+          "entity": [],
           "product": [
-            "HBM"
+            "AI반도체"
           ],
           "tech": [
-            "단수"
+            "검사장비",
+            "노광",
+            "식각"
           ],
           "event": [
-            "양산"
+            "투자"
           ],
           "domain": [
             "반도체"
           ]
         },
         "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산",
+          "AI반도체",
+          "검사장비",
+          "식각",
+          "노광",
+          "투자",
           "반도체"
         ],
         "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산",
+          "AI반도체",
+          "검사장비",
+          "식각",
+          "노광",
+          "투자",
           "반도체"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "HBM 높이 쌓아야 좋다?··· SK하이닉스, 12단 대신 8단 양산 돌입 - 그린포스트코리아",
-      "date": "2026-12-28",
-      "source": "그린포스트코리아",
-      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308486",
-      "summary": "HBM 높이 쌓아야 좋다?··· SK하이닉스, 12단 대신 8단 양산 돌입 그린포스트코리아",
-      "body": "SK하이닉스, 12단 개발했지만, HBM4E 첫 양산 제품 8단 선택\n업계 최고 수준 전송 속도에 전력 효율 20% 개선\nAI 인프라 확대에 성능·비용 효율 동시 요구... 내년 8단 주류 전망\nSK하이닉스가 인공지능(AI)용 7세대 고대역폭메모리(HBM4E) 8단 제품 양산을 앞당겼다. 당초 12단 제품을 먼저 공개했지만, 최근 글로벌 빅테크 기업들이 메모리 성능과 비용 효율을 동시에 따지기 시작하면서 시장의 무게추가 8단으로 기울자 전략을 수정한 것이다.\n28일 반도체 업계에 따르면 SK하이닉스는 차세대 HBM인 HBM4E 개발을 마치고 8단(32GB) 제품 양산에 들어갔다. HBM은 여러 개의 D램을 수직으로 쌓아 올려 데이터 처리 속도와 용량을 극대화한 AI 핵심 메모리다.\n12단 먼저 공개한 SK하이닉스, 양산은 8단부터\nSK하이닉스는 지난해 3GB(기가바이트) 용량의 D램 12개를 쌓은 6세대(HBM4) 36GB 제품의 샘플을 주요 고객사에 공급했다. 지난 6월에는 D램 한 개의 용량을 4GB로 늘려 같은 12단에서 48GB를 구현한 HBM4E 샘플을 선보였다. 통상 최고 용량 모델로 양산에 들어가는 것이 업계 공식이었다.\n그러나 최근 고객 수요가",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "삼전닉스, 'HBM 왕좌 쟁탈전'…SK하이닉스, 8단으로 양산부터 - 머니투데이",
-      "date": "2026-12-28",
-      "source": "머니투데이",
-      "url": "https://www.mt.co.kr/industry/2026/12/27/2026122713120697733",
-      "summary": "삼전닉스, 'HBM 왕좌 쟁탈전'…SK하이닉스, 8단으로 양산부터 머니투데이",
-      "body": "7세대 HBM(고대역폭메모리)의 샘플 공급에서 삼성전자(178,700원 ▼5,000 -2.72%)에 한발 늦었던 SK하이닉스(1,134,000원 ▼44,000 -3.74%)가 양산을 먼저 시작하면서 승부수를 던졌다. D램을 쌓는 적층 높이를 12단에서 8단으로 낮추고 이미 검증된 12나노(nm·10억분의 1m) 베이스 다이를 적용하는 등 안정성에 방점을 찍었다.\n그동안 HBM 시장은 SK하이닉스가 1위를 차지해왔다. 27일 시장조사업체 트렌드포스 등에 따르면 올해 양사의 HBM 시장 점유율은 80%에 육박한다. SK하이닉스가 10%포인트 안팎의 우위를 유지할 것으로 보인다.\n그러나 내년부터는 전체 D램 생산능력에서 앞서는 삼성전자의 1위 탈환 공세가 거세진다. HBM에서 후발주자로 전락했던 삼성전자는 5세대(HBM3E)부터 추격전을 본격화했다. 지난 5월 HBM4E(7세대) 12단의 고객사 샘플 공급은 가장 먼저 해냈고 퀄(품질검증)도 완료했다. 반도체는 샘플이 고객사의 품질 검증을 통과하면 고객사 제품 출시 일정 등에 맞춰 양산에 들어간다.\nSK하이닉스 역시 6월에 7세대 12단 48GB(기가바이트) 제품의 샘플을 고객사에 공급했지만 양산은 8단 제품으로 ",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자",
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "삼성전자",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "삼성전자",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수 - 녹색경제신문",
-      "date": "2026-12-28",
-      "source": "녹색경제신문",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=358814",
-      "summary": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수 녹색경제신문",
-      "body": "검증 단계부터 양산 물량 투입…공급 주도권 확보",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, HBM4E 8단 조기 양산…12단보다 먼저 꺼낸 까닭은 - 에너지경제신문",
-      "date": "2026-12-28",
-      "source": "에너지경제신문",
-      "url": "https://www.ekn.kr/web/view.php?key=20261228022348619",
-      "summary": "SK하이닉스, HBM4E 8단 조기 양산…12단보다 먼저 꺼낸 까닭은 에너지경제신문",
-      "body": "더 높이 쌓는 대신 더 많이 공급하는 전략이 차세대 고대역폭메모리(HBM) 시장에서 통할까. HBM은 D램을 수직으로 쌓아 만드는 메모리로, 단수가 높을수록 용량이 커진다. SK하이닉스는 지난 6월 7세대 제품인 HBM4E의 12단 샘플을 고객사에 보냈고, 업계도 12단이 먼저 양산될 것으로 예상했다. 그러나 회사가 처음 양산에 들어간 제품은 용량이 더 작은 8단이다. 삼성전자가 점유율 격차를 빠르게 좁히는 가운데 고객사 검증 물량을 먼저 확보해 주도권을 지키려는 행보로 풀이된다.\n28일 업계에 따르면 SK하이닉스는 HBM4E 개발을 마치고 8단 제품 양산을 시작한다. 32Gb(기가비트) D램 8개를 쌓은 32GB(기가바이트) 제품으로, 지난 6월 샘플로 공급한 12단 48GB보다 용량이 3분의 1 적다. 대신 스택 하나에 들어가는 D램이 12개에서 8개로 줄어 같은 양의 D램으로 더 많은 제품을 만들 수 있다. 전력 효율은 6세대인 HBM4보다 20% 이상 높아졌다. 회사는 앞으로 8단과 12단 제품의 공급을 함께 늘려갈 계획이다.\nSK하이닉스는 조기 양산을 위해 이미 검증된 공정을 활용했다. HBM 맨 아래에서 데이터 전송을 제어하는 베이스 다이에 양산 ",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, AI 메모리 수요 변화에 선제 대응… HBM4E 8단 조기 양산 - 비즈트리뷴",
-      "date": "2026-12-28",
-      "source": "비즈트리뷴",
-      "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365168",
-      "summary": "SK하이닉스, AI 메모리 수요 변화에 선제 대응… HBM4E 8단 조기 양산 비즈트리뷴",
-      "body": "AI 반도체 시장에서 고대역폭메모리(HBM) 경쟁 구도가 달라지고 있다. 더 많은 D램을 쌓아 용량을 높이는 기술 경쟁과 함께 고객사의 AI 시스템 설계와 연산 특성에 맞춰 제품을 적기에 공급하는 역량이 중요해지는 모습이다.\nSK하이닉스가 차세대 HBM4E 첫 양산 제품으로 8단을 선택한 것도 이러한 수요 변화와 맞닿아 있다.\n28일 반도체업계에 따르면 SK하이닉스는 전날 7세대 HBM인 HBM4E 8단 제품 개발을 완료하고 당초 계획보다 앞당겨 양산에 돌입했다. 지난 6월 글로벌 고객사에 공급한 HBM4E 샘플이 12단 48GB 제품이었다는 점에서 주목할 만한 변화다.\nSK하이닉스에 따르면 최근 AI 알고리즘 고도화로 HBM을 탑재한 시스템 구축 효율성이 높아지는 동시에 AI 가속기 대규모 확장에 필요한 개별 HBM 모듈(큐브) 수요가 빠르게 증가하고 있다. 이에 고객사들이 요구하는 제품도 32Gb D램 칩 8개를 쌓아 32GB 용량을 구현한 HBM4E 8단 중심으로 재편되는 추세다.\n동일한 용량의 D램 칩을 사용한다면 8단 제품은 12단 제품보다 모듈 하나를 생산하는 데 필요한 칩 수가 적다. 한정된 D램 생산능력으로 더 많은 HBM 모듈을 공급할 수 있",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM",
-            "메모리"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스 차기 HBM4E 12단 대신 8단 대량생산 베팅, 삼성전자 추격에 점유율 1위 수성 복안 - 허프포스트코리아",
-      "date": "2026-12-28",
-      "source": "허프포스트코리아",
-      "url": "https://www.huffingtonpost.kr/article/263300",
-      "summary": "SK하이닉스 차기 HBM4E 12단 대신 8단 대량생산 베팅, 삼성전자 추격에 점유율 1위 수성 복안 허프포스트코리아",
-      "body": "SK하이닉스가 미국 엔비디아 등 인공지능(AI) 반도체 기업들의 수요 변화에 발맞춰 적층 단수를 낮춘 차세대 고대역폭메모리(HBM4E) 공급 확대에 나선다.\n최근 삼성전자가 HBM 시장에서 빠르게 점유율 격차를 좁혀오면서 내년에는 SK하이닉스를 제치고 1위에 오를 것이라는 전망까지 나오고 있다.\nSK하이닉스로서는 그동안 HBM 시장에서 주도권을 확보하는 데 기여한 엔비디아와 긴밀한 협력 관계가 판매가격 측면에서는 오히려 부담으로 작용할 수 있는 만큼, 차세대 제품에서 공급 물량과 가격 협상력을 모두 확보하는 일이 중요해질 것이란 전망이 나온다.\n28일 SK하이닉스 안팎 취재를 종합하면 SK하이닉스는 글로벌 AI 반도체 기업들의 신제품 출시 일정에 맞춰 7세대 HBM인 HBM4E를 대규모로 공급하기 위해 고객사별 AI 시스템에 제품을 최적화하는 작업을 본격화할 예정이다.\nSK하이닉스는 HBM4E 개발을 마치고 당초 계획보다 일찍 양산에 들어갔다고 지난 27일 밝혔다. 올해 6월 고객사에 처음 샘플을 공급한 제품은 12단 48기가바이트(GB)였지만, 이번 양산은 8단 32GB 제품부터 시작했다.\n삼성전자가 HBM4E 12단 제품을 앞세워 시장 선점에 나선 것과 ",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5.0,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "삼성전자",
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "시장점유율"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "삼성전자",
-          "HBM",
-          "단수",
-          "시장점유율"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "삼성전자",
-          "HBM",
-          "단수",
-          "시장점유율"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, 7세대 HBM4E 8단 양산 돌입… 차세대 AI 메모리 시장 선점 - Korea IT Times",
-      "date": "2026-12-28",
-      "source": "Korea IT Times",
-      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160575",
-      "summary": "SK하이닉스, 7세대 HBM4E 8단 양산 돌입… 차세대 AI 메모리 시장 선점 Korea IT Times",
-      "body": "글로벌 고객사 수요 대응… 표준 제품 공급 확대 및 맞춤형 HBM 개발 추진\nSK하이닉스가 차세대 고대역폭메모리(HBM) 양산 일정을 앞당기며 글로벌 인공지능(AI) 반도체 시장에서 기술 경쟁력과 공급 주도권 강화에 나섰다.\nSK하이닉스는 7세대 고대역폭메모리인 HBM4E 8단 제품의 개발을 완료하고 27일 양산에 돌입했다고 28일 밝혔다.\n이번 양산은 차세대 AI 가속기용 메모리 시장에서 8단 제품에 대한 고객 수요가 집중되는 데 따른 선제적 대응이다. SK하이닉스는 글로벌 고객사에 검증용 양산 제품을 대량 공급하고, 고객별 AI 시스템에 최적화하는 과정을 거쳐 가속기 출시 일정에 맞춰 본격적인 공급에 나설 계획이다.\n데이터 처리 성능과 전력 효율 동시 개선\nHBM4E 8단 제품은 32Gb(기가비트) 용량의 D램 칩 8개를 수직으로 적층해 총 32GB(기가바이트)의 메모리 용량을 구현했다.\n데이터 처리 속도는 핀당 16Gbps 이상이며, 전력 효율은 이전 세대인 HBM4 대비 20% 이상 향상됐다.\nSK하이닉스는 이번 제품에 10나노급 6세대(1c) D램 공정과 12나노 공정 기반의 베이스 다이, 첨단 패키징 기술인 어드밴스드 MR-MUF(Advanced ",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM",
-            "메모리"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "HBM4E 8단 조기 양산…SK하이닉스, 12단과 병행하는 AI 메모리 승부 - 시사프리즘",
-      "date": "2026-12-28",
-      "source": "시사프리즘",
-      "url": "https://www.giprism.com/news/articleView.html?idxno=13307",
-      "summary": "HBM4E 8단 조기 양산…SK하이닉스, 12단과 병행하는 AI 메모리 승부 시사프리즘",
-      "body": "[SK하이닉스가 7세대 고대역폭메모리 HBM4E 8단 32GB 제품을 양산에 들어갔다. 8단 HBM4E 양산은 업계 처음으로, 32Gb D램 8개를 쌓아 핀당 16Gbps 이상의 속도와 HBM4보다 20% 이상 나은 전력 효율을 확보했다. 고객 수요가 8단으로 몰리자 양산 시점을 앞당겼고 삼성전자와의 차세대 HBM 경쟁이 본격화한다.]\nSK하이닉스가 27일 7세대 고대역폭메모리(HBM) HBM4E 8단 32GB 제품의 개발을 마치고 양산을 시작했다. 8단 HBM4E 양산은 업계 처음이다.\n제품은 32Gb D램 8개를 수직으로 쌓았다. 회사 발표에 따르면 핀당 16Gbps 이상의 속도와 전작 HBM4보다 20% 이상 개선된 전력 효율을 갖췄다.\n10나노급 6세대(1c) 공정의 32Gb D램과 12나노 베이스 다이, 어드밴스드 MR-MUF 패키징을 적용했다.\n회사는 지난 6월 HBM4E 12단 48GB 샘플을 먼저 공급했다. 최근 고객 수요가 32GB 8단으로 옮겨가자 8단 양산 시점을 당초 계획보다 앞당겼다. 12단 제품도 계속 공급한다.\n고객이 8단을 찾는 이유는 공급량이다. 같은 수의 D램 다이를 쓴다면 8단은 12단보다 산술적으로 50% 더 많은 HBM ",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM",
-            "메모리"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "메모리",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, HBM4E 8단 개발 완료·양산…32GB 제품 - 뉴스퀘스트",
-      "date": "2026-12-28",
-      "source": "뉴스퀘스트",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307825",
-      "summary": "SK하이닉스, HBM4E 8단 개발 완료·양산…32GB 제품 뉴스퀘스트",
-      "body": "HBM4E 8단 32GB 제품으로 고객 수요 변화에 선제 대응\n핀당 16Gbps 이상 속도 구현하고 전력 효율 20% 이상 개선\n【뉴스퀘스트=장원수 기자】SK하이닉스가 차세대 AI용 초고성능 D램 ‘HBM4E’의 개발을 마치고 8단 제품 양산에 들어간다고 28일일 발표했다. 고객 수요가 8단으로 쏠리는 흐름에 맞춰 당초 계획보다 양산을 앞당겼다.\n양산 대상은 32Gb(기가비트) D램 단품 칩을 8개 쌓은 HBM4E 8단 32GB(기가바이트)다. AI 인프라가 변화하면서 고객의 용량·적층 단수 요구도 이 제품을 중심으로 바뀌고 있다. AI 알고리즘이 고도화돼 HBM 탑재 시스템의 구축 효율이 높아졌고, AI 가속기를 대규모로 확장하는 데 쓰이는 HBM 큐브(Cube) 수요 역시 급증하면서 8단에 주문이 집중되는 상황이다.\nHBM4E 8단은 HBM4보다 성능과 전력 효율을 높였다. 데이터 처리 속도는 업계 최고인 핀당 16Gbps 이상이며, 전력 효율 개선 폭은 20% 이상이다. 다양한 AI 시스템에서 요구하는 성능을 충족했으며, 초기 샘플부터 빅테크 고객사들과 검증하는 과정에서도 기대 이상의 성능·안정성을 보였다는 평가를 받고 있다.\n적용 기술은 10나노급 6",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "SK하이닉스, 7세대 HBM4E 8단 양산 돌입…세계 최초 - nbn 시사경제",
-      "date": "2026-12-28",
-      "source": "nbn 시사경제",
-      "url": "https://www.nbnbiz.co.kr/news/articleView.html?idxno=48269",
-      "summary": "SK하이닉스, 7세대 HBM4E 8단 양산 돌입…세계 최초 nbn 시사경제",
-      "body": "[nbn시사경제] 박서영 기자\nSK하이닉스가 7세대 고대역폭메모리(HBM)인 'HBM4E' 제품 개발을 완료하고 세계 최초로 8단 양산에 돌입했다고 27일 밝혔다. 이번 양산은 차세대 인공지능(AI)용 D램 시장 경쟁을 한층 가열시킬 전망이다. 회사 측은 AI 인프라 시장 변화에 따라 32기가비트(Gb) D램 단품 칩 8개를 적층한 HBM4E 8단 32기가바이트(GB) 제품에 대한 고객 수요 증가에 선제적으로 대응하기 위한 것이라고 설명했다.\n이번 HBM4E 8단 제품은 이전 세대인 HBM4 대비 성능과 전력 효율이 향상됐다. 핀당 16Gbps(초당 기가비트) 이상의 데이터 처리 속도를 구현했으며, 전력 효율은 20% 이상 개선된 것으로 나타났다. 기술적으로는 10나노급 6세대(1c) 공정 기반의 32Gb D램 단품 칩과 12나노 베이스 다이, 어드밴스드 MR-MUF 공정이 적용됐다. SK하이닉스는 신뢰성이 검증된 12나노 공정과 차별화된 설계 기술을 통해 품질과 공급 안정성을 동시에 확보했다고 강조했다.\nSK하이닉스는 지난 6월 고객사에 HBM4E 12단 48GB 제품 샘플을 공급한 바 있으며, 이번 8단 제품의 조기 양산을 통해 다수의 글로벌 고객사에 양",
-      "score": 10.0,
-      "score_raw": 28.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 5,
-          "product": 5,
-          "tech": 10,
-          "event": 5,
-          "domain": 0.0
-        },
-        "bucket_hits": {
-          "entity": [
-            "하이닉스"
-          ],
-          "product": [
-            "HBM"
-          ],
-          "tech": [
-            "단수"
-          ],
-          "event": [
-            "양산"
-          ],
-          "domain": []
-        },
-        "title_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "summary_hits": [
-          "하이닉스",
-          "HBM",
-          "단수",
-          "양산"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+      "title": "2029년 첫 3D D램 전망…산화물 트랜지스터 앞선 삼성·SK - Counterpoint Research",
       "date": "2026-12-29",
-      "source": "EETimes",
-      "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-      "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The post MacDermid Alpha Brings SiC, GaN Packaging Materials to India appeared first on EE Times.",
-      "body": "MacDermid Alpha Electronics Solutions is expanding its materials portfolio in India to serve the power semiconductor industry, where the growing use of silicon carbide (SiC) and gallium nitride (GaN) in",
-      "score": 4.64,
-      "score_raw": 13.0,
+      "source": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/ko/insights/3d-dram-oxide-transistor-samsung-sk",
+      "summary": "2029년 첫 3D D램 전망…산화물 트랜지스터 앞선 삼성·SK Counterpoint Research",
+      "body": "- 메모리 적층, D램 칩에서 칩 속 셀 단위로 확대 전망\n- 첫 3D D램은 2029년경, HBM 적용은 2030년대 전망\n- 산화물 트랜지스터는 삼성, SK 선행…마이크론은 미공개\n- HBM 맞춤화, 베이스 다이에서 메모리 셀 설계로 확대\n서울 – 2026년 12월 29일\nD램 칩을 위로 쌓아 온 메모리 적층 기술이 칩 내부의 메모리 셀을 쌓는 단계로 넓어질 전망이다. 카운터포인트리서치(Counterpoint Research)는 셀까지 쌓는 첫 3D D램이 2029년경 등장할 것으로 내다봤다.\n3D D램은 3D 낸드플래시처럼 메모리 셀을 층층이 올리는 방식이다. 현재 고대역폭메모리(HBM)는 D램 칩 16개를 적층하는데, 칩 안의 셀까지 쌓으면 칩을 추가하지 않고도 용량을 늘릴 수 있다. 여기에 쓰일 수 있는 산화물 트랜지스터 분야에서는 삼성전자와 SK하이닉스가 앞서 있다. 두 회사는 산화물 기반 D램을 개발 중인 반면, 마이크론은 관련 작업을 공개하지 않았다.\n카운터포인트리서치 리서치 부사장인 Neil Shah는 국제전자소자학회(IEDM)에서 발표된 SK하이닉스 연구를 분석하며 “산화물 트랜지스터가 대규모로 구현된다면 한국 두 업체가 3D D램에서 우위",
+      "score": 8.21,
+      "score_raw": 23.0,
       "score_detail": {
         "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 10.0,
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
           "event": 0.0,
           "domain": 0.0
         },
         "bucket_hits": {
-          "entity": [],
-          "product": [],
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
           "tech": [
-            "GaN",
-            "SiC"
+            "수직D램"
           ],
           "event": [],
           "domain": []
         },
         "title_hits": [
-          "SiC",
-          "GaN"
+          "삼성전자",
+          "DRAM",
+          "수직D램"
         ],
         "summary_hits": [
-          "SiC",
-          "GaN"
+          "삼성전자",
+          "DRAM",
+          "수직D램"
         ],
         "negative_hits": []
       }
     },
     {
-      "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-      "date": "2026-12-28",
-      "source": "EETimes",
-      "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-      "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure. The post From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement appeared first on EE Times.",
-      "body": "I remember Intel’s transition to 300-mm wafer manufacturing in 2002. Working in finance, I was particularly interested in how the transition would affect manufacturing costs and the productivity of",
-      "score": 0.36,
-      "score_raw": 1.0,
+      "title": "D램 칩 속까지 쌓는다⋯삼성·SK, 2029년 '3D D램' 승부 - 아이뉴스24",
+      "date": "2026-12-29",
+      "source": "아이뉴스24",
+      "url": "http://www.inews24.com/view/9993159",
+      "summary": "D램 칩 속까지 쌓는다⋯삼성·SK, 2029년 '3D D램' 승부 아이뉴스24",
+      "body": "[아이뉴스24 황세웅 기자] 삼성전자와 SK하이닉스가 차세대 메모리 반도체 시장의 판도를 바꿀 3차원(3D) D램 기술 경쟁에서 앞서 있다는 분석이 나왔다.\n기존 고대역폭메모리(HBM)가 여러 개의 D램 칩을 수직으로 쌓아 용량을 늘리는 방식이었다면 앞으로는 칩 내부의 메모리 셀까지 적층하는 방향으로 기술이 진화할 전망이다.\n29일 시장조사업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 적층하는 첫 3D D램은 2029년경 등장할 것으로 예상된다.\n칩 내부까지 수직 적층⋯삼성·SK, 핵심 기술 선행\n3D D램은 데이터를 저장하는 최소 단위인 메모리 셀을 3D 낸드플래시처럼 수직으로 쌓는 기술이다.\n기존 HBM은 D램 칩의 적층 단수를 높여 용량을 확대해 왔다. 반면 3D D램을 적용하면 칩 자체의 저장 용량을 늘릴 수 있어 적층 단수를 높이지 않고도 더 많은 데이터를 저장할 수 있다.\n3D D램 구현에 활용될 수 있는 핵심 기술 중 하나로는 산화물 트랜지스터가 꼽힌다.\n삼성전자와 SK하이닉스는 산화물 기반 D램 기술을 개발하고 있는 반면 경쟁사인 마이크론은 관련 연구개발 내용을 공개하지 않은 상태다.\n닐 샤 카운터포인트리서치 리서치 부사장은 \"산화물 트",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"2029년 첫 3D D램 등장\"… 삼성·SK, 산화물 트랜지스터로 차세대 HBM 우위 - 디지털데일리",
+      "date": "2026-12-29",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122916364654462",
+      "summary": "\"2029년 첫 3D D램 등장\"… 삼성·SK, 산화물 트랜지스터로 차세대 HBM 우위 디지털데일리",
+      "body": "29일 카운터포인트리서치 분석… 칩 적층에서 칩 내부 '셀 적층' 단계로 진화\n삼성전자·SK하이닉스 산화물 D램 개발 선도 vs 마이크론은 관련 작업 미공개\nHBM 맞춤화 축 '베이스 다이→메모리 셀' 이동… 2030년대 HBM 적용 예상",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK하닉 3D D램 기술 앞서…29년 첫 등장, 30년대 HBM에 적용 - 뉴스1",
+      "date": "2026-12-29",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/industry/general-industry/6402108",
+      "summary": "삼성·SK하닉 3D D램 기술 앞서…29년 첫 등장, 30년대 HBM에 적용 뉴스1",
+      "body": "D램 칩 내부 메모리 셀 수직 적층…칩당 저장 용량 확대\n고객 맞춤형 셀 설계 경쟁 본격화",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HBM 용량 한계 뚫을 ‘3D D램’…“삼전·SK하닉, 기술 경쟁 한발 앞섰다” - www.dt.co.kr",
+      "date": "2026-12-29",
+      "source": "www.dt.co.kr",
+      "url": "https://www.dt.co.kr/article/12103064?ref=naver",
+      "summary": "HBM 용량 한계 뚫을 ‘3D D램’…“삼전·SK하닉, 기술 경쟁 한발 앞섰다” www.dt.co.kr",
+      "body": "산화물 트랜지스터 기술서 한국 업체 앞서\n2029년 첫 3D D램 등장…2030년대 HBM 적용 전망\n고대역폭메모리(HBM)의 용량을 늘리기 위한 기술 경쟁이 D램 칩 적층에서 칩 내부의 메모리 셀 적층으로 확대되고 있다. D램 칩을 추가로 쌓지 않고도 저장 용량을 늘릴 수 있는 3차원(3D) D램이 차세대 메모리 시장의 주요 기술로 떠오르면서 관련 연구에서 앞선 삼성전자와 SK하이닉스가 주도권을 확보할 수 있다는 전망이 나온다.\n글로벌 시장조사업체 카운터포인트리서치는 29일 메모리 셀을 수직으로 적층하는 첫 3D D램이 2029년께 등장할 것으로 내다봤다.\n기존 HBM이 여러 개의 D램 칩을 수직으로 쌓아 용량을 확대하는 방식이라면 3D D램은 3D 낸드플래시처럼 개별 칩 내부의 메모리 셀을 여러 층으로 쌓는 기술이다. 이를 HBM에 적용하면 동일한 수의 D램 칩으로도 더 큰 메모리 용량을 구현할 수 있다.\n카운터포인트리서치는 3D D램 구현에 활용할 수 있는 산화물 트랜지스터 분야에서 삼성전자와 SK하이닉스가 앞서 있다고 평가했다. 두 회사는 산화물 기반 D램을 개발하고 있는 반면 미국 마이크론은 관련 연구 내용을 공개하지 않은 상태다.\n닐 샤 카운터포인",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "삼성전자",
+          "DRAM",
+          "HBM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "엔비디아 AI칩 EUV 설비 최대 9% 차지, 메모리 몫이 GPU보다 많아 - 디지털포커스",
+      "date": "2026-12-29",
+      "source": "디지털포커스",
+      "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26961",
+      "summary": "엔비디아 AI칩 EUV 설비 최대 9% 차지, 메모리 몫이 GPU보다 많아 디지털포커스",
+      "body": "엔비디아 AI 칩이 쓰는 극자외선(EUV) 노광 설비 수요가 2027년 2분기 전 세계 생산 능력의 최대 9%에 이를 것이라는 추정이 나왔다. 이 중 상당 부분은 GPU 칩이 아니라 칩에 함께 쌓이는 고대역폭 메모리(HBM) 생산에 쓰인다.\n엔비디아 칩의 EUV 사용량이 빠르게 늘어난 이유\nAI 연구기관 에포크 AI(Epoch AI)는 HBM이 약 5%, GPU 칩이 약 3.6%를 차지해 메모리 몫이 약 58%에 이를 것으로 추정했다. 엔비디아 AI 칩에 쓰인 노광은 2023년 약 73만 회에서 2025년 740만 회로 10배 넘게 늘었고, 올해 추정치는 1,260만 회다. 올해 엔비디아 사용량은 약 72% 늘었지만 전 세계 EUV 생산 능력은 24~25%만 늘어 엔비디아가 차지하는 몫이 계속 커지고 있다.\n메모리 몫이 커진 데에는 두 가지 이유가 있다. 첫째, 칩 한 개에 들어가는 메모리 용량이 늘었다. H100의 메모리는 80GB였지만 B300과 루빈은 288GB다.\n둘째, 메모리를 만드는 방식이 바뀌었다. HBM3는 EUV를 거의 쓰지 않았지만 SK하이닉스와 삼성전자의 HBM3E와 HBM4는 4~7개 층에 EUV를 쓴다. 이 때문에 칩 한 개당 EUV ",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "엔비디아"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "EUV"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "엔비디아",
+          "메모리",
+          "EUV"
+        ],
+        "summary_hits": [
+          "엔비디아",
+          "메모리",
+          "EUV"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "월덱스, 새해 반도체 식각 부품 수율·설비 가동률 높인다 - 인더스트리뉴스",
+      "date": "2026-12-29",
+      "source": "인더스트리뉴스",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92473",
+      "summary": "월덱스, 새해 반도체 식각 부품 수율·설비 가동률 높인다 인더스트리뉴스",
+      "body": "[인더스트리뉴스 한원석 기자] 배종식 월덱스 대표가 29일 발표한 2027년 신년사에서 반도체 식각 공정에 쓰이는 실리콘·쿼츠 부품의 생산 수율과 설비 가동률을 높이겠다는 방침을 밝혔다. 고객사 생산 공정이 복잡해지는 데 맞춰 부품 공급과 함께 기술 지원을 강화하고 신규 시장을 개척하겠다는 계획도 제시했다.\n배 대표는 부품 시장의 경쟁이 치열해지면서 생산 효율과 품질을 함께 개선해야 한다고 봤다. 그는 “부품 시장이 과거와 달리 경쟁이 치열해 진 상황이며, 자발적인 생존 경쟁력을 갖추지 못한 기업은 도태될 수밖에 없다”며 “우리만의 독보적인 노하우를 바탕으로 반도체 에칭 공정 핵심 부품인 실리콘·쿼츠 파츠의 생산 수율과 설비 가동률을 높여 운영 효율을 극대화하고, 품질 차별화를 통해 초격차 경쟁력을 확보하자”고 당부했다.\n생산능력을 늘리기 위한 투자도 진행 중이다. 월덱스는 구미시와 2600억원 규모의 투자 양해각서(MOU)를 체결한 데 이어 2026년 11월 이사회에서 440억8802만원 규모의 유형자산 투자를 확정했다. 경북 구미시 산동읍 도중리 구미 국가5산업단지 내 부지 9만2717㎡ 매입과 공장 증설을 포함한 금액이다.\n배 대표는 데이터센터와 로봇을",
+      "score": 7.14,
+      "score_raw": 20.0,
       "score_detail": {
         "buckets": {
           "entity": 0.0,
           "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 1.0
+          "tech": 10,
+          "event": 5.0,
+          "domain": 2
         },
         "bucket_hits": {
           "entity": [],
           "product": [],
-          "tech": [],
+          "tech": [
+            "수율",
+            "식각"
+          ],
+          "event": [
+            "가동률"
+          ],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "식각",
+          "수율",
+          "가동률",
+          "반도체"
+        ],
+        "summary_hits": [
+          "식각",
+          "수율",
+          "가동률",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) - Semiconductor Engineering",
+      "date": "2026-12-29",
+      "source": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+      "summary": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research) Semiconductor Engineering",
+      "body": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research.\nAbstract:\n“Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions. Here, we introduce Bond IQ, an automated image-based metrology framework that converts registered cross-sectional FIB-SEM datasets into physically interpretable descriptors using classical computer-vision methods. We apply the framework to five blanket chip-level pairings spanning three engineered copper microstructures: coarse-grain (CG), fine-grain locked (FG-L), and fine-grain thermally dynamic (FG-TD) Cu, thermocompression bonded at 210 °C for 2 h. Three coupled but distinct metrics are extracted: Bridged Interface Fraction (BIF), Interface Void",
+      "score": 7.14,
+      "score_raw": 20.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "램리서치"
+          ],
+          "product": [],
+          "tech": [
+            "metrology",
+            "하이브리드본딩"
+          ],
           "event": [],
           "domain": [
             "semiconductor"
           ]
         },
-        "title_hits": [],
+        "title_hits": [
+          "램리서치",
+          "하이브리드본딩",
+          "metrology",
+          "semiconductor"
+        ],
         "summary_hits": [
+          "램리서치",
+          "하이브리드본딩",
+          "metrology",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "The Transcputing TC1000 chip received 10 GB of 3D DRAM and support for 35 billion parameter models. - GameGPU",
+      "date": "2026-12-29",
+      "source": "GameGPU",
+      "url": "https://en.gamegpu.com/news/zhelezo/chip-transcputing-tc1000-poluchil-10-gb-3d-dram-i-podderzhku-modelej-na-35-mlrd-parametrov",
+      "summary": "The Transcputing TC1000 chip received 10 GB of 3D DRAM and support for 35 billion parameter models. GameGPU",
+      "body": "Chinese startup Guangyu Xinchen has unveiled and mass-produced the TC1000 chip for local AI inference under the Transcputing brand. The device is built on a 3D near-memory computing architecture, with a four-layer stack of 3D DRAM (10 GB total) placed directly above the compute die. The claimed performance is 56 TOPS, and the generation rate for a language model with 3 billion parameters reaches 300 tokens per second. Thanks to the vertical memory placement, the developers have achieved a tenfold increase in effective throughput and a threefold reduction in power consumption compared to traditional chips of similar performance.\nThe key feature of the TC1000 is its ability to locally run large language models with a Mixture of Experts architecture, up to 35 billion parameters, while maintaining a limited thermal footprint. Unlike traditional accelerators, which are limited by latency when transferring data between the processor and external memory, Guangyu Xinchen's solution combines in",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의 - 지디넷코리아",
+      "date": "2026-12-29",
+      "source": "지디넷코리아",
+      "url": "https://zdnet.co.kr/view/?no=20261229101708",
+      "summary": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의 지디넷코리아",
+      "body": "삼성전자와 SK하이닉스 낸드 사업부가 올해에 이어 새해에도 생산능력 확대 대신 전환투자에 무게를 둔다. 수요·공급 측면에서 낸드 병목현상이 거의 해소된 가운데, 인공지능(AI)용 고부가품 비중 확대로 수익성을 최대화하려는 전략으로 풀이된다.\n28일 복수 업계 관계자에 따르면 삼성전자, SK하이닉스는 새해 국내 팹을 중심으로 최신 낸드 전환투자에 주력하기 위해 여러 장비 협력사와 논의 중이다.\n삼성전자는 현재 중국 시안 X2 팹에서 9세대(V9) 낸드 전환투자를 진행하고 있다. 규모는 웨이퍼 투입 기준 월 4만 5000장 수준이다. 삼성전자 V9 낸드는 셀(Cell:데이터 저장 최소 단위)을 280단대로 쌓은 제품이다. 대량 양산 중인 제품 가운데 가장 최신 세대에 해당한다.\n삼성전자는 해당 투자 후 새해부터 평택 P2·P3 팹에서 V9 낸드 전환투자를 진행할 계획이다. 반도체 업계 한 관계자는 \"아직 구매주문(PO)이 나오진 않았지만, 삼성전자는 중국 시안 팹 투자가 끝나는대로 평택 V9 전환투자를 집행할 계획\"며 \"전체 투자 규모는 월 7만~8만장 수준으로 관측된다\"고 말했다.\nSK하이닉스는 새해 청주 M15 팹에서 10세대(V10) 등 최첨단 낸드 전환투",
+      "score": 6.07,
+      "score_raw": 17.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "낸드"
+          ],
+          "tech": [],
+          "event": [
+            "투자"
+          ],
+          "domain": [
+            "팹"
+          ]
+        },
+        "title_hits": [
+          "삼성전자",
+          "낸드",
+          "투자",
+          "팹"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "낸드",
+          "투자",
+          "팹"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[심층분석] AI 투자 ‘속도 조절’ 국면 진입…내년 HBM·소부장·전력 인프라 실적 차별화 본격화 - 더페어",
+      "date": "2026-12-30",
+      "source": "더페어",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99258",
+      "summary": "[심층분석] AI 투자 ‘속도 조절’ 국면 진입…내년 HBM·소부장·전력 인프라 실적 차별화 본격화 더페어",
+      "body": "[더페어] 최준규 기자 = 올 한 해 동안 글로벌 증시를 뜨겁게 달궜던 인공지능(AI) 설비투자 열기가 내년을 기점으로 ‘무조건적 확장’에서 ‘효율과 수익성 점검’ 단계로 옮겨가고 있다.\n100%에 육박했던 글로벌 빅테크의 AI 데이터센터 투자 증가율이 2027년에는 40~50%대로 둔화할 것이라는 전망이 고개를 들면서 그동안 동반 상승을 누렸던 고대역폭메모리(HBM)와 반도체 소재·부품·장비(소부장) 그리고 전력 인프라 전반의 실적 온도 차가 뚜렷해질 조짐이다.\n가장 먼저 시험대에 오른 영역은 HBM을 중심으로 한 메모리 반도체 밸류체인이다. 설비투자 증가율이 절반 수준으로 꺾인다고 해서 절대적인 투자 규모가 줄어드는 것은 아니다. 여전히 대규모 AI 인프라 구축이 이어지겠지만 과거처럼 모든 사양의 칩을 싹쓸이하던 양적 팽창 흐름은 진정될 가능성이 높다.\n내년에는 차세대 HBM 적층 공정에서의 수율 확보 여부와 발열 제어 및 맞춤형 AI 칩(ASIC) 수요에 얼마나 기민하게 대응할 수 있느냐가 메모리 기업 간 실적 격차를 가르는 핵심 잣대가 된다.\n반도체 소부장 업종 역시 단순한 증설 수혜주에서 기술 장벽과 국산화 역량을 갖춘 기업 위주로 옥석 가리기가 한",
+      "score": 5.89,
+      "score_raw": 16.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 5.0,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "HBM"
+          ],
+          "tech": [
+            "소부장"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "HBM",
+          "소부장",
+          "투자"
+        ],
+        "summary_hits": [
+          "HBM",
+          "소부장",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) - Semiconductor Engineering",
+      "date": "2026-12-29",
+      "source": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "summary": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) Semiconductor Engineering",
+      "body": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al.\nAbstract Excerpt:\n“We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.”\nFind the technical paper here. December 2026.\nShah, Jainil Dharmil, Shao-Heng Yang, Xinyu Jia, Rishi Parikh, Shantanu Gupta, Vijay Gupta, Aditya Balu et al. “ALDTwin-A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing.” arXiv preprint arXiv:2612.29634 (2026). CC BY-NC-ND 4.0",
+      "score": 4.2,
+      "score_raw": 11.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "증착"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [
+          "증착",
+          "semiconductor"
+        ],
+        "summary_hits": [
+          "증착",
           "semiconductor"
         ],
         "negative_hits": []
@@ -922,41 +901,42 @@
   ],
   "dropped_below_threshold": [
     {
-      "title": "우노실리콘, 스케일업 팁스 선정…산업용 센서 MCU 시장 진출",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67471",
-      "source": "THELEC_반도체",
+      "title": "삼성전자, 'CES 2027'에 'C랩 전시관' 마련…C랩 스타트업, 글로벌 성장 기회 모색",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344497",
+      "source": "KIPOST",
       "score": 3.0,
       "score_detail": {
         "buckets": {
-          "entity": 0.0,
+          "entity": 5,
           "product": 0.0,
           "tech": 0.0,
-          "event": 2.0,
-          "domain": 1.0
+          "event": 0.0,
+          "domain": 0.0
         },
         "bucket_hits": {
-          "entity": [],
+          "entity": [
+            "삼성전자"
+          ],
           "product": [],
           "tech": [],
-          "event": [
-            "투자"
-          ],
-          "domain": [
-            "반도체"
-          ]
+          "event": [],
+          "domain": []
         },
-        "title_hits": [],
-        "summary_hits": [
-          "투자",
-          "반도체"
+        "title_hits": [
+          "삼성전자"
         ],
-        "negative_hits": []
+        "summary_hits": [
+          "삼성전자"
+        ],
+        "negative_hits": [
+          "가전"
+        ]
       }
     },
     {
-      "title": "AMD, 프리마켓 2.94% 급락…대중국 반도체 통제 강화에 긴장 - 제민일보",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=855834",
-      "source": "제민일보",
+      "title": "[내가 쓰는 반도체①] 스냅드래곤이 뭐길래…스마트폰 속 퀄컴의 정체 - 월요신문",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322914",
+      "source": "월요신문",
       "score": 2.5,
       "score_detail": {
         "buckets": {
@@ -968,7 +948,7 @@
         },
         "bucket_hits": {
           "entity": [
-            "AMD"
+            "퀄컴"
           ],
           "product": [],
           "tech": [],
@@ -978,21 +958,145 @@
           ]
         },
         "title_hits": [
-          "AMD",
+          "퀄컴",
           "반도체"
         ],
         "summary_hits": [
-          "AMD",
+          "퀄컴",
           "반도체"
         ],
         "negative_hits": [
-          "급락"
+          "스마트폰"
         ]
       }
     },
     {
-      "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228174500009",
+      "title": "Major U.S. Stock Indexes Open Slightly Lower; Chip Stocks Under Pressure, Intel and Others Fall Over 1% - BigGo Finance",
+      "url": "https://finance.biggo.com/news/4128f3d0-264e-4374-b6f5-7773d5bcebd6",
+      "source": "BigGo Finance",
+      "score": 2.5,
+      "score_detail": {
+        "buckets": {
+          "entity": 2.5,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "인텔"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "인텔"
+        ],
+        "summary_hits": [
+          "인텔"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100101",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SFA반도체, 834억원 투입해 생산능력 확대 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67565",
+      "source": "디일렉",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이천시·경기대·융기원, 반도체 산업 육성 맞손 - 서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612290037",
+      "source": "서울경제TV",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이천시, '반도체 연구단지' 조성 본격화…경기대·융기원과 협약 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261229143300061",
       "source": "연합뉴스",
       "score": 2.0,
       "score_detail": {
@@ -1022,9 +1126,9 @@
       }
     },
     {
-      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...대중 반도체 수출 통제 우려에 '일제 하락' - 뉴스핌",
-      "url": "https://www.newspim.com/news/view/20261228001170",
-      "source": "뉴스핌",
+      "title": "내년에도 반도체가 끈다…빅테크 ‘돈줄 가뭄’이 변수 - 이데일리",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05356246645683440&mediaCodeNo=257",
+      "source": "이데일리",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1053,9 +1157,9 @@
       }
     },
     {
-      "title": "반도체가 불러온 변화의 바람…광주 대학가 ‘들썩’ - 광주드림",
-      "url": "https://www.gjdream.com/news/articleView.html?idxno=675467",
-      "source": "광주드림",
+      "title": "美, 中 CXMT 블랙리스트 제외…반도체 규제 강화 속 이례 조치 - 블로터",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682755",
+      "source": "블로터",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1084,9 +1188,9 @@
       }
     },
     {
-      "title": "美 쿠바 공습에 미국채 소폭 강세…반도체 규제 겹쳐 주식선물 하락 - 연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451568",
-      "source": "연합인포맥스",
+      "title": "’반도체 호황’ 수도권, 전국 생산비중 53.3% - 연합뉴스TV",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229172720yWu",
+      "source": "연합뉴스TV",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1115,9 +1219,9 @@
       }
     },
     {
-      "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’ - 동아일보",
-      "url": "https://www.donga.com/news/Economy/article/all/20261228/135279168/2",
-      "source": "동아일보",
+      "title": "[내가 쓰는 반도체·별책부록] 사람의 몸으로 읽는 로봇 반도체 - 월요신문",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322916",
+      "source": "월요신문",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1146,9 +1250,9 @@
       }
     },
     {
-      "title": "미국증시, 쿠바 공습·대중 반도체 발 하락 출발 - 한스경제",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899082",
-      "source": "한스경제",
+      "title": "무협, “내년 반도체·선박 등 수출 호조…물류비·환율은 부담” - 물류신문",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324319",
+      "source": "물류신문",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1177,8 +1281,163 @@
       }
     },
     {
-      "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락 [월가 업&다운] - 한국경제",
-      "url": "https://www.hankyung.com/article/202612287019i",
+      "title": "반도체 호황에도 기업 체감경기 악화…2년 만에 최대폭 하락 - JTBC",
+      "url": "https://news.jtbc.co.kr/article/NB12335388",
+      "source": "JTBC",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...‘반도체 낙수효과’ 한계 - 비즈월드",
+      "url": "https://www.bizwnews.com/news/articleView.html?idxno=156933",
+      "source": "비즈월드",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이와이엘, 양자 기술 기반 보안 반도체 IP 사업 나서 - 보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148332",
+      "source": "보안뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "용인시 반도체 국가산단 내 기업이전단지 49만㎡ 확정…국토부 승인 - 머니투데이",
+      "url": "https://www.mt.co.kr/policy/2026/12/29/2026122917474657868",
+      "source": "머니투데이",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "트럼프 “대만 반도체는 중국산”…대만 외교부 “중국에 예속되지 않았다” 반발 - 전남일보|진일보",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100498",
+      "source": "전남일보|진일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"반도체 포기하겠다\" 백기 선언…靑 강제 빅딜이 낳은 기업들 - 한국경제",
+      "url": "https://www.hankyung.com/article/2026122991641",
       "source": "한국경제",
       "score": 2.0,
       "score_detail": {
@@ -1208,9 +1467,9 @@
       }
     },
     {
-      "title": "미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피 - 연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451566",
-      "source": "연합인포맥스",
+      "title": "르네사스, 휴머노이드 기업 '아톰'과 전방위 협력…\"피지컬 AI에 반도체 날개 단다\" - 더구루",
+      "url": "https://theguru.co.kr/news/article.html?no=111642",
+      "source": "더구루",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1239,288 +1498,9 @@
       }
     },
     {
-      "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\" - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228008700071",
-      "source": "연합뉴스",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "美 쿠바 공습에 반도체 규제까지…산타랠리 제동걸리나[월가 업&다운] - 한국경제",
-      "url": "https://www.hankyung.com/article/202612286993i",
-      "source": "한국경제",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451559",
-      "source": "연합인포맥스",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "\"충남 반도체 장비 기업, 경기 하강기 영향 상대적으로 클수도\" - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228118500063",
-      "source": "연합뉴스",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세(종합) - 연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261228036251008",
-      "source": "연합뉴스",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 - 한겨레",
-      "url": "https://www.hani.co.kr/arti/international/america/1293893.html",
-      "source": "한겨레",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "'호남권 반도체·AI' 인재, 지산지소...반도체 특화 마이스트고 목포·해남공고 개교 준비 박차 - 스트레이트뉴스",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318733",
-      "source": "스트레이트뉴스",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "코스피, 미국 반도체 수출통제 우려에 2.1% 하락 - 코리아리포트",
-      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56483",
-      "source": "코리아리포트",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "송도 반도체공장서 ‘화학물질’ 누출 노동자 피해, “건강권 보장하라” - 인천투데이",
-      "url": "https://www.incheontoday.com/news/articleView.html?idxno=328383",
-      "source": "인천투데이",
-      "score": 2.0,
-      "score_detail": {
-        "buckets": {
-          "entity": 0.0,
-          "product": 0.0,
-          "tech": 0.0,
-          "event": 0.0,
-          "domain": 2
-        },
-        "bucket_hits": {
-          "entity": [],
-          "product": [],
-          "tech": [],
-          "event": [],
-          "domain": [
-            "반도체"
-          ]
-        },
-        "title_hits": [
-          "반도체"
-        ],
-        "summary_hits": [
-          "반도체"
-        ],
-        "negative_hits": []
-      }
-    },
-    {
-      "title": "미 반도체 수출통제 우려에 코스피 2%대 하락 - 뉴스토마토",
-      "url": "https://www.newstomato.com/ReadNews.aspx?no=1325574",
-      "source": "뉴스토마토",
+      "title": "배터리 장비 엠플러스, 반도체용 로봇 첫 공급 - 디일렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67456",
+      "source": "디일렉",
       "score": 2.0,
       "score_detail": {
         "buckets": {
@@ -1551,17 +1531,17 @@
   ],
   "extract_failed": [
     {
-      "title": "[사설] SK하이닉스 HBM4E 8단 조기양산 승부, HBM 1위 열쇠는 고객 지도다 - 비즈니스포스트",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455413",
-      "source": "비즈니스포스트",
-      "score": 28.0,
+      "title": "엔비디아 AI칩, 2027년 EUV 생산능력 8~9% 차지…절반 이상 HBM - 테크42",
+      "url": "https://www.tech42.co.kr/https-www-tech42-co-kr-nvidia-euv-capacity-2027/",
+      "source": "테크42",
+      "score": 23.0,
       "reason": "fetch_fail"
     },
     {
-      "title": "HBM 1위 싸움…8단 SK vs. 12단 삼성 - SBS Biz",
-      "url": "https://biz.sbs.co.kr/article/20000355415",
-      "source": "SBS Biz",
-      "score": 23.0,
+      "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화 - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/27/TJMUV56KDVAGXKGUDPE32K5ERU/",
+      "source": "조선일보",
+      "score": 15.0,
       "reason": "no_body"
     }
   ]
