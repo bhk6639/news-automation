@@ -1,0 +1,1565 @@
+{
+  "generated_at": "2027-01-01T03:06:22.505409+09:00",
+  "field": "반도체",
+  "field_date": "2027-01-01",
+  "stats": {
+    "collected_total": 340,
+    "after_resolve": 337,
+    "after_time_filter": 221,
+    "after_dedup": 209,
+    "after_score_filter": 15,
+    "extracted_success": 14,
+    "extracted_failed": 1
+  },
+  "keywords_snapshot": {
+    "critical": [
+      "2D반도체",
+      "4F2",
+      "BCAT",
+      "CXL",
+      "DRAM세대",
+      "EUV",
+      "FeFET",
+      "FeRAM",
+      "IGZO",
+      "MRAM",
+      "PCRAM",
+      "PIM",
+      "RCAT",
+      "ReRAM",
+      "SOT-MRAM",
+      "STT-MRAM",
+      "VCAT",
+      "VCT",
+      "high-NA",
+      "강유전체",
+      "노드",
+      "뉴로모픽",
+      "단수",
+      "더블스택",
+      "매립게이트",
+      "새들핀",
+      "셀렉터",
+      "셀온페리",
+      "셀커패시턴스",
+      "수직D램",
+      "채널홀",
+      "캐패시터리스",
+      "트리플스택"
+    ],
+    "strong": [
+      "AI반도체",
+      "ALD",
+      "AS-ALD",
+      "ASML",
+      "CFET",
+      "CTF",
+      "CVD",
+      "Cu-Cu",
+      "D2W",
+      "DDR5",
+      "DRAM",
+      "FCVD",
+      "GAA",
+      "GDDR",
+      "HBM",
+      "HDP-CVD",
+      "HKMG",
+      "KLA",
+      "LPCVD",
+      "LPDDR",
+      "MIM",
+      "MOCVD",
+      "MR-MUF",
+      "Micron",
+      "NAND",
+      "Nvidia",
+      "ONO",
+      "PEALD",
+      "PECVD",
+      "PVD",
+      "PowerVia",
+      "RibbonFET",
+      "Ru",
+      "SMIC",
+      "TSMC",
+      "TiN",
+      "UMC",
+      "W2W",
+      "ZAZ",
+      "backside_power",
+      "bowing",
+      "etching",
+      "forksheet",
+      "lithography",
+      "nanosheet",
+      "갭필",
+      "고종횡비",
+      "글로벌파운드리",
+      "난야",
+      "낸드",
+      "노광",
+      "다중패터닝",
+      "도쿄일렉트론",
+      "라피더스",
+      "램리서치",
+      "램프업",
+      "마이크론",
+      "매스리플로우",
+      "몰리브덴",
+      "바텀업",
+      "박막",
+      "삼성전자",
+      "샌디스크",
+      "선택비",
+      "선택적증착",
+      "섬코",
+      "솔리다임",
+      "스트링스택",
+      "스퍼터링",
+      "시스템반도체",
+      "식각",
+      "신에츠",
+      "양산",
+      "어드밴테스트",
+      "어플라이드",
+      "엔비디아",
+      "웨스턴디지털",
+      "윈본드",
+      "증착",
+      "칩온웨이퍼",
+      "컴포멀리티",
+      "크라이오식각",
+      "키옥시아",
+      "펠리클",
+      "하이닉스",
+      "하이브리드본딩"
+    ],
+    "medium": [
+      "10나노급",
+      "2.5D",
+      "3D IC",
+      "ALE",
+      "ASIC",
+      "BEOL",
+      "CD-SEM",
+      "CHIPS Act",
+      "CMP",
+      "CPO",
+      "CoWoS",
+      "DDR6",
+      "DTCO",
+      "EMC",
+      "EMIB",
+      "FEOL",
+      "FinFET",
+      "Foveros",
+      "GaN",
+      "HPSP",
+      "JSR",
+      "MOL",
+      "MoS2",
+      "OCD",
+      "OPC",
+      "QLC",
+      "RDL",
+      "RIE",
+      "SK실트론",
+      "SiC",
+      "SiGe",
+      "SoIC",
+      "TLC",
+      "TSV",
+      "UCIe",
+      "capex",
+      "chiplet",
+      "chiplets",
+      "e-beam",
+      "export control",
+      "foundry",
+      "high-k",
+      "immersion",
+      "interposer",
+      "low-k",
+      "metrology",
+      "microbump",
+      "overlay",
+      "peripheral",
+      "photoresist",
+      "seam",
+      "subsidy",
+      "void",
+      "가동률",
+      "감산",
+      "건식식각",
+      "검사장비",
+      "게이트스택",
+      "결함검사",
+      "고대역폭",
+      "네패스",
+      "넥스틴",
+      "도쿄오카",
+      "도핑",
+      "동진쎄미켐",
+      "마스크블랭크",
+      "메모리",
+      "몰딩",
+      "백그라인딩",
+      "버퍼다이",
+      "번인",
+      "베이스다이",
+      "보조금",
+      "삼성파운드리",
+      "소부장",
+      "솔브레인",
+      "수율",
+      "수주",
+      "수출규제",
+      "슬러리",
+      "습식식각",
+      "시장점유율",
+      "신뢰성",
+      "실리콘포토닉스",
+      "어닐",
+      "언더필",
+      "에스앤에스텍",
+      "에피택시",
+      "워피지",
+      "원익IPS",
+      "웨이퍼보우",
+      "웨이퍼본딩",
+      "웨이퍼투입",
+      "유리기판",
+      "이오테크닉스",
+      "이온주입",
+      "인수",
+      "인텔 파운드리",
+      "일함수",
+      "전구체",
+      "접합",
+      "주성엔지니어링",
+      "증설",
+      "침지노광",
+      "칩렛",
+      "칩스법",
+      "케이씨텍",
+      "코어다이",
+      "투자",
+      "특수가스",
+      "파운드리",
+      "파크시스템스",
+      "패널레벨",
+      "팬아웃",
+      "평탄화",
+      "포토레지스트",
+      "포토마스크",
+      "퓨리오사",
+      "플라즈마식각",
+      "피에스케이",
+      "하나마이크론",
+      "한미반도체",
+      "화합물반도체"
+    ],
+    "weak": [
+      "AI서버",
+      "AMD",
+      "Arm",
+      "fab",
+      "semiconductor",
+      "wafer",
+      "공정",
+      "마벨",
+      "미디어텍",
+      "반도체",
+      "브로드컴",
+      "시높시스",
+      "웨이퍼",
+      "인텔",
+      "케이던스",
+      "퀄컴",
+      "팹"
+    ],
+    "neg_strong": [
+      "스포츠",
+      "연예",
+      "종목추천",
+      "코인",
+      "테마주"
+    ],
+    "neg_weak": [
+      "DX부문",
+      "ETF",
+      "MX사업부",
+      "가전",
+      "갤럭시",
+      "급등",
+      "급락",
+      "냉장고",
+      "단순주가",
+      "레버리지",
+      "모바일경험",
+      "무선사업부",
+      "버즈",
+      "비스포크",
+      "상한가",
+      "생활가전",
+      "세탁기",
+      "스마트폰",
+      "시황",
+      "에어컨",
+      "워치",
+      "폴더블"
+    ]
+  },
+  "items": [
+    {
+      "title": "SK하이닉스, ASML 노광장비에 21조원 투자…AI 메모리 생산 기반 확대 - Korea IT Times",
+      "date": "2026-12-31",
+      "source": "Korea IT Times",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160716",
+      "summary": "SK하이닉스, ASML 노광장비에 21조원 투자…AI 메모리 생산 기반 확대 Korea IT Times",
+      "body": "EUV·DUV 장기 공급 계약으로 생산설비 확보…중장기 메모리 수요 대응\nSK하이닉스가 인공지능(AI) 산업 성장에 따른 메모리 반도체 수요 확대에 대응하기 위해 대규모 생산설비 투자에 나선다. 올해 초 극자외선(EUV) 노광장비에 이어 심자외선(DUV) 노광장비까지 장기 공급 계약을 체결하면서 차세대 메모리 생산 경쟁력 강화에 속도를 내고 있다.\nSK하이닉스는 네덜란드 반도체 장비업체 ASML로부터 65억3000만 유로(약 9조3135억원) 규모의 DUV 노광장비를 취득하기로 결정했다고 30일 공시했다. 이는 지난해 말 연결 재무제표 기준 자산총액의 5.3%에 해당하는 규모다.\n이번 계약에는 신규 노광장비 구매뿐 아니라 장비 설치 및 개조 비용도 포함됐다. SK하이닉스는 2028년 말까지 생산 계획에 맞춰 장비를 순차적으로 도입하고, 개별 장비의 취득 시점에 따라 대금을 분할 지급할 예정이다.\n앞서 SK하이닉스는 지난 3월에도 ASML과 약 11조9496억원 규모의 EUV 노광장비 도입 계약을 체결했다. 이번 DUV 장비 계약을 포함하면 올해 공시한 ASML 노광장비 구매 결정액은 약 21조2631억원에 달한다.\nEUV·DUV 동시 확보로 메모리 생산 경쟁",
+      "score": 8.84,
+      "score_raw": 24.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 7.5,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "하이닉스"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "노광"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "ASML",
+          "하이닉스",
+          "메모리",
+          "노광",
+          "투자"
+        ],
+        "summary_hits": [
+          "ASML",
+          "하이닉스",
+          "메모리",
+          "노광",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자, 하이NA EUV 내년부터 본격 검증… “D램 생산효율 3배 높인다” - Chosunbiz",
+      "date": "2026-12-31",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/31/S2CV2EGD6NBMLDUVGLVJGTG7NA/",
+      "summary": "삼성전자, 하이NA EUV 내년부터 본격 검증… “D램 생산효율 3배 높인다” Chosunbiz",
+      "body": "삼성전자가 현재 반도체 업계 최고 기술이 접목된 고개구수(High-NA) 극자외선(EUV) 노광 장비를 D램에 먼저 투입해 복잡해진 공정을 줄이는 전략을 추진하고 있다. 특히 내년은 본격 양산 적용을 1년 앞두고 공정을 검증하는 시기가 될 전망이다.\n31일 업계에 따르면 삼성전자는 오는 2028년 D램 양산에 하이NA EUV 장비를 업계 최초로 적용할 계획이다. 이를 위해 내년에는 장비 성능을 넘어 수율과 생산성을 확인하는 작업이 핵심 과제가 될 것으로 보인다.\n하이NA EUV는 빛으로 반도체 원판(웨이퍼)에 회로를 새기는 노광장비 가운데 가장 최신 기술이 적용된 장비다. 빛을 모으는 능력(개구수)을 기존 0.33에서 0.55로 높여 더 가는 회로를 또렷하게 그릴 수 있다. 카메라에 비유하면 가장 좋은 성능의 렌즈를 단 셈이다.\n가격은 대당 약 4억달러(약 5500억원)로 기존 EUV 장비의 두 배 수준이며, 네덜란드 반도체 장비회사 ASML이 독점 생산한다. 회로를 얼마나 가늘게 그리느냐가 D램 성능과 원가를 좌우하는 만큼 인공지능(AI) 시대 메모리 주도권을 가를 핵심 장비로 꼽힌다.\nD램은 회로가 가늘어질수록 한 층을 여러 번에 나눠 찍어야 하는 부담이",
+      "score": 8.21,
+      "score_raw": 23.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "EUV"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "EUV"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "EUV"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목 - 제민일보",
+      "date": "2026-12-31",
+      "source": "제민일보",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856589",
+      "summary": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목 제민일보",
+      "body": "9조 3,134억 원 규모 DUV 장비 도입…올해 ASML 발주액 총 21조 원 돌파\nSK하이닉스가 인공지능(AI) 시대의 메모리 반도체 수요 확대에 대응하기 위해 네덜란드 반도체 장비기업 ASML에 9조 원이 넘는 규모의 생산장비를 발주한다. 첨단 메모리 제조시설에 필요한 핵심 설비를 선제적으로 확보하면서 중장기 생산 경쟁력 강화에 나서는 모습이다.\n30일 로이터와 SK하이닉스의 미국 증권거래위원회 제출 공시를 종합하면 회사는 ASML로부터 65억 3,000만 유로 규모의 심자외선(DUV) 노광장비를 구매하기로 결정했다. 달러로 환산하면 약 69억 4,000만 달러에 해당한다.\n원화 기준 취득 예정 금액은 9조 3,134억 7,780만 원으로, 지난해 말 연결재무제표상 총자산인 약 176조 1,077억 원의 5.3%에 해당한다.\n장비는 향후 2년에 걸쳐 순차적으로 반입되며 최종 인도 예정일은 2028년 12월 31일이다. 구매대금은 개별 설비를 인수하는 시점에 맞춰 분할 지급된다. 계약금액에는 장비 구매뿐 아니라 신규 설비 설치와 개조에 필요한 비용도 반영됐다.\nSK하이닉스는 반도체 장비 제작과 납품에 상당한 기간이 필요한 만큼 미래 생산계획에 맞춰 구매 ",
+      "score": 7.05,
+      "score_raw": 19.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "하이닉스"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [
+            "노광"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "ASML",
+          "하이닉스",
+          "DRAM",
+          "노광"
+        ],
+        "summary_hits": [
+          "ASML",
+          "하이닉스",
+          "DRAM",
+          "노광"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[Biz 포커스] SK하이닉스, 9.3조대 ASML DUV 장비 확보…올해 노광장비 투자만 21조원 - 뉴시안",
+      "date": "2026-12-31",
+      "source": "뉴시안",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104216",
+      "summary": "[Biz 포커스] SK하이닉스, 9.3조대 ASML DUV 장비 확보…올해 노광장비 투자만 21조원 뉴시안",
+      "body": "［뉴시안= 조현선 기자］SK하이닉스가 인공지능(AI) 확산에 따른 중장기 메모리 반도체 수요에 선제적으로 대응하기 위해 심자외선(DUV) 노광장비를 확보한다. 지난 3월 극자외선(EUV) 장비 계약에 이어 DUV 장비까지 대규모 장기 공급 계약을 맺으면서, 올 한 해 ASML 노광장비 도입 결정액만 21조원을 넘어섰다.\nSK하이닉스는 네덜란드 반도체 장비업체 ASML로부터 65억 3000만 유로 규모의 DUV 노광장비(스캐너)를 취득하기로 결정했다고 30일 공시했다.\n원화 환산 금액은 약 9조3135억원으로, 결의일 전날인 29일 하나은행 최초 고시 매매기준율(유로당 1426.26원)을 적용해 산출했다. 이는 지난해 말 연결 재무제표 기준 자산총액(176조 1077억원)의 5.3%에 해당하는 규모다. 실제 집행 금액은 대금 지급 시점의 환율에 따라 변동될 수 있다.\n이번 취득 금액에는 DUV 노광장비 도입·운영을 위한 신규 기계장치 구매 비용뿐 아니라 설치 및 개조 비용까지 모두 포함됐다.\nSK하이닉스는 최종 인도 예정일인 2028년 12월 31일까지 약 2년에 걸쳐 장비를 순차 도입하고, 개별 장비를 인도받을 때마다 대금을 분할 지급할 계획이다. 세부 도입",
+      "score": 7.05,
+      "score_raw": 19.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [
+            "노광"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "ASML",
+          "하이닉스",
+          "노광",
+          "투자"
+        ],
+        "summary_hits": [
+          "ASML",
+          "하이닉스",
+          "노광",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, ASML 노광장비에 21조원…AI 메모리 승부수 - 미래경제",
+      "date": "2026-12-31",
+      "source": "미래경제",
+      "url": "https://www.mirae-biz.com/news/articleView.html?idxno=115012",
+      "summary": "SK하이닉스, ASML 노광장비에 21조원…AI 메모리 승부수 미래경제",
+      "body": "9.3조원 DUV 계약…EUV 포함 21.2조원 \n용인·청주 신규 팹 장비 선제 확보",
+      "score": 7.05,
+      "score_raw": 19.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "ASML",
+            "하이닉스"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "노광"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "ASML",
+          "하이닉스",
+          "메모리",
+          "노광"
+        ],
+        "summary_hits": [
+          "ASML",
+          "하이닉스",
+          "메모리",
+          "노광"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조 - 아주경제",
+      "date": "2026-12-31",
+      "source": "아주경제",
+      "url": "https://www.ajunews.com/view/20261231101350190",
+      "summary": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조 아주경제",
+      "body": "SK하이닉스가 인공지능(AI)발 메모리 반도체 수요 확대에 대응하기 위해 9조원 규모의 노광장비를 추가 확보한다. 올해 들어 도입을 결정한 노광장비 규모만 21조원을 넘어서는 등 생산능력 확대를 위한 핵심 설비 확보에 속도를 내고 있다.\n31일 금융감독원 전자공시시스템에 따르면 SK하이닉스는 네덜란드 반도체 장비업체 ASML로부터 심자외선(DUV) 노광장비를 9조3135억원(65억3000만 유로)에 취득하기로 결정했다. 지난해 말 연결 재무제표 기준 자산총액의 5.3%에 해당하는 규모다.\n장비 취득 기간은 오는 2028년 12월 31일까지다. 개별 장비를 순차적으로 인도받고 대금도 장비별로 분할 지급할 예정이다.\n노광장비는 반도체 웨이퍼에 빛을 이용해 미세 회로 패턴을 새기는 핵심 생산설비다. DUV 장비는 최첨단 미세공정에 활용되는 극자외선(EUV) 장비가 도입된 이후에도 비용과 생산성 측면에서 반도체 생산라인의 주력 설비로 활용되고 있다.\nSK하이닉스는 올해 3월에도 ASML로부터 11조9497억원 규모의 EUV 노광장비를 도입하기로 결정한 바 있다. 이번 DUV 장비를 포함해 올해 두 차례에 걸쳐 도입을 결정한 노광장비 규모는 21조2632억원에 달한다",
+      "score": 7.05,
+      "score_raw": 19.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 5.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [
+            "노광"
+          ],
+          "event": [
+            "투자"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "노광",
+          "투자"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "노광",
+          "투자"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 메모리 수요 대비 9.3조원 규모 노광장비 선확보 - 컨슈머타임스",
+      "date": "2026-12-31",
+      "source": "컨슈머타임스",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=733956",
+      "summary": "SK하이닉스, 메모리 수요 대비 9.3조원 규모 노광장비 선확보 컨슈머타임스",
+      "body": "컨슈머타임스=이필립 기자 | SK하이닉스가 네덜란드 반도체 장비 업체 ASML에서 9조3000억원 규모의 심자외선(DUV) 노광장비를 구매한다. 지난 3월 결정한 극자외선(EUV) 장비까지 더하면 올해 ASML 장비 구매 결정액은 21조원을 넘는다.\nSK하이닉스는 지난 30일 공시에서 DUV 장비 취득 금액이 65억3000만 유로(약 9조3135억원)라고 밝혔다. 지난해 말 자산총액의 5.3%에 해당하는 규모로, 장비 가격에 설치·개조 비용을 더한 금액이다. 장비는 2028년 12월 31일까지 약 2년간 차례로 들여온다.\n회사는 중장기 메모리 반도체 수요에 맞춰 생산 장비를 제때 확보하려는 계약이라고 설명했다. 노광장비는 제작과 공급에 시간이 걸려 계약을 먼저 맺고, 실제 도입 시기는 생산 계획에 맞춘다는 입장이다.\n노광장비는 빛으로 웨이퍼에 회로 패턴을 새기는 장비다. 반도체 공정이 미세해지면서 EUV 장비 사용이 늘었지만, DUV 장비도 선단 공정과 D램·낸드플래시 생산에 두루 쓰인다.\nSK하이닉스는 지난 3월에도 약 12조원을 들여 ASML의 EUV 장비를 2027년 말까지 도입하기로 결정했다. AI 메모리 수요 증가에 대응하고 10나노급 6세대(1c)",
+      "score": 7.05,
+      "score_raw": 19.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [
+            "메모리"
+          ],
+          "tech": [
+            "노광"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "하이닉스",
+          "메모리",
+          "노광"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "메모리",
+          "노광"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "HBM 다음 주자는 '3D D램'…2029년 상용화 전망 - 데일리한국",
+      "date": "2026-12-31",
+      "source": "데일리한국",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440656",
+      "summary": "HBM 다음 주자는 '3D D램'…2029년 상용화 전망 데일리한국",
+      "body": "\"삼성전자·SK하이닉스, 3D D램 기술 우위 확보\"\n칩 안에 셀까지 쌓아 용량 확대 기대감 커",
+      "score": 6.43,
+      "score_raw": 18.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM",
+            "HBM"
+          ],
+          "tech": [
+            "수직D램"
+          ],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "HBM",
+          "DRAM",
+          "수직D램"
+        ],
+        "summary_hits": [
+          "HBM",
+          "DRAM",
+          "수직D램"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당 - 글로벌이코노믹",
+      "date": "2027-01-01",
+      "source": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/World/2027/01/2027010100434232799a1f309431_1",
+      "summary": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당 글로벌이코노믹",
+      "body": "SK하이닉스가 네덜란드 반도체 장비업체 ASML에서 2028년까지 들여올 심자외선(DUV) 노광장비로 월 20만장 규모의 웨이퍼 생산에 대응할 수 있다는 분석이 나왔다.\n시장조사업체 옴디아는 SK하이닉스가 지난해 12월 30일(이하 현지시각) 도입 계획을 밝힌 ASML 장비로 감당할 수 있는 생산 규모를 이같이 추산했다고 로이터통신이 31일 보도했다.\nSK하이닉스가 2년에 걸쳐 도입할 장비는 9조3000억원 규모다. 월 20만장은 해당 장비를 모두 갖췄을 때 뒷받침할 수 있는 생산 규모다. SK하이닉스가 매달 웨이퍼 투입량을 20만장씩 늘리겠다는 뜻은 아니다.\n노광장비는 빛으로 웨이퍼에 회로를 새기는 장비다. 회로가 미세해질수록 파장이 짧은 빛을 쓰는 EUV 장비가 중요해지지만 첨단 반도체를 만드는 모든 공정에 EUV를 쓰는 것은 아니다.\n옴디아에 따르면 첨단 반도체 생산에는 DUV와 EUV 장비가 모두 쓰인다. 가장 작고 복잡한 회로를 새기는 작업은 EUV 장비가 맡는다. DUV 가운데서도 고성능 액침식 장비는 한 대 가격이 약 1000억원에 이른다.\nSK하이닉스는 인공지능(AI) 데이터센터용 반도체 수요에 대응해 2027년 초 경기 용인에 새 공장을 열 ",
+      "score": 5.98,
+      "score_raw": 16.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [
+            "노광"
+          ],
+          "event": [],
+          "domain": [
+            "웨이퍼"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "노광",
+          "웨이퍼"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "노광",
+          "웨이퍼"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보 - 서울경제TV",
+      "date": "2026-12-31",
+      "source": "서울경제TV",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612310012",
+      "summary": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보 서울경제TV",
+      "body": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보\n\t\t경제·산업\n\t\t입력 2026-12-31 08:59:30\n\t\t수정 2026-12-31 08:59:30\n\t\t김혜영 기자\n\t\t0개\n\t\nASML서 DUV 장비 2028년까지 순차 도입\nAI 메모리 수요 대응·신규 공장 투입 전망",
+      "score": 5.98,
+      "score_raw": 16.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [
+            "하이닉스"
+          ],
+          "product": [],
+          "tech": [
+            "노광"
+          ],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "하이닉스",
+          "노광",
+          "반도체"
+        ],
+        "summary_hits": [
+          "하이닉스",
+          "노광",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "선익시스템, 페로브스카이트 태양전지 '공정 통합 증착장비' 수주 - FETV",
+      "date": "2026-12-31",
+      "source": "FETV",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316305",
+      "summary": "선익시스템, 페로브스카이트 태양전지 '공정 통합 증착장비' 수주 FETV",
+      "body": "[FETV=정일주 기자] 디스플레이 장비 기업 선익시스템이 울산과학기술원(UNIST)으로부터 페로브스카이트 태양전지 연구용 증착장비를 수주했다고 30일 밝혔다.\n해당 장비는 '전체 공정 통합형 연구개발 시스템'이다. 공기가 없는 상태에서 재료를 기체로 만들어 기판에 얇은 막으로 입히는 진공 증착 기술 기반이다.\n태양전지 시료(샘플)를 제조하는 모든 공정을 한 장비 만으로 처리할 수 있도록 설계했다. 기존에는 태양전지 시료를 만들 때 공정마다 여러 장비를 거쳐야 했다.\n특히 광흡수층과 전자수송층(ETL)의 연속 증착이 가능하다. 광흡수층은 햇빛을 흡수해 전하를 만든다. 전자수송층은 이때 생긴 전자를 전극으로 옮긴다. 두 층을 한 장비에서 연속으로 입히면 시료를 옮기는 횟수가 줄어든다. 연구 효율과 실험 결과의 재현성이 높아질 것으로 기대한다.\n선익시스템은 유기발광다이오드(OLED) 분야에서 진공 증착 기술력을 쌓았다. 8세대 대면적 기판에 전자수송층을 만드는 건식 증착장비도 개발했다. 건식 증착은 액체 용매를 쓰지 않고 기체 상태의 재료를 기판에 입히는 방식이다. 해당 시험용(파일럿) 장비를 태양전지 제조사에 납품했다.\n선익시스템은 향후 양산용 장비의 건식 증",
+      "score": 5.98,
+      "score_raw": 16.75,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 7.5,
+          "event": 5.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "증착"
+          ],
+          "event": [
+            "수주"
+          ],
+          "domain": [
+            "공정"
+          ]
+        },
+        "title_hits": [
+          "증착",
+          "수주",
+          "공정"
+        ],
+        "summary_hits": [
+          "증착",
+          "수주",
+          "공정"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "금오공대·서울과기대 공동연구팀, AI로 뉴로모픽 반도체 난제 풀었다 - 전자신문",
+      "date": "2026-12-31",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261231000058",
+      "summary": "금오공대·서울과기대 공동연구팀, AI로 뉴로모픽 반도체 난제 풀었다 전자신문",
+      "body": "국립금오공과대학교(총장 김상호)는 배근열 화학소재공학부 소재디자인공학전공 교수 연구팀이 인공지능(AI) 기반의 새로운 전해질 설계 전략을 제시하고, 차세대 뉴로모픽 반도체의 핵심 난제인 '선형성'과 '동적 범위' 간의 상충관계를 극복하는 데 성공했다고 31일 밝혔다.\n이번 연구는 이은호 서울과기대 화공생명공학과 교수 연구팀과의 공동연구 성과다. 학술적 독창성과 우수성을 인정받아 최근 화학 분야 세계적 권위의 국제학술지인 '미국화학회지(JACS)'에 온라인판 표지 논문으로 선정됐다.\n배근열 교수가 공동교신저자로 참여한 이번 연구는 인간의 뇌 신경망을 모방한 인공 시냅스 소자의 성능을 획기적으로 개선한 연구다. 인간의 뇌가 정보를 처리하고 기억하는 방식을 모방한 뉴로모픽 반도체는 기존 컴퓨팅 시스템의 높은 전력 소비 문제를 해결할 차세대 인공지능 반도체로 주목받고 있다.\n뉴로모픽 반도체의 핵심은 생물학적 시냅스의 정보 전달 및 학습 기능을 모사하는 인공 시냅스 소자에 있다. 이를 구현하기 위한 기술로 이온과 전자의 상호작용을 활용하는 유기 전기화학 시냅스 트랜지스터가 활발히 연구되고 있다.\n이러한 인공 시냅스 소자가 높은 연산 정확도를 구현하기 위해서는 동일한 ",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 10,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [
+            "뉴로모픽"
+          ],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "뉴로모픽",
+          "반도체"
+        ],
+        "summary_hits": [
+          "뉴로모픽",
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "삼성전자 5500억 하이-NA 장비 D램 선제 투입, 2028년 양산 - 한국신용신문",
+      "date": "2026-12-31",
+      "source": "한국신용신문",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34441",
+      "summary": "삼성전자 5500억 하이-NA 장비 D램 선제 투입, 2028년 양산 한국신용신문",
+      "body": "- 입력 2026.12.31 17:52\n- 수정 2026.12.31 18:00\n- 日本語版\n내년 수율 및 생산성 검증 착수, 다단 노광 줄여 공정 단순화\nASML 최첨단 장비 도입, SK하이닉스와 메모리 주도권 경쟁\n삼성전자가 반도체 업계 최첨단 기술인 고개구수(High-NA) 극자외선(EUV) 노광 장비를 D램 생산에 선제적으로 투입해 2028년 양산에 나선다. 미세 공정 한계로 복잡해진 D램 제조 단계를 대폭 줄이고 생산 효율을 끌어올려 인공지능(AI) 시대 차세대 메모리 주도권을 확고히 하려는 계획이다.\n31일 중국 매체 동방재부망에 따르면 삼성전자는 2028년 업계 최초로 하이-NA EUV 장비를 사용해 D램을 양산할 계획인 것으로 전해졌다. 이를 위해 2027년을 해당 공정의 검증 기간으로 삼고 장비 성능은 물론 실제 생산 수율과 생산 능력을 중점적으로 점검하는 주요 과제에 착수한다.\n하이-NA EUV는 네덜란드 ASML이 독점 생산하는 차세대 노광 장비로 대당 가격이 4억달러(약 5500억원)에 달한다. 기존 EUV 장비의 렌즈 개구수(빛을 모으는 능력)를 0.33에서 0.55로 끌어올려 해상도를 크게 높인 것이 특징이다. 이를 통해 기존 장비 대",
+      "score": 5.36,
+      "score_raw": 15.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 0.0,
+          "event": 5,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "삼성전자"
+          ],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [
+            "양산"
+          ],
+          "domain": []
+        },
+        "title_hits": [
+          "삼성전자",
+          "DRAM",
+          "양산"
+        ],
+        "summary_hits": [
+          "삼성전자",
+          "DRAM",
+          "양산"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "Chip Industry Two Weeks In Review",
+      "date": "2026-12-31",
+      "source": "SemiEngineering",
+      "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+      "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering.",
+      "body": "Competition is heating up in the AI chip market as the year draws to a close, with Google emerging as a bigger challenger to Nvidia, and Intel potentially picking up significant business in China. Meanwhile, chipmakers and equipment suppliers are assessing the fallout from the latest U.S. export legislation. Here’s what happened over the holiday break, picking up from SE’s Dec. 18 roundup.\n\nAI chips\n\nGoogle expects its AI chip production volumes at contract chipmakers to roughly match Nvidia’s in 2027, reports Reuters. Meta also reportedly agreed to lease most of the 2027 TPU capacity held by Crux AI, a Google- and Blackstone-backed joint venture.\n\nIntel reportedly secured preliminary commitments from Chinese technology companies, including ByteDance, Alibaba, and Tencent, for more than 2 million Crescent Island AI accelerators, worth more than $20B, Reuters reports. Intel has not confirmed the reported orders.\n\nChina’s Moore Threads introduced a new GPU for AI training and inference, ",
+      "score": 4.86,
+      "score_raw": 13.6,
+      "score_detail": {
+        "buckets": {
+          "entity": 5,
+          "product": 5,
+          "tech": 2.0,
+          "event": 0.0,
+          "domain": 1.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Nvidia",
+            "인텔",
+            "하이닉스"
+          ],
+          "product": [
+            "AI반도체",
+            "HBM"
+          ],
+          "tech": [
+            "실리콘포토닉스"
+          ],
+          "event": [],
+          "domain": [
+            "semiconductor"
+          ]
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "Nvidia",
+          "인텔",
+          "하이닉스",
+          "AI반도체",
+          "HBM",
+          "실리콘포토닉스",
+          "semiconductor"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "dropped_below_threshold": [
+    {
+      "title": "칩플레이션에 모바일 D램 1분기 최대 21% 뛴다…스마트폰 평균가 16.6% 오른다 - 위키트리",
+      "url": "https://www.wikitree.co.kr/articles/1188170",
+      "source": "위키트리",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 5,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [
+            "DRAM"
+          ],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [
+          "DRAM"
+        ],
+        "summary_hits": [
+          "DRAM"
+        ],
+        "negative_hits": [
+          "스마트폰"
+        ]
+      }
+    },
+    {
+      "title": "GIGABYTE AI TOP ATOM 64GB Now Available, Expanding Options for Desktop AI Development",
+      "url": "https://www.kipost.net/news/articleView.html?idxno=344522",
+      "source": "KIPOST",
+      "score": 3.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 3.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 0.0
+        },
+        "bucket_hits": {
+          "entity": [
+            "Nvidia"
+          ],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": []
+        },
+        "title_hits": [],
+        "summary_hits": [
+          "Nvidia"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "조방원·반도체 다음은…내년 증시 키울 주도주는 어디? - 한국경제",
+      "url": "https://www.hankyung.com/article/202612313712i",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다 - 연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231162700530",
+      "source": "연합뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[2027 신년기획] 이상일 용인시장, 반도체 메가클러스터 완성·150만 미래도시 기반 구축 - 에너지경제신문",
+      "url": "https://m.ekn.kr/view.php?key=20270101026470330",
+      "source": "에너지경제신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체 - 동아일보",
+      "url": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
+      "source": "동아일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "경기남부 반도체 철도 민자전환 촉구 - 용인신문",
+      "url": "https://www.yonginilbo.com/news/article.html?no=112389",
+      "source": "용인신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "외국 장비 없인 멈추는 중국 반도체…중고 기계까지 뜯는다 - 글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026123123425851898c1ed9d56c_1",
+      "source": "글로벌이코노믹",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "[사진] 다시 날아오를 준비 마친 K반도체 - 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25492555",
+      "source": "중앙일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 세수 늘어난 용인·평택·이천…내년 보통교부세 못 받는다 - 서울경제",
+      "url": "https://www.sedaily.com/article/20133342",
+      "source": "서울경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "전남공고 반도체 마이스터고 전환 추진… 2029년 개교 목표 - 천지일보",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3462641",
+      "source": "천지일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화 - AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219050",
+      "source": "AI타임스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "반도체 호황에 세수 급증…정부 지원금 안 받는 지자체 7곳 - KBC광주방송",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612310095",
+      "source": "KBC광주방송",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "올해도 반도체가 날아오르길… - 조선일보",
+      "url": "https://www.chosun.com/economy/tech_it/2027/01/01/PIK55YC5KNDEJHYZJQFPVQXR24/",
+      "source": "조선일보",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "붉은 양의 해…반도체 기세 살려 한국 경제 더 높이 뛴다 - 한국경제",
+      "url": "https://www.hankyung.com/article/2026123127681",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이동·남사 반도체 국가산단내 ‘기존 기업’ 터전 마련 - 용인신문",
+      "url": "https://www.yonginilbo.com/news/article.html?no=112420",
+      "source": "용인신문",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "파루전자, CES서 우주항공·반도체·의료기기 아우르는 첨단 발열 기술 공개 - AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219024",
+      "source": "AI타임스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "'빛반도체' 사활 건 대만·中…한국은 걸음마 - 매일경제",
+      "url": "https://www.mk.co.kr/news/business/12247153",
+      "source": "매일경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "\"한국오면 1000억 쏩니다\"…반도체 '슈퍼乙' 모시기 경쟁 - 한국경제",
+      "url": "https://www.hankyung.com/article/202612313604i",
+      "source": "한국경제",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    },
+    {
+      "title": "이상일 용인시장, 세계 반도체 중심도시 넘어 시민 삶의 질 높이는 ‘용인 르네상스 시즌2’ 본격화 - 필드뉴스",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34384",
+      "source": "필드뉴스",
+      "score": 2.0,
+      "score_detail": {
+        "buckets": {
+          "entity": 0.0,
+          "product": 0.0,
+          "tech": 0.0,
+          "event": 0.0,
+          "domain": 2
+        },
+        "bucket_hits": {
+          "entity": [],
+          "product": [],
+          "tech": [],
+          "event": [],
+          "domain": [
+            "반도체"
+          ]
+        },
+        "title_hits": [
+          "반도체"
+        ],
+        "summary_hits": [
+          "반도체"
+        ],
+        "negative_hits": []
+      }
+    }
+  ],
+  "extract_failed": [
+    {
+      "title": "삼성전자, 2027년 고개구수 EUV D램 검증 추진 - 토큰포스트",
+      "url": "https://www.tokenpost.kr/news/tech/463069",
+      "source": "토큰포스트",
+      "score": 23.0,
+      "reason": "fetch_fail"
+    }
+  ]
+}
